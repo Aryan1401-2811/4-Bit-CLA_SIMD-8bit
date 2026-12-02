@@ -1,32 +1,12 @@
 CLA4_POSTLAYOUT_ALL256_TPD
-* ============================================================================
-* Exhaustive post-layout C0-to-output propagation-delay sweep.
-* Uses the MAGIC-extracted flat netlist and its parasitic capacitances.
-* Sweeps all 256 A/B operand combinations and both C0 directions.
-*
-* Required files in the same working directory:
-*   TSMC_180nm.txt
-*   cla4_pex_flat.spice
-*
-* Run:
-*   ngspice -b -o CLA4_POSTLAYOUT_ALL256_TPD.log CLA4_POSTLAYOUT_ALL256_TPD.cir
-*
-* Summarize (using the parser already used for the pre-layout sweep):
-*   python3 summarize_CLA4_tpd.py CLA4_POSTLAYOUT_ALL256_TPD.log \
-*       --csv CLA4_POSTLAYOUT_TPD_ALL_CASES.csv
-*
-* Timing definition: 50%-VDD (0.9 V) crossing at C0 to the corresponding
-* 50%-VDD crossing at S0-S3 or C4. A/B are held constant after input-register
-* capture. C0 rises at 2.05 ns and falls at 4.05 ns.
-* ============================================================================
+*Part-I
 
 .include TSMC_180nm.txt
 
 VDD  vdd gnd 1.8V
 VX   vdd vdd_inv 0V
 
-* Keep A and B constant for each transient. The control loop changes these
-* DC sources once per A/B combination.
+
 VA0 A0 gnd DC 0
 VA1 A1 gnd DC 0
 VA2 A2 gnd DC 0
@@ -36,10 +16,10 @@ VB1 B1 gnd DC 0
 VB2 B2 gnd DC 0
 VB3 B3 gnd DC 0
 
-* First rising clock crossing is at 1.05 ns; this captures A/B before C0 moves.
+
 VCLK CLK gnd PULSE(0 1.8 1n 100p 100p 1n 2n)
 
-* C0: rising 0->1 at 2.05 ns, falling 1->0 at 4.05 ns (50% crossings).
+
 VC0 C0 gnd PWL(
 + 0n   0
 + 2n   0
@@ -48,11 +28,9 @@ VC0 C0 gnd PWL(
 + 4.1n 0
 + 6n   0)
 
-* The extracted flattened MAGIC netlist supplies the complete registered CLA,
-* output-load inverters, output registers, and extracted parasitic capacitances.
 .include cla4_pex_flat.spice
 
-* Save only nodes needed for timing review and debugging.
+
 .save v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3)
 + v(CLK) v(C0) v(QA0) v(QA1) v(QA2) v(QA3)
 + v(QB0) v(QB1) v(QB2) v(QB3)
@@ -63,11 +41,6 @@ VC0 C0 gnd PWL(
 .control
 set numdgt=10
 
-* =====================================================
-* EXHAUSTIVE SWEEP: 16 A values x 16 B values = 256 cases.
-* Each transient contains one C0 rising and one C0 falling edge.
-* Measurements are only attempted when the corresponding output changes.
-* =====================================================
 
 foreach a3 0 1.8
 foreach a2 0 1.8
@@ -78,10 +51,10 @@ foreach b2 0 1.8
 foreach b1 0 1.8
 foreach b0 0 1.8
 
-    * Start each vector from the same initial circuit state.
+   
     reset
 
-    * Apply A[3:0] and B[3:0].
+
     alter VA3 $a3
     alter VA2 $a2
     alter VA1 $a1
@@ -91,25 +64,20 @@ foreach b0 0 1.8
     alter VB1 $b1
     alter VB0 $b0
 
-    echo "=========================================="
+   
     echo "A = $a3 $a2 $a1 $a0"
     echo "B = $b3 $b2 $b1 $b0"
-    echo "=========================================="
+   
 
-    * Capture A/B at 1.05 ns and simulate both C0 edges.
+  
     tran 1p 6n 0 1p
-
-    * ---------------- C0 RISING: 0 -> 1 ----------------
-    echo "C0 RISING DELAYS"
-
-    * S0 always changes. P0=0 -> S0 rises; P0=1 -> S0 falls.
     if $a0 = $b0
         meas tran r_s0 TRIG v(C0) VAL=0.9 RISE=1 TD=1.5n TARG v(S0) VAL=0.9 RISE=1 TD=1.5n
     else
         meas tran r_s0 TRIG v(C0) VAL=0.9 RISE=1 TD=1.5n TARG v(S0) VAL=0.9 FALL=1 TD=1.5n
     end
 
-    * S1 changes only if bit 0 propagates (A0 != B0).
+
     if $a0 <> $b0
         if $a1 = $b1
             meas tran r_s1 TRIG v(C0) VAL=0.9 RISE=1 TD=1.5n TARG v(S1) VAL=0.9 RISE=1 TD=1.5n
@@ -118,7 +86,7 @@ foreach b0 0 1.8
         end
     end
 
-    * S2 changes only if bits 0 and 1 both propagate.
+ 
     if $a0 <> $b0
         if $a1 <> $b1
             if $a2 = $b2
@@ -129,7 +97,7 @@ foreach b0 0 1.8
         end
     end
 
-    * S3 changes only if bits 0, 1, and 2 all propagate.
+  
     if $a0 <> $b0
         if $a1 <> $b1
             if $a2 <> $b2
@@ -142,7 +110,7 @@ foreach b0 0 1.8
         end
     end
 
-    * C4 changes only if all four bits propagate.
+
     if $a0 <> $b0
         if $a1 <> $b1
             if $a2 <> $b2
@@ -153,17 +121,16 @@ foreach b0 0 1.8
         end
     end
 
-    * ---------------- C0 FALLING: 1 -> 0 ----------------
-    echo "C0 FALLING DELAYS"
+ 
 
-    * S0 always changes. P0=0 -> S0 falls; P0=1 -> S0 rises.
+  
     if $a0 = $b0
         meas tran f_s0 TRIG v(C0) VAL=0.9 FALL=1 TD=3.5n TARG v(S0) VAL=0.9 FALL=1 TD=3.5n
     else
         meas tran f_s0 TRIG v(C0) VAL=0.9 FALL=1 TD=3.5n TARG v(S0) VAL=0.9 RISE=1 TD=3.5n
     end
 
-    * S1 changes only if bit 0 propagates.
+
     if $a0 <> $b0
         if $a1 = $b1
             meas tran f_s1 TRIG v(C0) VAL=0.9 FALL=1 TD=3.5n TARG v(S1) VAL=0.9 FALL=1 TD=3.5n
@@ -172,7 +139,7 @@ foreach b0 0 1.8
         end
     end
 
-    * S2 changes only if bits 0 and 1 both propagate.
+
     if $a0 <> $b0
         if $a1 <> $b1
             if $a2 = $b2
@@ -183,7 +150,7 @@ foreach b0 0 1.8
         end
     end
 
-    * S3 changes only if bits 0, 1, and 2 all propagate.
+
     if $a0 <> $b0
         if $a1 <> $b1
             if $a2 <> $b2
@@ -196,7 +163,6 @@ foreach b0 0 1.8
         end
     end
 
-    * C4 changes only if all four bits propagate.
     if $a0 <> $b0
         if $a1 <> $b1
             if $a2 <> $b2
@@ -207,7 +173,6 @@ foreach b0 0 1.8
         end
     end
 
-    * Free the current transient plot before the next operand combination.
     destroy $curplot
 
 end
@@ -219,9 +184,6 @@ end
 end
 end
 
-echo "=========================================="
-echo "ALL 256 POST-LAYOUT A/B COMBINATIONS COMPLETED"
-echo "=========================================="
 
 .endc
 .end
