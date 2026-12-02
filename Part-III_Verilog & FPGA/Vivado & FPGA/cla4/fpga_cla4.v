@@ -26,7 +26,7 @@ module fpga_cla4 #(
     reg  [3:0] idx = 0;
     reg  [8:0] vec;                  
     always @(*) begin
-        case (idx)                   //   cin  B      A          A + B + Cin
+        case (idx)                   
             4'd0 : vec = {1'b0, 4'h0, 4'h0};   //  0 + 0 + 0 = 00   nothing switches
             4'd1 : vec = {1'b1, 4'h0, 4'hF};   //  F + 0 + 1 = 10   Cin ripples through all 4 bits
             4'd2 : vec = {1'b0, 4'h0, 4'hF};   //  F + 0 + 0 = 0F   same, Cin = 0
@@ -93,7 +93,7 @@ module fpga_cla4 #(
     assign ja[7] = err;
 
    
-    function [6:0] hex7;                   // segments g..a, 1 = ON (inverted below)
+    function [6:0] hex7;                   
         input [3:0] h;
         case (h)
             4'h0: hex7 = 7'b0111111;  4'h1: hex7 = 7'b0000110;  4'h2: hex7 = 7'b1011011;
@@ -104,7 +104,7 @@ module fpga_cla4 #(
             default: hex7 = 7'b1110001;
         endcase
     endfunction
-    reg [17:0] scan = 0;                   // ~1.5 ms per digit at 100 MHz
+    reg [17:0] scan = 0;               
     always @(posedge clk) scan <= scan + 18'd1;
     wire [1:0] dig = scan[17:16];
     reg  [3:0] v0, v1;
