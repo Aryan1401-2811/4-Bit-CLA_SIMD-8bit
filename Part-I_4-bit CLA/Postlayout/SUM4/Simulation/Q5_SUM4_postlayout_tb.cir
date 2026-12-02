@@ -1,5 +1,4 @@
-* Q5 SUM4 post-layout functional testbench: 256 exhaustive combinations of P[3:0] and C[3:0]; sum outputs drive the specified output-load inverters.
-* Post-layout functional verification using the MAGIC-extracted Q5 block PEX.
+* Q5 SUM4 
 .include TSMC_180nm.txt
 .option scale=90n
 .global gnd vdd vdd_inv
@@ -9,7 +8,7 @@ VX vdd vdd_inv 0
 .temp 27
 
 
-* Exact gate and block subcircuits extracted from the final full-circuit netlist.
+
 .subckt INV A Y params: LAMBDA=0.09u width_N=0.9u width_P=1.8u
 MP1 Y A vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
 + AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
@@ -83,7 +82,7 @@ MN4 nmid2 Bbar gnd gnd CMOSN W={width_N} L={2*LAMBDA}
 
 
 .include SUM4_Q5_pex_subckt.spice
-* ---------------- Standalone DUT and stimulus ----------------
+
 VP0 P0 gnd PWL(0n 0
 + 1n 0 1.1n 0 11n 0 11.1n 0 21n 0 21.1n 0
 + 31n 0 31.1n 0 41n 0 41.1n 0 51n 0 51.1n 0
@@ -782,9 +781,7 @@ VC3 C3 gnd PWL(0n 0
 + 2551n 1.8 2551.1n 1.8 2561n 1.8)
 VVALID VALID gnd PULSE(0 1.8 3n 20p 20p 6n 10n)
 XSUM P0 P1 P2 P3 C0 C1 C2 C3 S0 S1 S2 S3 LOUT0 LOUT1 LOUT2 LOUT3 vdd_inv gnd SUM4_Q5
-* The four specified 20lambda/10lambda output-load inverters are included in the extracted SUM4 layout.
 
-* ---------------- Ideal Boolean reference and error monitor ----------------
 BREFS0 S0REF gnd V = V(P0)+V(C0)-2*V(P0)*V(C0)/1.8
 BREFS1 S1REF gnd V = V(P1)+V(C1)-2*V(P1)*V(C1)/1.8
 BREFS2 S2REF gnd V = V(P2)+V(C2)-2*V(P2)*V(C2)/1.8
@@ -819,12 +816,7 @@ set wr_singlescale
 set wr_vecnames
 set numdgt=7
 wrdata Q5_SUM4_waveforms.txt v(P0) v(P1) v(P2) v(P3) v(C0) v(C1) v(C2) v(C3) v(S0) v(S1) v(S2) v(S3) v(LOUT0) v(LOUT1) v(LOUT2) v(LOUT3) v(VALID) v(ERRCHK) v(S0REF) v(S1REF) v(S2REF) v(S3REF) v(E_S0) v(E_S1) v(E_S2) v(E_S3) v(E_LOUT0) v(E_LOUT1) v(E_LOUT2) v(E_LOUT3)
-* ------------------------------------------------------------
-* NGSPICE-native STACKED report plots (white SVG background).
-* Every trace is vertically offset by 2.0 V for legible stacked lanes.
-* This is a display-only offset; circuit voltages and .meas results are unchanged.
-* Student: Aryan Jhawar | Roll No.: 2025102082
-* Required handout plot identifier: Aryan-Jhawar-2025102082-Q5-Part-I
+
 set hcopydevtype = svg
 set svg_intopts = ( 1600 1000 22 0 1 2 1 )
 set svg_stropts = ( white Arial Arial )
@@ -845,15 +837,15 @@ set color13 = "#FFD700"
 set color14 = "#800080"
 set color15 = "#008B8B"
 
-* SUM4 - P and carry inputs (stacked)
+
 set curplottitle = Aryan-Jhawar-2025102082-Q5-Part-I
 hardcopy Aryan-Jhawar-2025102082-Q5-Part-I-SUM4-INPUTS.svg v(P3)+14 v(P2)+12 v(P1)+10 v(P0)+8 v(C3)+6 v(C2)+4 v(C1)+2 v(C0) title 'Aryan-Jhawar-2025102082-Q5-Part-I | SUM4 - P and carry inputs (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 
-* SUM4 - Sum outputs S0 to S3 (stacked)
+
 set curplottitle = Aryan-Jhawar-2025102082-Q5-Part-I
 hardcopy Aryan-Jhawar-2025102082-Q5-Part-I-SUM4-SUM-OUTPUTS.svg v(S3)+6 v(S2)+4 v(S1)+2 v(S0) title 'Aryan-Jhawar-2025102082-Q5-Part-I | SUM4 - Sum outputs S0 to S3 (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 
-* SUM4 - Output inverter-load responses (stacked)
+
 set curplottitle = Aryan-Jhawar-2025102082-Q5-Part-I
 hardcopy Aryan-Jhawar-2025102082-Q5-Part-I-SUM4-OUTPUT-LOAD-RESPONSES.svg v(LOUT3)+6 v(LOUT2)+4 v(LOUT1)+2 v(LOUT0) title 'Aryan-Jhawar-2025102082-Q5-Part-I | SUM4 - Output inverter-load responses (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 .endc
