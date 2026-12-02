@@ -122,4 +122,3 @@ Both baseline and SIMD implementations passed all 10 post-layout functional test
 
 ---
 
-**Key result:** The project demonstrates the design, transistor-level implementation, layout, parasitic extraction, simulation and FPGA verification of a registered 4-bit CLA and a SIMD-reconfigurable 8-bit CLA.
