@@ -1,12 +1,4 @@
-* ============================================================================
-* PART-II POST-LAYOUT POWER MASTER
-* One transient run measures baseline, SIMD Mode 0, and SIMD Mode 1.
-* Both timing interpretations are evaluated in parallel:
-*   signed hold = -40 ps; zero hold = 0 ps.
-* Each group uses a common clock fixed by the slowest Mode-0 tpd.
-* Average current is measured over exactly 10 cycles, from 5*TCLK to 15*TCLK.
-* Input switching activity is identical across the three designs within each group.
-* ============================================================================
+* g
 .option scale=90n
 .include "TSMC_180nm.txt"
 .include "PartII_PostLayout_Power_PEX_Library.inc"
@@ -19,11 +11,10 @@
 .param TPD_BASE=1.113885871n
 .param TPD_SIMD0=1.268869130459271n
 .param TPD_SIMD1=0.591326402n
-* Common clock periods are set by the slower Mode-0 case: TPD_SIMD0 + TSETUP + THOLD.
+
 .param TCLK_SIGNED={TPD_SIMD0+TSETUP+THOLD_SIGNED}
 .param TCLK_ZERO={TPD_SIMD0+TSETUP+THOLD_ZERO}
 
-* ---------------- SIGNED-HOLD INPUT SET (Tclk = tpd,max + 70ps - 40ps) ----------------
 VCLKS CLKS 0 PULSE(0 1.8 {0.5*TCLK_SIGNED} {TR} {TR} {0.5*TCLK_SIGNED-TR} {TCLK_SIGNED})
 VA0S A0S 0 PULSE(0 1.8 {0.1*TCLK_SIGNED} {TR} {TR} {1.0*TCLK_SIGNED-2*TR} {2*TCLK_SIGNED})
 VA1S A1S 0 PULSE(0 1.8 {0.1*TCLK_SIGNED} {TR} {TR} {2.0*TCLK_SIGNED-2*TR} {4*TCLK_SIGNED})
@@ -43,7 +34,6 @@ VB6S B6S 0 PULSE(1.8 0 {0.1*TCLK_SIGNED} {TR} {TR} {64.0*TCLK_SIGNED-2*TR} {128*
 VB7S B7S 0 PULSE(1.8 0 {0.1*TCLK_SIGNED} {TR} {TR} {128.0*TCLK_SIGNED-2*TR} {256*TCLK_SIGNED})
 VCINS CINS 0 PULSE(0 1.8 {0.1*TCLK_SIGNED} {TR} {TR} {TCLK_SIGNED-2*TR} {2*TCLK_SIGNED})
 
-* ---------------- ZERO-HOLD INPUT SET (Tclk = tpd,max + 70ps + 0ps) ----------------
 VCLKZ CLKZ 0 PULSE(0 1.8 {0.5*TCLK_ZERO} {TR} {TR} {0.5*TCLK_ZERO-TR} {TCLK_ZERO})
 VA0Z A0Z 0 PULSE(0 1.8 {0.1*TCLK_ZERO} {TR} {TR} {1.0*TCLK_ZERO-2*TR} {2*TCLK_ZERO})
 VA1Z A1Z 0 PULSE(0 1.8 {0.1*TCLK_ZERO} {TR} {TR} {2.0*TCLK_ZERO-2*TR} {4*TCLK_ZERO})
@@ -63,7 +53,7 @@ VB6Z B6Z 0 PULSE(1.8 0 {0.1*TCLK_ZERO} {TR} {TR} {64.0*TCLK_ZERO-2*TR} {128*TCLK
 VB7Z B7Z 0 PULSE(1.8 0 {0.1*TCLK_ZERO} {TR} {TR} {128.0*TCLK_ZERO-2*TR} {256*TCLK_ZERO})
 VCINZ CINZ 0 PULSE(0 1.8 {0.1*TCLK_ZERO} {TR} {TR} {TCLK_ZERO-2*TR} {2*TCLK_ZERO})
 
-* ---------------- SIGNED-HOLD REGISTERED CIRCUITS ----------------
+
 VMD0S MODE0S 0 DC 0
 VMD1S MODE1S 0 DC 1.8
 VDD_BS VDDNODE_BS 0 {VSUP}
@@ -73,7 +63,7 @@ XBASES A0S A1S A2S A3S A4S A5S A6S A7S B0S B1S B2S B3S B4S B5S B6S B7S CINS CLKS
 XSIMD0S A0S A1S A2S A3S A4S A5S A6S A7S B0S B1S B2S B3S B4S B5S B6S B7S CINS MODE0S CLKS Q00S Q01S Q02S Q03S Q04S Q05S Q06S Q07S Q0C40S Q0C41S VDDNODE_M0S 0 ADD8_PIPE_SIMD_PEX
 XSIMD1S A0S A1S A2S A3S A4S A5S A6S A7S B0S B1S B2S B3S B4S B5S B6S B7S CINS MODE1S CLKS Q10S Q11S Q12S Q13S Q14S Q15S Q16S Q17S Q1C40S Q1C41S VDDNODE_M1S 0 ADD8_PIPE_SIMD_PEX
 
-* ---------------- ZERO-HOLD REGISTERED CIRCUITS ----------------
+
 VMD0Z MODE0Z 0 DC 0
 VMD1Z MODE1Z 0 DC 1.8
 VDD_BZ VDDNODE_BZ 0 {VSUP}
@@ -83,12 +73,7 @@ XBASEZ A0Z A1Z A2Z A3Z A4Z A5Z A6Z A7Z B0Z B1Z B2Z B3Z B4Z B5Z B6Z B7Z CINZ CLKZ
 XSIMD0Z A0Z A1Z A2Z A3Z A4Z A5Z A6Z A7Z B0Z B1Z B2Z B3Z B4Z B5Z B6Z B7Z CINZ MODE0Z CLKZ Q00Z Q01Z Q02Z Q03Z Q04Z Q05Z Q06Z Q07Z Q0C40Z Q0C41Z VDDNODE_M0Z 0 ADD8_PIPE_SIMD_PEX
 XSIMD1Z A0Z A1Z A2Z A3Z A4Z A5Z A6Z A7Z B0Z B1Z B2Z B3Z B4Z B5Z B6Z B7Z CINZ MODE1Z CLKZ Q10Z Q11Z Q12Z Q13Z Q14Z Q15Z Q16Z Q17Z Q1C40Z Q1C41Z VDDNODE_M1Z 0 ADD8_PIPE_SIMD_PEX
 
-* ============================================================================
-* POWER / ENERGY / EDP MEASUREMENTS
-* Average power = 1.8 V * |average supply current|.
-* EDP = Pavg * (corresponding Q3 post-layout tpd,max)^2.
-* ============================================================================
-* Signed-hold window
+
 .meas tran ibase_s AVG i(VDD_BS) FROM={5*TCLK_SIGNED} TO={15*TCLK_SIGNED}
 .meas tran isimd0_s AVG i(VDD_M0S) FROM={5*TCLK_SIGNED} TO={15*TCLK_SIGNED}
 .meas tran isimd1_s AVG i(VDD_M1S) FROM={5*TCLK_SIGNED} TO={15*TCLK_SIGNED}
@@ -114,7 +99,7 @@ XSIMD1Z A0Z A1Z A2Z A3Z A4Z A5Z A6Z A7Z B0Z B1Z B2Z B3Z B4Z B5Z B6Z B7Z CINZ MOD
 .meas tran tclk_s_ns PARAM='1e9*TCLK_SIGNED'
 .meas tran fclk_s_MHz PARAM='1e-6/TCLK_SIGNED'
 
-* Zero-hold window
+
 .meas tran ibase_z AVG i(VDD_BZ) FROM={5*TCLK_ZERO} TO={15*TCLK_ZERO}
 .meas tran isimd0_z AVG i(VDD_M0Z) FROM={5*TCLK_ZERO} TO={15*TCLK_ZERO}
 .meas tran isimd1_z AVG i(VDD_M1Z) FROM={5*TCLK_ZERO} TO={15*TCLK_ZERO}
@@ -140,9 +125,8 @@ XSIMD1Z A0Z A1Z A2Z A3Z A4Z A5Z A6Z A7Z B0Z B1Z B2Z B3Z B4Z B5Z B6Z B7Z CINZ MOD
 .meas tran tclk_z_ns PARAM='1e9*TCLK_ZERO'
 .meas tran fclk_z_MHz PARAM='1e-6/TCLK_ZERO'
 
-* Maximum transient time covers 15 cycles plus settling margin for the longer zero-hold period.
 .tran 2p {16*TCLK_ZERO}
-* Save only useful vectors: clocks, output-register rails, and supply currents.
+
 .save v(CLKS) v(CLKZ) v(CINS) v(CINZ)
 + v(QB0S) v(Q00S) v(Q10S) v(QB1S) v(Q01S) v(Q11S) v(QB2S) v(Q02S)
 + v(Q12S) v(QB3S) v(Q03S) v(Q13S) v(QB4S) v(Q04S) v(Q14S) v(QB5S)
