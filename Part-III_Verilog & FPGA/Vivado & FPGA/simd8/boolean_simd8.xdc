@@ -1,5 +1,5 @@
 
-## 100 MHz clock
+## 100 MHz
 set_property -dict {PACKAGE_PIN F14 IOSTANDARD LVCMOS33} [get_ports clk]
 create_clock -name sysclk -period 10.000 [get_ports clk]
 
