@@ -16,7 +16,7 @@ module fpga_simd8 #(
 );
     
     reg  [19:0] dcnt = 0;
-    reg  [3:0]  bs = 0, bp = 0;              // sampled / previous sample
+    reg  [3:0]  bs = 0, bp = 0;         
     reg         t_cin = 0, t_mode = 0, t_auto = 0, t_fast = 0;
     wire        dtick = (dcnt >= DEB_DIV - 1);
     always @(posedge clk) begin
