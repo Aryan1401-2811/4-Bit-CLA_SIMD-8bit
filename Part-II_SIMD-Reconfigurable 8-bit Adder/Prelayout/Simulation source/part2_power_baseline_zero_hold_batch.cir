@@ -1,10 +1,4 @@
-* ============================================================================
-* PART-II PRE-LAYOUT POWER: BASELINE | ZERO_HOLD hold interpretation
-* Registered architecture using final Part-I transistor-level CLA + DFF cells.
-* Average supply power is measured over exactly 10 clock cycles.
-* Run baseline, SIMD0, SIMD1 with the same input waveforms and TCLK.
-* TPD_PS is the measured Q3 worst-case propagation delay for this architecture.
-* ============================================================================
+* p
 .global gnd vdd vdd_inv
 .include "TSMC_180nm.txt"
 .include "part2_cla_cells.inc"
@@ -20,8 +14,6 @@ VDD vdd gnd 1.8
 VX vdd vdd_inv 0
 VCLK CLK gnd PULSE(0 1.8 {0.5*TCLK} {TR} {TR} {0.5*TCLK-TR} {TCLK})
 
-* Identical deterministic input switching activity in all three power decks.
-* Data transitions occur after a rising edge and settle before the next edge.
 VA0 A0 gnd PULSE(0 1.8 {0.1*TCLK} {TR} {TR} {1.0*TCLK-2*TR} {2*TCLK})
 VA1 A1 gnd PULSE(0 1.8 {0.1*TCLK} {TR} {TR} {2.0*TCLK-2*TR} {4*TCLK})
 VA2 A2 gnd PULSE(0 1.8 {0.1*TCLK} {TR} {TR} {4.0*TCLK-2*TR} {8*TCLK})
@@ -40,12 +32,12 @@ VB6 B6 gnd PULSE(1.8 0 {0.1*TCLK} {TR} {TR} {64.0*TCLK-2*TR} {128*TCLK})
 VB7 B7 gnd PULSE(1.8 0 {0.1*TCLK} {TR} {TR} {128.0*TCLK-2*TR} {256*TCLK})
 VCIN CIN gnd PULSE(0 1.8 {0.1*TCLK} {TR} {TR} {TCLK-2*TR} {2*TCLK})
 
-* Full registered circuit (DFF input registers + loaded combinational core + output registers).
+
 XU A0 A1 A2 A3 A4 A5 A6 A7 B0 B1 B2 B3 B4 B5 B6 B7 CIN CLK
 + S0 S1 S2 S3 S4 S5 S6 S7 C4_0 C4_1
 + QS0 QS1 QS2 QS3 QS4 QS5 QS6 QS7 QC4_0 QC4_1 ADD8_PIPE_BASE LAMBDA={LAMBDA}
 
-* Exact 10-clock-cycle average current/power measurement.
+
 .meas tran iavg AVG i(VX) FROM={PSTART} TO={PSTART+10*TCLK}
 .meas tran pavg PARAM='1.8*abs(iavg)'
 .meas tran energy_10cycles PARAM='pavg*10*TCLK'
@@ -56,7 +48,5 @@ XU A0 A1 A2 A3 A4 A5 A6 A7 B0 B1 B2 B3 B4 B5 B6 B7 CIN CLK
 .tran 2p {16*TCLK}
 .save v(CLK) v(CIN) v(S0) v(S1) v(S2) v(S3) v(S4) v(S5) v(S6) v(S7) v(C4_0) v(C4_1)
 + v(QS0) v(QS1) v(QS2) v(QS3) v(QS4) v(QS5) v(QS6) v(QS7) v(QC4_0) v(QC4_1) i(VX)
-
-* Batch-clean version: no .control run; ngspice -b executes the .tran card once.
 
 .end
