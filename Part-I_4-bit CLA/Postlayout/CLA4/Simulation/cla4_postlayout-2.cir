@@ -1,21 +1,13 @@
 cp_cla4_registered_V3_POSTLAYOUT_extracted
-* ============================================================================
-* POST-LAYOUT testbench. The circuit is the Magic-extracted netlist
-* (cla4_pex_flat.spice = CLA4_TOP_V6 flat, with parasitic C). Clock, stimulus,
-* functional vectors and every .meas below are IDENTICAL to the pre-layout file.
-* Net names (CLK, C0, QB0, GN0, C1, C2B, C4, LOUT0..4, QS0..3, QC4 ...) are the
-* labels written by cla4_layout.tcl, so nothing else needed to change.
-* Run:  ngspice -b -o postlayout.log cla4_postlayout.cir
-* ============================================================================
+* z
 .include TSMC_180nm.txt
 
 VDD  vdd gnd 1.8V
 VX   vdd vdd_inv 0V
 
-* Clock: rising edges at 10n, 30n, 50n, ... (period 20n)
 VCLK CLK gnd PULSE(0 1.8 10n 100p 100p 10n 20n)
 
-* ---------------- Stimulus (unchanged) ----------------
+
 
 VA0 A0 gnd PWL(0n 0 21n 0 21.1n 1.8 41n 1.8 41.1n 1.8 61n 1.8
 + 61.1n 1.8 81n 1.8 81.1n 1.8 101n 1.8 101.1n 1.8 121n 1.8
@@ -75,11 +67,9 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 + 131.1n 0 171n 0 171.1n 1.8 251n 1.8
 + 251.1n 0 750n 0)
 
-* ---------------- Extracted layout (replaces all X... instance lines) ----------------
+
 .include cla4_pex_flat.spice
 
-* ---------------- Functional verification ----------------
-* Each output is averaged over the stable interval after its capture edge.
 .meas tran qs0_v0 AVG v(QS0) FROM=32n TO=38n
 .meas tran qs1_v0 AVG v(QS1) FROM=32n TO=38n
 .meas tran qs2_v0 AVG v(QS2) FROM=32n TO=38n
@@ -170,7 +160,6 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran qs3_v14 AVG v(QS3) FROM=312n TO=318n
 .meas tran qc4_v14 AVG v(QC4) FROM=312n TO=318n
 
-* ---------------- C0 direct-path delay measurements ----------------
 
 .meas tran tc0_s0 TRIG v(C0) VAL=0.9 RISE=1 TD=105n TARG v(S0) VAL=0.9 FALL=1 TD=105n
 .meas tran tc0_s1 TRIG v(C0) VAL=0.9 RISE=1 TD=105n TARG v(S1) VAL=0.9 FALL=1 TD=105n
@@ -184,8 +173,6 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran tc0f_s3 TRIG v(C0) VAL=0.9 FALL=1 TD=245n TARG v(S3) VAL=0.9 RISE=1 TD=245n
 .meas tran tc0f_c4 TRIG v(C0) VAL=0.9 FALL=1 TD=245n TARG v(C4) VAL=0.9 FALL=1 TD=245n
 
-* ---------------- B0 combinational-path measurements ----------------
-
 .meas tran tb0r_s0 TRIG v(QB0) VAL=0.9 RISE=1 TD=265n TARG v(S0) VAL=0.9 FALL=1 TD=265n
 .meas tran tb0r_s1 TRIG v(QB0) VAL=0.9 RISE=1 TD=265n TARG v(S1) VAL=0.9 FALL=1 TD=265n
 .meas tran tb0r_s2 TRIG v(QB0) VAL=0.9 RISE=1 TD=265n TARG v(S2) VAL=0.9 FALL=1 TD=265n
@@ -198,7 +185,6 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran tb0f_s3 TRIG v(QB0) VAL=0.9 FALL=1 TD=285n TARG v(S3) VAL=0.9 RISE=1 TD=285n
 .meas tran tb0f_c4 TRIG v(QB0) VAL=0.9 FALL=1 TD=285n TARG v(C4) VAL=0.9 FALL=1 TD=285n
 
-* ---------------- Power and glitch metrics retained from original circuit ----------------
 
 .meas tran iavg AVG i(VX) FROM=30n TO=330n
 .meas tran pavg PARAM='1.8*abs(iavg)'
@@ -209,13 +195,6 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran s3_hazard_min MIN v(S3) FROM=90.5n TO=93n
 .meas tran s3_hazard_width TRIG v(S3) VAL=0.9 FALL=1 TD=90.5n TARG v(S3) VAL=0.9 RISE=1 TD=90.5n
 
-* =====================================================
-* Registered input-to-output paths.
-* Delay is measured from the 0.9 V rising clock crossing to LOUT.
-* The clock crossing occurs at x.05 ns for the selected x ns edge.
-* =====================================================
-
-* ---------------- B0 rising and falling ----------------
 
 .meas tran tb0r_clk_lout0 TRIG v(CLK) VAL=0.9 RISE=1 TD=265n TARG v(LOUT0) VAL=0.9 RISE=1 TD=265n
 .meas tran tb0r_clk_lout1 TRIG v(CLK) VAL=0.9 RISE=1 TD=265n TARG v(LOUT1) VAL=0.9 RISE=1 TD=265n
@@ -241,7 +220,6 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran tc0f_lout3 TRIG v(C0) VAL=0.9 FALL=1 TD=245n TARG v(LOUT3) VAL=0.9 FALL=1 TD=245n
 .meas tran tc0f_lout4 TRIG v(C0) VAL=0.9 FALL=1 TD=245n TARG v(LOUT4) VAL=0.9 RISE=1 TD=245n
 
-* ---------------- A0 falling and rising ----------------
 
 .meas tran ta0f_clk_lout0 TRIG v(CLK) VAL=0.9 RISE=1 TD=325n TARG v(LOUT0) VAL=0.9 FALL=1 TD=325n
 .meas tran ta0f_clk_lout1 TRIG v(CLK) VAL=0.9 RISE=1 TD=325n TARG v(LOUT1) VAL=0.9 FALL=1 TD=325n
@@ -255,7 +233,6 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran ta0r_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=345n TARG v(LOUT3) VAL=0.9 RISE=1 TD=345n
 .meas tran ta0r_clk_lout4 TRIG v(CLK) VAL=0.9 RISE=1 TD=345n TARG v(LOUT4) VAL=0.9 FALL=1 TD=345n
 
-* ---------------- A1 falling and rising ----------------
 
 .meas tran ta1f_clk_lout1 TRIG v(CLK) VAL=0.9 RISE=1 TD=405n TARG v(LOUT1) VAL=0.9 FALL=1 TD=405n
 .meas tran ta1f_clk_lout2 TRIG v(CLK) VAL=0.9 RISE=1 TD=405n TARG v(LOUT2) VAL=0.9 FALL=1 TD=405n
@@ -267,7 +244,6 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran ta1r_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=425n TARG v(LOUT3) VAL=0.9 RISE=1 TD=425n
 .meas tran ta1r_clk_lout4 TRIG v(CLK) VAL=0.9 RISE=1 TD=425n TARG v(LOUT4) VAL=0.9 FALL=1 TD=425n
 
-* ---------------- B1 falling and rising ----------------
 
 .meas tran tb1f_clk_lout1 TRIG v(CLK) VAL=0.9 RISE=1 TD=445n TARG v(LOUT1) VAL=0.9 FALL=1 TD=445n
 .meas tran tb1f_clk_lout2 TRIG v(CLK) VAL=0.9 RISE=1 TD=445n TARG v(LOUT2) VAL=0.9 FALL=1 TD=445n
@@ -279,7 +255,7 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran tb1r_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=465n TARG v(LOUT3) VAL=0.9 RISE=1 TD=465n
 .meas tran tb1r_clk_lout4 TRIG v(CLK) VAL=0.9 RISE=1 TD=465n TARG v(LOUT4) VAL=0.9 FALL=1 TD=465n
 
-* ---------------- B2 rising and falling ----------------
+
 
 .meas tran tb2r_clk_lout2 TRIG v(CLK) VAL=0.9 RISE=1 TD=505n TARG v(LOUT2) VAL=0.9 RISE=1 TD=505n
 .meas tran tb2r_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=505n TARG v(LOUT3) VAL=0.9 RISE=1 TD=505n
@@ -289,7 +265,7 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran tb2f_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=525n TARG v(LOUT3) VAL=0.9 FALL=1 TD=525n
 .meas tran tb2f_clk_lout4 TRIG v(CLK) VAL=0.9 RISE=1 TD=525n TARG v(LOUT4) VAL=0.9 RISE=1 TD=525n
 
-* ---------------- B3 rising and falling ----------------
+
 
 .meas tran tb3r_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=565n TARG v(LOUT3) VAL=0.9 RISE=1 TD=565n
 .meas tran tb3r_clk_lout4 TRIG v(CLK) VAL=0.9 RISE=1 TD=565n TARG v(LOUT4) VAL=0.9 FALL=1 TD=565n
@@ -297,8 +273,6 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran tb3f_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=585n TARG v(LOUT3) VAL=0.9 FALL=1 TD=585n
 .meas tran tb3f_clk_lout4 TRIG v(CLK) VAL=0.9 RISE=1 TD=585n TARG v(LOUT4) VAL=0.9 RISE=1 TD=585n
 
-* ---------------- A2 falling and rising ----------------
-* A=1100, B=0100, C0=0.
 
 .meas tran ta2f_clk_lout2 TRIG v(CLK) VAL=0.9 RISE=1 TD=625n TARG v(LOUT2) VAL=0.9 FALL=1 TD=625n
 .meas tran ta2f_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=625n TARG v(LOUT3) VAL=0.9 FALL=1 TD=625n
@@ -308,8 +282,7 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran ta2r_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=645n TARG v(LOUT3) VAL=0.9 RISE=1 TD=645n
 .meas tran ta2r_clk_lout4 TRIG v(CLK) VAL=0.9 RISE=1 TD=645n TARG v(LOUT4) VAL=0.9 FALL=1 TD=645n
 
-* ---------------- A3 falling and rising ----------------
-* A=1111, B=0111, C0=0.
+
 
 .meas tran ta3f_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=685n TARG v(LOUT3) VAL=0.9 FALL=1 TD=685n
 .meas tran ta3f_clk_lout4 TRIG v(CLK) VAL=0.9 RISE=1 TD=685n TARG v(LOUT4) VAL=0.9 RISE=1 TD=685n
@@ -317,8 +290,6 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran ta3r_clk_lout3 TRIG v(CLK) VAL=0.9 RISE=1 TD=705n TARG v(LOUT3) VAL=0.9 RISE=1 TD=705n
 .meas tran ta3r_clk_lout4 TRIG v(CLK) VAL=0.9 RISE=1 TD=705n TARG v(LOUT4) VAL=0.9 FALL=1 TD=705n
 
-* V3 timing decomposition of the B0-rising path (the V2 critical path).
-* B0 rises at 261.1 ns; the input register captures it at the 270.05 ns clock edge.
 .meas tran v3_clk_qb0 TRIG v(CLK) VAL=0.9 RISE=1 TD=265n TARG v(QB0) VAL=0.9 RISE=1 TD=265n
 .meas tran v3_qb0_gn0 TRIG v(QB0) VAL=0.9 RISE=1 TD=265n TARG v(GN0) VAL=0.9 FALL=1 TD=265n
 .meas tran v3_gn0_c1 TRIG v(GN0) VAL=0.9 FALL=1 TD=265n TARG v(C1) VAL=0.9 RISE=1 TD=265n
@@ -326,7 +297,6 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 .meas tran v3_c2b_c4 TRIG v(C2B) VAL=0.9 FALL=1 TD=265n TARG v(C4) VAL=0.9 RISE=1 TD=265n
 .meas tran v3_c4_lout4 TRIG v(C4) VAL=0.9 RISE=1 TD=265n TARG v(LOUT4) VAL=0.9 FALL=1 TD=265n
 
-* C0-rising path decomposition. This checks the other independent carry input.
 .meas tran v3c0_c0b TRIG v(C0) VAL=0.9 RISE=1 TD=105n TARG v(C0B) VAL=0.9 FALL=1 TD=105n
 .meas tran v3c0_c1 TRIG v(C0B) VAL=0.9 FALL=1 TD=105n TARG v(C1) VAL=0.9 RISE=1 TD=105n
 .meas tran v3c0_c2b TRIG v(C1) VAL=0.9 RISE=1 TD=105n TARG v(C2B) VAL=0.9 FALL=1 TD=105n
@@ -345,19 +315,16 @@ VC0 C0 gnd PWL(0n 0 111n 0 111.1n 1.8 131n 1.8
 
 .control
 
-* Plot title format required by the handout: name-roll-question-part
+
 set curplottitle= Aryan_Jhawar-2025102082-PartI-Q8-PostLayout
 
-* Run complete transient simulation
+
 run
 
-* Waveform export settings
-* SVG output settings (same as Q6)
+
 set hcopydevtype = svg
 set svg_intopts = ( 1600 1000 22 0 1 2 1 )
 set svg_stropts = ( white Arial Arial )
-
-* White background and readable trace colours
 set color0 = white
 set color1 = black
 set color2 = blue
@@ -375,54 +342,38 @@ set color13 = "#FFD700"
 set color14 = "#800080"
 set color15 = "#008B8B"
 
-* Run the complete extracted post-layout simulation
+
 run
 
 
-* ============================================================
-* Q8-1: Complete circuit input waveforms
-* ============================================================
+
 
 set curplottitle = Aryan-Jhawar-2025102082-Q8-Part-I
 
 hardcopy aryan-jhawar-2025102082-q8-part-i-full-circuit-inputs.svg v(CLK)+18 v(C0)+16 v(A3)+14 v(A2)+12 v(A1)+10 v(A0)+8 v(B3)+6 v(B2)+4 v(B1)+2 v(B0) title 'Aryan-Jhawar-2025102082-Q8-Part-I | Post-layout full-circuit input sequence (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 
 
-* ============================================================
-* Q8-2: Registered output waveforms
-* ============================================================
+
 
 set curplottitle = Aryan-Jhawar-2025102082-Q8-Part-I
 
 hardcopy aryan-jhawar-2025102082-q8-part-i-full-circuit-outputs.svg v(QC4)+8 v(QS3)+6 v(QS2)+4 v(QS1)+2 v(QS0) title 'Aryan-Jhawar-2025102082-Q8-Part-I | Post-layout registered outputs QS0-QS3 and QC4 (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 
 
-* ============================================================
-* Q8-3: C0 rising transition (0 -> 1)
-* Around 111.050 ns
-* Maximum delay in this direction: S2 falling = 533.678 ps
-* ============================================================
+
 
 set curplottitle = Aryan-Jhawar-2025102082-Q8-Part-I
 
 hardcopy aryan-jhawar-2025102082-q8-part-i-c0-rising-core-path.svg v(C0)+12 v(S3)+10 v(S2)+8 v(S1)+6 v(S0)+4 v(C4)+2 title 'Aryan-Jhawar-2025102082-Q8-Part-I | C0 rising: sum and carry responses; S2 delay = 533.678 ps' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)' xlimit 110.8n 111.8n
 
 
-* ============================================================
-* Q8-4: C0 falling transition (1 -> 0)
-* Around 251.050 ns
-* Critical delay: S2 rising = 598.658 ps
-* ============================================================
+
 
 set curplottitle = Aryan-Jhawar-2025102082-Q8-Part-I
 
 hardcopy aryan-jhawar-2025102082-q8-part-i-c0-falling-core-path.svg v(C0)+12 v(S3)+10 v(S2)+8 v(S1)+6 v(S0)+4 v(C4)+2 title 'Aryan-Jhawar-2025102082-Q8-Part-I | C0 falling: sum and carry responses; critical S2 delay = 598.658 ps' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)' xlimit 250.8n 251.8n
 
 
-* ============================================================
-* Q8-5: Internal CLG carry-chain response
-* Around the C0 falling critical transition
-* ============================================================
 
 set curplottitle = Aryan-Jhawar-2025102082-Q8-Part-I
 
@@ -430,7 +381,6 @@ hardcopy aryan-jhawar-2025102082-q8-part-i-clg-carry-chain.svg v(C0)+14 v(C0B)+1
 
 .endc
 
-* Export all signals required for the Python stacked plots
 *wrdata cp_cla4_registered_V3_POSTLAYOUT_waveforms.txt v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(CLK) v(C0) v(QA0) v(QA1) v(QA2) v(QA3) v(QB0) v(QB1) v(QB2) v(QB3) v(P0) v(P1) v(P2) v(P3) v(G1) v(G2) v(G3) v(PC1) v(PC2) v(PC3) v(PCN0) v(PCN2) v(GN0) v(GN2) v(C0B) v(C1) v(C2B) v(C2) v(C3) v(PC23B) v(G23B) v(S0) v(S1) v(S2) v(S3) v(C4) v(LOUT0) v(LOUT1) v(LOUT2) v(LOUT3) v(LOUT4) v(QS0) v(QS1) v(QS2) v(QS3) v(QC4) i(VX)
 
 
