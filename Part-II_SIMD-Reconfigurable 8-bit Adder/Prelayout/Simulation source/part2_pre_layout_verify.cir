@@ -1,15 +1,4 @@
-* ============================================================================
-* PART-II PRE-LAYOUT: FINAL PART-I TRANSISTOR-LEVEL CLA + SIMD verification
-* This deck performs: 10 registered functional vectors, carry-isolation tests,
-* Mode-0 baseline/SIMD delay in both directions and all outputs, Mode-1 upper
-* and lower lane delay, Q4(a) Cin0-to-S7 penalty, and fmax estimates.
-*
-* Include files must be in this directory:
-*   TSMC_180nm.txt, part2_cla_cells.inc, part2_adders.inc, part2_registered.inc
-*
-* Circuit logic/sizing is reused from final Part-I. No transistor widths changed.
-* Supply=1.8V, lambda=0.09um, channel length=0.18um.
-* ============================================================================
+* p
 .global gnd vdd vdd_inv
 .include "TSMC_180nm.txt"
 .include "part2_cla_cells.inc"
@@ -24,12 +13,7 @@
 VDD vdd gnd 1.8
 VX vdd vdd_inv 0
 
-* ---------------------------------------------------------------------------
-* A. REGISTERED FUNCTIONAL VERIFICATION (10 vectors from earlier report)
-* Operand A/B changes just after a clock edge. Cin and SIMD_MODE are delayed
-* by one cycle so each external carry/control value aligns with registered A/B
-* at the output-register capture edge. Sample outputs 0.3*T after capture.
-* ---------------------------------------------------------------------------
+
 VCLK_FUNC CLK_FUNC gnd PULSE(0 1.8 5n 100p 100p 4.9n 10n)
 VFA0 FA0 gnd PWL(0.000n 1.8 16.050n 1.8 16.150n 0.0 26.050n 0.0
 + 26.150n 1.8 66.050n 1.8 66.150n 0.0 86.050n 0.0
@@ -82,18 +66,15 @@ VFCIN FCIN gnd PWL(0.000n 0.0 16.050n 0.0 16.150n 1.8 26.050n 1.8
 VFMODE FMODE gnd PWL(0.000n 0.0 56.050n 0.0 56.150n 1.8 96.050n 1.8
 + 96.150n 0.0 140.000n 0.0)
 
-* Baseline direct 8-bit registered adder (inter-block carry is ungated).
 XFB FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN CLK_FUNC
 + BCS0 BCS1 BCS2 BCS3 BCS4 BCS5 BCS6 BCS7 BC4_0 BC4_1
 + BQS0 BQS1 BQS2 BQS3 BQS4 BQS5 BQS6 BQS7 BQC4_0 BQC4_1 ADD8_PIPE_BASE LAMBDA={LAMBDA}
 
-* SIMD registered adder: upper CIN = C4_0 AND NOT(SIMD_MODE).
 XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE CLK_FUNC
 + SCS0 SCS1 SCS2 SCS3 SCS4 SCS5 SCS6 SCS7 SC4_0 SC4_1
 + SQS0 SQS1 SQS2 SQS3 SQS4 SQS5 SQS6 SQS7 SQC4_0 SQC4_1 FCIN_HI ADD8_PIPE_SIMD LAMBDA={LAMBDA}
 
-* Ten test vectors and expected results:
-* T1: A=0xFF, B=0x01, Cin=0, mode=0; baseline=0x00, SIMD=0x00, sample=18.0ns
+
 .meas tran b_t1_s0 FIND v(BQS0) AT=18.0n
 .meas tran b_t1_s1 FIND v(BQS1) AT=18.0n
 .meas tran b_t1_s2 FIND v(BQS2) AT=18.0n
@@ -117,7 +98,6 @@ XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE C
 .meas tran s_t1_c41 FIND v(SQC4_1) AT=18.0n
 .meas tran s_t1_err PARAM='abs(s_t1_s0-0.0)+abs(s_t1_s1-0.0)+abs(s_t1_s2-0.0)+abs(s_t1_s3-0.0)+abs(s_t1_s4-0.0)+abs(s_t1_s5-0.0)+abs(s_t1_s6-0.0)+abs(s_t1_s7-0.0)+abs(s_t1_c40-1.8)+abs(s_t1_c41-1.8)'
 
-* T2: A=0x65, B=0x15, Cin=1, mode=0; baseline=0x7B, SIMD=0x7B, sample=28.0ns
 .meas tran b_t2_s0 FIND v(BQS0) AT=28.0n
 .meas tran b_t2_s1 FIND v(BQS1) AT=28.0n
 .meas tran b_t2_s2 FIND v(BQS2) AT=28.0n
@@ -141,7 +121,6 @@ XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE C
 .meas tran s_t2_c41 FIND v(SQC4_1) AT=28.0n
 .meas tran s_t2_err PARAM='abs(s_t2_s0-1.8)+abs(s_t2_s1-1.8)+abs(s_t2_s2-0.0)+abs(s_t2_s3-1.8)+abs(s_t2_s4-1.8)+abs(s_t2_s5-1.8)+abs(s_t2_s6-1.8)+abs(s_t2_s7-0.0)+abs(s_t2_c40-0.0)+abs(s_t2_c41-0.0)'
 
-* T3: A=0xAA, B=0x55, Cin=0, mode=0; baseline=0xFF, SIMD=0xFF, sample=38.0ns
 .meas tran b_t3_s0 FIND v(BQS0) AT=38.0n
 .meas tran b_t3_s1 FIND v(BQS1) AT=38.0n
 .meas tran b_t3_s2 FIND v(BQS2) AT=38.0n
@@ -165,7 +144,6 @@ XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE C
 .meas tran s_t3_c41 FIND v(SQC4_1) AT=38.0n
 .meas tran s_t3_err PARAM='abs(s_t3_s0-1.8)+abs(s_t3_s1-1.8)+abs(s_t3_s2-1.8)+abs(s_t3_s3-1.8)+abs(s_t3_s4-1.8)+abs(s_t3_s5-1.8)+abs(s_t3_s6-1.8)+abs(s_t3_s7-1.8)+abs(s_t3_c40-0.0)+abs(s_t3_c41-0.0)'
 
-* T4: A=0xFF, B=0xFF, Cin=1, mode=0; baseline=0xFF, SIMD=0xFF, sample=48.0ns
 .meas tran b_t4_s0 FIND v(BQS0) AT=48.0n
 .meas tran b_t4_s1 FIND v(BQS1) AT=48.0n
 .meas tran b_t4_s2 FIND v(BQS2) AT=48.0n
@@ -189,7 +167,6 @@ XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE C
 .meas tran s_t4_c41 FIND v(SQC4_1) AT=48.0n
 .meas tran s_t4_err PARAM='abs(s_t4_s0-1.8)+abs(s_t4_s1-1.8)+abs(s_t4_s2-1.8)+abs(s_t4_s3-1.8)+abs(s_t4_s4-1.8)+abs(s_t4_s5-1.8)+abs(s_t4_s6-1.8)+abs(s_t4_s7-1.8)+abs(s_t4_c40-1.8)+abs(s_t4_c41-1.8)'
 
-* T5: A=0x0F, B=0x01, Cin=0, mode=0; baseline=0x10, SIMD=0x10, sample=58.0ns
 .meas tran b_t5_s0 FIND v(BQS0) AT=58.0n
 .meas tran b_t5_s1 FIND v(BQS1) AT=58.0n
 .meas tran b_t5_s2 FIND v(BQS2) AT=58.0n
@@ -213,7 +190,7 @@ XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE C
 .meas tran s_t5_c41 FIND v(SQC4_1) AT=58.0n
 .meas tran s_t5_err PARAM='abs(s_t5_s0-0.0)+abs(s_t5_s1-0.0)+abs(s_t5_s2-0.0)+abs(s_t5_s3-0.0)+abs(s_t5_s4-1.8)+abs(s_t5_s5-0.0)+abs(s_t5_s6-0.0)+abs(s_t5_s7-0.0)+abs(s_t5_c40-1.8)+abs(s_t5_c41-0.0)'
 
-* T6: A=0x0F, B=0x01, Cin=0, mode=1; baseline=0x10, SIMD=0x00, sample=68.0ns
+
 .meas tran b_t6_s0 FIND v(BQS0) AT=68.0n
 .meas tran b_t6_s1 FIND v(BQS1) AT=68.0n
 .meas tran b_t6_s2 FIND v(BQS2) AT=68.0n
@@ -237,7 +214,7 @@ XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE C
 .meas tran s_t6_c41 FIND v(SQC4_1) AT=68.0n
 .meas tran s_t6_err PARAM='abs(s_t6_s0-0.0)+abs(s_t6_s1-0.0)+abs(s_t6_s2-0.0)+abs(s_t6_s3-0.0)+abs(s_t6_s4-0.0)+abs(s_t6_s5-0.0)+abs(s_t6_s6-0.0)+abs(s_t6_s7-0.0)+abs(s_t6_c40-1.8)+abs(s_t6_c41-0.0)'
 
-* T7: A=0x6F, B=0x31, Cin=0, mode=1; baseline=0xA0, SIMD=0x90, sample=78.0ns
+
 .meas tran b_t7_s0 FIND v(BQS0) AT=78.0n
 .meas tran b_t7_s1 FIND v(BQS1) AT=78.0n
 .meas tran b_t7_s2 FIND v(BQS2) AT=78.0n
@@ -261,7 +238,7 @@ XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE C
 .meas tran s_t7_c41 FIND v(SQC4_1) AT=78.0n
 .meas tran s_t7_err PARAM='abs(s_t7_s0-0.0)+abs(s_t7_s1-0.0)+abs(s_t7_s2-0.0)+abs(s_t7_s3-0.0)+abs(s_t7_s4-1.8)+abs(s_t7_s5-0.0)+abs(s_t7_s6-0.0)+abs(s_t7_s7-1.8)+abs(s_t7_c40-1.8)+abs(s_t7_c41-0.0)'
 
-* T8: A=0xF8, B=0xF8, Cin=1, mode=1; baseline=0xF1, SIMD=0xE1, sample=88.0ns
+
 .meas tran b_t8_s0 FIND v(BQS0) AT=88.0n
 .meas tran b_t8_s1 FIND v(BQS1) AT=88.0n
 .meas tran b_t8_s2 FIND v(BQS2) AT=88.0n
@@ -285,7 +262,7 @@ XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE C
 .meas tran s_t8_c41 FIND v(SQC4_1) AT=88.0n
 .meas tran s_t8_err PARAM='abs(s_t8_s0-1.8)+abs(s_t8_s1-0.0)+abs(s_t8_s2-0.0)+abs(s_t8_s3-0.0)+abs(s_t8_s4-0.0)+abs(s_t8_s5-1.8)+abs(s_t8_s6-1.8)+abs(s_t8_s7-1.8)+abs(s_t8_c40-1.8)+abs(s_t8_c41-1.8)'
 
-* T9: A=0x5A, B=0xA5, Cin=1, mode=1; baseline=0x00, SIMD=0xF0, sample=98.0ns
+
 .meas tran b_t9_s0 FIND v(BQS0) AT=98.0n
 .meas tran b_t9_s1 FIND v(BQS1) AT=98.0n
 .meas tran b_t9_s2 FIND v(BQS2) AT=98.0n
@@ -309,7 +286,6 @@ XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE C
 .meas tran s_t9_c41 FIND v(SQC4_1) AT=98.0n
 .meas tran s_t9_err PARAM='abs(s_t9_s0-0.0)+abs(s_t9_s1-0.0)+abs(s_t9_s2-0.0)+abs(s_t9_s3-0.0)+abs(s_t9_s4-1.8)+abs(s_t9_s5-1.8)+abs(s_t9_s6-1.8)+abs(s_t9_s7-1.8)+abs(s_t9_c40-1.8)+abs(s_t9_c41-0.0)'
 
-* T10: A=0x6F, B=0x31, Cin=0, mode=0; baseline=0xA0, SIMD=0xA0, sample=108.0ns
 .meas tran b_t10_s0 FIND v(BQS0) AT=108.0n
 .meas tran b_t10_s1 FIND v(BQS1) AT=108.0n
 .meas tran b_t10_s2 FIND v(BQS2) AT=108.0n
@@ -337,13 +313,7 @@ XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE C
 .meas tran simd_func_err_total PARAM='s_t1_err+s_t2_err+s_t3_err+s_t4_err+s_t5_err+s_t6_err+s_t7_err+s_t8_err+s_t9_err+s_t10_err'
 .meas tran func_err_total PARAM='baseline_func_err_total+simd_func_err_total'
 
-* Carry-control and registered functional waveforms are exported below.
 
-* ---------------------------------------------------------------------------
-* B. COMBINATIONAL PROPAGATION DELAY TESTS WITH SPECIFIED INVERTER LOADS
-* Delay measurement: 0.9V (50% VDD) trigger-to-target. Mode 0 uses A=FF,B=00.
-* Mode 1 separately tests the upper and lower 4-bit independent lanes.
-* ---------------------------------------------------------------------------
 VDA0 DA0 gnd 1.8
 VDA1 DA1 gnd 1.8
 VDA2 DA2 gnd 1.8
@@ -366,7 +336,7 @@ VDMODE DMODE gnd PWL(0n 0 40.0n 0 40.2n 1.8 140n 1.8)
 XDBASE DA0 DA1 DA2 DA3 DA4 DA5 DA6 DA7 DB0 DB1 DB2 DB3 DB4 DB5 DB6 DB7 DCIN DBS0 DBS1 DBS2 DBS3 DBS4 DBS5 DBS6 DBS7 DBC4 DBC8 ADD8_BASE LAMBDA={LAMBDA}
 XDSIMD DA0 DA1 DA2 DA3 DA4 DA5 DA6 DA7 DB0 DB1 DB2 DB3 DB4 DB5 DB6 DB7 DCIN DMODE DSS0 DSS1 DSS2 DSS3 DSS4 DSS5 DSS6 DSS7 DSC4 DSC8 DCIN_HI ADD8_SIMD_MON LAMBDA={LAMBDA}
 
-* Output inverter loads, Wp/Wn=20lambda/10lambda, L=2lambda (Part-I size).
+
 XLDB0 DBS0 DBLOAD0 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
 XLDB1 DBS1 DBLOAD1 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
 XLDB2 DBS2 DBLOAD2 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
@@ -388,13 +358,12 @@ XLDS7 DSS7 DSLOAD7 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
 XLDSC4 DSC4 DSLOADC4 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
 XLDSC8 DSC8 DSLOADC8 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
 
-* Q4(a): specified Cin0 rising 0->1, S7 falling, with A=FF and B=00.
+
 .meas tran td_base_cin_s7_rise TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS7) VAL=0.9 FALL=1 TD=9n
 .meas tran td_simd0_cin_s7_rise TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSS7) VAL=0.9 FALL=1 TD=9n
 .meas tran delay_penalty_ps PARAM='(td_simd0_cin_s7_rise-td_base_cin_s7_rise)*1e12'
 .meas tran delay_penalty_pct PARAM='100*(td_simd0_cin_s7_rise-td_base_cin_s7_rise)/td_base_cin_s7_rise'
 
-* Mode-0 rising C0: S0..S7 fall; C4 and C8 rise. Measure every output.
 .meas tran base_r_s0 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS0) VAL=0.9 FALL=1 TD=9n
 .meas tran base_r_s1 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS1) VAL=0.9 FALL=1 TD=9n
 .meas tran base_r_s2 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS2) VAL=0.9 FALL=1 TD=9n
@@ -502,7 +471,6 @@ XLDSC8 DSC8 DSLOADC8 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
 .meas tran tpd_baseline_mode0_wc PARAM='(base_r_max+base_f_max+abs(base_r_max-base_f_max))/2'
 .meas tran tpd_simd0_mode0_wc PARAM='(simd0_r_max+simd0_f_max+abs(simd0_r_max-simd0_f_max))/2'
 
-* Mode-1 upper lane: A[7:4]=F, B5..7=0; B4 toggles. Cin_hi is forced low.
 .meas tran simd1_hi_r_s4 TRIG v(DB4) VAL=0.9 RISE=1 TD=59n TARG v(DSS4) VAL=0.9 FALL=1 TD=59n
 .meas tran simd1_hi_r_s5 TRIG v(DB4) VAL=0.9 RISE=1 TD=59n TARG v(DSS5) VAL=0.9 FALL=1 TD=59n
 .meas tran simd1_hi_r_s6 TRIG v(DB4) VAL=0.9 RISE=1 TD=59n TARG v(DSS6) VAL=0.9 FALL=1 TD=59n
@@ -515,7 +483,7 @@ XLDSC8 DSC8 DSLOADC8 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
 .meas tran simd1_hi_f_s7 TRIG v(DB4) VAL=0.9 FALL=1 TD=79n TARG v(DSS7) VAL=0.9 RISE=1 TD=79n
 .meas tran simd1_hi_f_c8 TRIG v(DB4) VAL=0.9 FALL=1 TD=79n TARG v(DSC8) VAL=0.9 FALL=1 TD=79n
 
-* Mode-1 lower lane: C0 toggles while upper lane stays isolated.
+
 .meas tran simd1_lo_r_s0 TRIG v(DCIN) VAL=0.9 RISE=1 TD=99n TARG v(DSS0) VAL=0.9 FALL=1 TD=99n
 .meas tran simd1_lo_r_s1 TRIG v(DCIN) VAL=0.9 RISE=1 TD=99n TARG v(DSS1) VAL=0.9 FALL=1 TD=99n
 .meas tran simd1_lo_r_s2 TRIG v(DCIN) VAL=0.9 RISE=1 TD=99n TARG v(DSS2) VAL=0.9 FALL=1 TD=99n
@@ -532,14 +500,14 @@ XLDSC8 DSC8 DSLOADC8 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
 .meas tran tpd_simd1_wc2 PARAM='(simd1_lo_r_max+simd1_lo_f_max+abs(simd1_lo_r_max-simd1_lo_f_max))/2'
 .meas tran tpd_simd1_mode1_wc PARAM='(tpd_simd1_wc+tpd_simd1_wc2+abs(tpd_simd1_wc-tpd_simd1_wc2))/2'
 
-* Carry-gating verification: Mode 0 must pass lower carry; Mode 1 must block it.
+
 .meas tran mode0_upper_cin_max MAX v(DCIN_HI) FROM=10n TO=20n
 .meas tran mode1_upper_cin_max MAX v(DCIN_HI) FROM=100n TO=125n
 .meas tran mode1_upper_carry_max MAX v(DSC8) FROM=100n TO=125n
 .meas tran mode1_upper_s7_min MIN v(DSS7) FROM=100n TO=125n
 .meas tran mode1_lower_carry_max MAX v(DSC4) FROM=100n TO=125n
 
-* Common fmax from the slowest SIMD 8-bit mode (Mode 0), using handout formula.
+
 .meas tran TCLK_SIGNED PARAM='tpd_simd0_mode0_wc+TSETUP+THOLD_SIGNED'
 .meas tran TCLK_ZERO PARAM='tpd_simd0_mode0_wc+TSETUP+THOLD_ZERO'
 .meas tran FMAX_SIGNED_MHz PARAM='1e-6/TCLK_SIGNED'
