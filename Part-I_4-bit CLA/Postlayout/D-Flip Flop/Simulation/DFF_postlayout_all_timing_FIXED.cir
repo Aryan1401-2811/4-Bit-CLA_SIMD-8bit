@@ -1,18 +1,4 @@
-* =============================================================
-* SINGLE-RUN MAGIC-EXTRACTED DFF POST-LAYOUT TIMING CHARACTERIZATION
-* Includes setup sweep, signed-hold sweep, and clock-to-Q rising/falling.
-* Extracted cell: DFF_10_20_V6_TB (from DFF_10_20_V6_TB_pex.spice)
-* Process: TSMC 180 nm model; VDD=1.8 V; lambda=90 nm; L=180 nm.
-* External Q load: 10 fF per DFF instance, plus extracted PEX capacitances.
-* Data/clock transition: 100 ps; timing measured at 50% VDD = 0.9 V.
-* Clock rising edges at 2.05 ns and 22.05 ns; second edge is characterized.
-* Q average is sampled from 24.0 ns to 24.9 ns.
-* Setup offset = CLK50 - D50. Hold offset = D50 - CLK50 (signed).
-* Expected setup Q: D rising => HIGH; D falling => LOW.
-* Expected hold Q: D rising after edge => LOW; D falling after edge => HIGH.
-* Clock-to-Q uses D stable well before the characterized clock edge.
-* One shared clock and one transient run evaluate all independent DFF instances.
-* =============================================================
+* z
 .include TSMC_180nm.txt
 .include DFF_10_20_V6_TB_pex.spice
 
@@ -20,41 +6,36 @@
 VDD vdd_inv 0 1.8
 VCLK CLK 0 PULSE(0 1.8 2n 100p 100p 10n 20n)
 
-* ===================== SETUP-TIME SWEEP =====================
 
-* ---------------- SETUP-TIME SWEEP ----------------
-* Data transition is before the active clock edge. Q must capture new D.
-* setup_ps = t(CLK50)-t(D50); candidates are 0..150 ps at 5 ps spacing,
-* then coarser large values to confirm a clear passing region.
 VSU_R_0000 SU_R_0000_D 0 PWL(0n 0.0 22.000000n 0.0 22.100000n 1.8 26n 1.8)
 XSU_R_0000 SU_R_0000_D CLK Q_SU_R_0000 vdd_inv 0 DFF_10_20_V6_TB
 CLOAD_SU_R_0000 Q_SU_R_0000 0 10f
-* SU_R_0000: D 0->1, setup=0 ps, expected Q=HIGH
+
 .meas tran q_su_r_0000 AVG v(Q_SU_R_0000) FROM=24n TO=24.9n
 VSU_F_0000 SU_F_0000_D 0 PWL(0n 1.8 22.000000n 1.8 22.100000n 0.0 26n 0.0)
 XSU_F_0000 SU_F_0000_D CLK Q_SU_F_0000 vdd_inv 0 DFF_10_20_V6_TB
 CLOAD_SU_F_0000 Q_SU_F_0000 0 10f
-* SU_F_0000: D 1->0, setup=0 ps, expected Q=LOW
+
 .meas tran q_su_f_0000 AVG v(Q_SU_F_0000) FROM=24n TO=24.9n
 VSU_R_0005 SU_R_0005_D 0 PWL(0n 0.0 21.995000n 0.0 22.095000n 1.8 26n 1.8)
 XSU_R_0005 SU_R_0005_D CLK Q_SU_R_0005 vdd_inv 0 DFF_10_20_V6_TB
 CLOAD_SU_R_0005 Q_SU_R_0005 0 10f
-* SU_R_0005: D 0->1, setup=5 ps, expected Q=HIGH
+
 .meas tran q_su_r_0005 AVG v(Q_SU_R_0005) FROM=24n TO=24.9n
 VSU_F_0005 SU_F_0005_D 0 PWL(0n 1.8 21.995000n 1.8 22.095000n 0.0 26n 0.0)
 XSU_F_0005 SU_F_0005_D CLK Q_SU_F_0005 vdd_inv 0 DFF_10_20_V6_TB
 CLOAD_SU_F_0005 Q_SU_F_0005 0 10f
-* SU_F_0005: D 1->0, setup=5 ps, expected Q=LOW
+
 .meas tran q_su_f_0005 AVG v(Q_SU_F_0005) FROM=24n TO=24.9n
 VSU_R_0010 SU_R_0010_D 0 PWL(0n 0.0 21.990000n 0.0 22.090000n 1.8 26n 1.8)
 XSU_R_0010 SU_R_0010_D CLK Q_SU_R_0010 vdd_inv 0 DFF_10_20_V6_TB
 CLOAD_SU_R_0010 Q_SU_R_0010 0 10f
-* SU_R_0010: D 0->1, setup=10 ps, expected Q=HIGH
+
 .meas tran q_su_r_0010 AVG v(Q_SU_R_0010) FROM=24n TO=24.9n
 VSU_F_0010 SU_F_0010_D 0 PWL(0n 1.8 21.990000n 1.8 22.090000n 0.0 26n 0.0)
 XSU_F_0010 SU_F_0010_D CLK Q_SU_F_0010 vdd_inv 0 DFF_10_20_V6_TB
 CLOAD_SU_F_0010 Q_SU_F_0010 0 10f
-* SU_F_0010: D 1->0, setup=10 ps, expected Q=LOW
+
 .meas tran q_su_f_0010 AVG v(Q_SU_F_0010) FROM=24n TO=24.9n
 VSU_R_0015 SU_R_0015_D 0 PWL(0n 0.0 21.985000n 0.0 22.085000n 1.8 26n 1.8)
 XSU_R_0015 SU_R_0015_D CLK Q_SU_R_0015 vdd_inv 0 DFF_10_20_V6_TB
@@ -417,14 +398,6 @@ CLOAD_SU_F_1000 Q_SU_F_1000 0 10f
 * SU_F_1000: D 1->0, setup=1000 ps, expected Q=LOW
 .meas tran q_su_f_1000 AVG v(Q_SU_F_1000) FROM=24n TO=24.9n
 
-
-* ===================== SIGNED HOLD-TIME SWEEP =====================
-
-* ---------------- SIGNED HOLD-TIME SWEEP ----------------
-* Data transition may be before or after the active clock edge.
-* hold_offset_ps = t(D 50%)-t(CLK 50%); negative values are included.
-* For hold-R, D starts 0 and rises; correct held value is Q=0.
-* For hold-F, D starts 1 and falls; correct held value is Q=1.
 VHO_R_M150 HO_R_M150_D 0 PWL(0n 0.0 21.850000n 0.0 21.950000n 1.8 26n 1.8)
 XHO_R_M150 HO_R_M150_D CLK Q_HO_R_M150 vdd_inv 0 DFF_10_20_V6_TB
 CLOAD_HO_R_M150 Q_HO_R_M150 0 10f
@@ -937,11 +910,7 @@ CLOAD_HO_F_P100 Q_HO_F_P100 0 10f
 .meas tran q_ho_f_p100 AVG v(Q_HO_F_P100) FROM=24n TO=24.9n
 
 
-* ===================== CLOCK-TO-Q CHARACTERIZATION =====================
 
-* ---------------- CLOCK-TO-Q CHARACTERIZATION ----------------
-* D is changed 3.05 ns before the measured clock 50% crossing.
-* First clock edge initializes the DFF; second rising edge is measured.
 VCQ_R CQ_R_D 0 PWL(0n 0.0 18.950n 0.0 19.050n 1.8 26n 1.8)
 XCQ_R CQ_R_D CLK Q_CQ_R vdd_inv 0 DFF_10_20_V6_TB
 CLOAD_CQ_R Q_CQ_R 0 10f
@@ -952,8 +921,7 @@ CLOAD_CQ_F Q_CQ_F 0 10f
 .meas tran tcq_f TRIG v(CLK) VAL=0.9 RISE=1 TD=20n TARG v(Q_CQ_F) VAL=0.9 FALL=1 TD=20n
 
 
-* ===================== SINGLE TRANSIENT ANALYSIS =====================
-* Transient is launched once by the control-block tran command below.
+
 
 .save v(CLK) v(CQ_F_D) v(CQ_R_D) v(HO_F_M005_D) v(HO_F_M010_D) v(HO_F_M015_D) v(HO_F_M020_D) v(HO_F_M025_D)
 + v(HO_F_M030_D) v(HO_F_M035_D) v(HO_F_M040_D) v(HO_F_M045_D) v(HO_F_M050_D) v(HO_F_M055_D) v(HO_F_M060_D) v(HO_F_M065_D)
@@ -1004,7 +972,7 @@ CLOAD_CQ_F Q_CQ_F 0 10f
 
 .control
 tran 1p 26n 0 1p
-echo ===== ALL POST-LAYOUT DFF TIMING SWEEPS COMPLETE =====
+
 echo Setup: inspect q_su_r_* and q_su_f_* averages; expected HIGH/LOW respectively.
 echo Hold: inspect q_ho_r_* and q_ho_f_* averages; expected LOW/HIGH respectively.
 echo Clock-to-Q values are tcq_r and tcq_f (10 fF output load).
