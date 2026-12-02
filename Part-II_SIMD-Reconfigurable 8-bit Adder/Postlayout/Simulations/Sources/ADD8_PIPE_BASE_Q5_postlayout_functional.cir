@@ -1,15 +1,4 @@
-* ============================================================================
-* PART-II POST-LAYOUT REGISTERED FUNCTIONAL TEST
-* Design: ADD8_PIPE_BASE_Q5
-* FIXED DECK: no redundant VGND source; duplicate VCIN PWL point removed.
-* Uses the MAGIC-extracted flat PEX generated from ADD8_PIPE_BASE_Q5.ext
-* The 10 Part-II test vectors and input timing are copied from the final
-* Part-II pre-layout master verification deck.  Supply = 1.8 V.
-*
-* Outputs sampled at 18, 28, ... 108 ns, matching the one-cycle pipeline.
-* Each vector error sums absolute rail errors on S[7:0], C4_0 and C4_1.
-* A correct vector should have error close to zero (allow for analog residue).
-* ============================================================================
+* z
 
 .option noacct
 .global gnd vdd_inv
