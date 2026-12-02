@@ -1,5 +1,4 @@
-* Q5 PG4 post-layout functional testbench: 256 exhaustive A[3:0],B[3:0] combinations; sum-propagate, generate, carry-propagate and complemented outputs.
-* Post-layout functional verification using the MAGIC-extracted Q5 block PEX.
+* Q5 PG4 
 .include TSMC_180nm.txt
 .option scale=90n
 .global gnd vdd vdd_inv
@@ -9,7 +8,7 @@ VX vdd vdd_inv 0
 .temp 27
 
 
-* Exact gate and block subcircuits extracted from the final full-circuit netlist.
+
 .subckt INV A Y params: LAMBDA=0.09u width_N=0.9u width_P=1.8u
 MP1 Y A vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
 + AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
@@ -107,7 +106,7 @@ XI1 N Y INV LAMBDA={LAMBDA} width_N=1.8u width_P=3.6u
 
 
 .include PG4_Q5_pex_subckt.spice
-* ---------------- Standalone DUT and stimulus ----------------
+
 VA0 A0 gnd PWL(0n 0
 + 1n 0 1.1n 0 11n 0 11.1n 0 21n 0 21.1n 0
 + 31n 0 31.1n 0 41n 0 41.1n 0 51n 0 51.1n 0
@@ -864,12 +863,7 @@ set wr_singlescale
 set wr_vecnames
 set numdgt=7
 wrdata Q5_PG4_waveforms.txt v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(P0) v(P1) v(P2) v(P3) v(G1) v(G2) v(G3) v(PC1) v(PC2) v(PC3) v(PCN0) v(PCN2) v(GN0) v(GN2) v(VALID) v(ERRCHK) v(P0REF) v(P1REF) v(P2REF) v(P3REF) v(G1REF) v(G2REF) v(G3REF) v(PC1REF) v(PC2REF) v(PC3REF) v(PCN0REF) v(PCN2REF) v(GN0REF) v(GN2REF) v(E_P0) v(E_P1) v(E_P2) v(E_P3) v(E_G1) v(E_G2) v(E_G3) v(E_PC1) v(E_PC2) v(E_PC3) v(E_PCN0) v(E_PCN2) v(E_GN0) v(E_GN2)
-* ------------------------------------------------------------
-* NGSPICE-native STACKED report plots (white SVG background).
-* Every trace is vertically offset by 2.0 V for legible stacked lanes.
-* This is a display-only offset; circuit voltages and .meas results are unchanged.
-* Student: Aryan Jhawar | Roll No.: 2025102082
-* Required handout plot identifier: Aryan-Jhawar-2025102082-Q5-Part-I
+
 set hcopydevtype = svg
 set svg_intopts = ( 1600 1000 22 0 1 2 1 )
 set svg_stropts = ( white Arial Arial )
@@ -890,19 +884,17 @@ set color13 = "#FFD700"
 set color14 = "#800080"
 set color15 = "#008B8B"
 
-* PG4 - A and B input operands (stacked)
+
 set curplottitle = Aryan-Jhawar-2025102082-Q5-Part-I
 hardcopy Aryan-Jhawar-2025102082-Q5-Part-I-PG4-INPUTS.svg v(A3)+14 v(A2)+12 v(A1)+10 v(A0)+8 v(B3)+6 v(B2)+4 v(B1)+2 v(B0) title 'Aryan-Jhawar-2025102082-Q5-Part-I | PG4 - A and B input operands (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 
-* PG4 - XOR sum-propagate outputs (stacked)
+
 set curplottitle = Aryan-Jhawar-2025102082-Q5-Part-I
 hardcopy Aryan-Jhawar-2025102082-Q5-Part-I-PG4-SUM-PROPAGATE.svg v(P3)+6 v(P2)+4 v(P1)+2 v(P0) title 'Aryan-Jhawar-2025102082-Q5-Part-I | PG4 - XOR sum-propagate outputs (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 
-* PG4 - Generate and carry-propagate terms (stacked)
 set curplottitle = Aryan-Jhawar-2025102082-Q5-Part-I
 hardcopy Aryan-Jhawar-2025102082-Q5-Part-I-PG4-CARRY-GENERATE-PROPAGATE.svg v(G3)+10 v(G2)+8 v(G1)+6 v(PC3)+4 v(PC2)+2 v(PC1) title 'Aryan-Jhawar-2025102082-Q5-Part-I | PG4 - Generate and carry-propagate terms (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 
-* PG4 - Complemented carry terms (stacked)
 set curplottitle = Aryan-Jhawar-2025102082-Q5-Part-I
 hardcopy Aryan-Jhawar-2025102082-Q5-Part-I-PG4-COMPLEMENTED-CARRY-TERMS.svg v(PCN2)+6 v(PCN0)+4 v(GN2)+2 v(GN0) title 'Aryan-Jhawar-2025102082-Q5-Part-I | PG4 - Complemented carry terms (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 .endc
