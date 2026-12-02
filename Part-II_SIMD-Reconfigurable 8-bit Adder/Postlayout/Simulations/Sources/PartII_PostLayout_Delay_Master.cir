@@ -1,27 +1,4 @@
-* ============================================================================
-* PART-II POST-LAYOUT COMBINATIONAL DELAY MASTER TEST
-* Self-contained: contains TSMC 180 nm models and both MAGIC-extracted PEXs.
-* Baseline direct 8-bit CLA and SIMD-reconfigurable 8-bit CLA are tested
-* in parallel in one transient run.
-*
-* Delay conditions follow the course brief / established pre-layout deck:
-*   VDD = 1.8 V; 50% VDD crossing = 0.9 V.
-*   Every S[7:0], C4 and C8 output drives a Wp/Wn=20lambda/10lambda inverter
-*   load (Wp=1.8um, Wn=0.9um, L=0.18um at lambda=0.09um).
-*
-* Measured cases:
-*   Baseline Mode-0: Cin rising and falling, A=0xFF, B=0x00.
-*   SIMD Mode-0:     Cin rising and falling, A=0xFF, B=0x00.
-*   SIMD Mode-1 upper lane: B4 rising/falling, A[7:4]=0xF, B[7:5]=0.
-*   SIMD Mode-1 lower lane: Cin rising/falling, A[3:0]=0xF, B[3:0]=0.
-*
-* Setup/hold sourced from the completed post-layout DFF sweep:
-*   setup=70ps (5ps sweep resolution), signed hold=-40ps.
-* Also reports conservative fmax assuming zero hold time.
-* No .control run is used: one .tran card means one transient analysis.
-* Run: ngspice -b -r PartII_PostLayout_Delay_Master.raw
-*                         PartII_PostLayout_Delay_Master.cir
-* ============================================================================
+* i
 .option scale=90n reltol=1e-4 abstol=1e-12 vntol=1e-6
 .param LAMBDA=0.09u
 .global gnd vdd_inv
@@ -4797,13 +4774,12 @@ VB7 B7 gnd DC 0
 VCIN CIN gnd PWL(0n 0 9.9n 0 10.1n 1.8 29.9n 1.8 30.1n 0 99.9n 0 100.1n 1.8 119.9n 1.8 120.1n 0 140n 0)
 VMODE SIMD_MODE gnd PWL(0n 0 40.0n 0 40.2n 1.8 140n 1.8)
 
-* Extracted combinational layouts (private internal node names inside PEX subckts).
+
 XBASE A0 A1 A2 A3 A4 A5 A6 A7 B0 B1 B2 B3 B4 B5 B6 B7 CIN
 + BS0 BS1 BS2 BS3 BS4 BS5 BS6 BS7 BC4 BC8 vdd_inv gnd PEX_BASE
 XSIMD A0 A1 A2 A3 A4 A5 A6 A7 B0 B1 B2 B3 B4 B5 B6 B7 CIN SIMD_MODE
 + SS0 SS1 SS2 SS3 SS4 SS5 SS6 SS7 SC4 SC8 SCIN_HI vdd_inv gnd PEX_SIMD
 
-* Required output inverter loads: Wn=10lambda=0.9um, Wp=20lambda=1.8um.
 XLB0 BS0 BLOAD0 INVLOAD
 XLB1 BS1 BLOAD1 INVLOAD
 XLB2 BS2 BLOAD2 INVLOAD
@@ -4825,15 +4801,12 @@ XLS7 SS7 SLOAD7 INVLOAD
 XLSC4 SC4 SLOADC4 INVLOAD
 XLSC8 SC8 SLOADC8 INVLOAD
 
-* ---------------------------------------------------------------------------
-* Q4(a): prescribed carry-propagation vector, Cin 0->1, output S7 falls.
+
 .meas tran td_base_cin_s7_rise TRIG v(CIN) VAL=0.9 RISE=1 TD=9n TARG v(BS7) VAL=0.9 FALL=1 TD=9n
 .meas tran td_simd0_cin_s7_rise TRIG v(CIN) VAL=0.9 RISE=1 TD=9n TARG v(SS7) VAL=0.9 FALL=1 TD=9n
 .meas tran delay_penalty_ps PARAM='(td_simd0_cin_s7_rise-td_base_cin_s7_rise)*1e12'
 .meas tran delay_penalty_pct PARAM='100*(td_simd0_cin_s7_rise-td_base_cin_s7_rise)/td_base_cin_s7_rise'
 
-* ---------------------------------------------------------------------------
-* Baseline Mode 0: all sum bits and both carries, rising/falling input edges.
 .meas tran base_r_s0 TRIG v(CIN) VAL=0.9 RISE=1 TD=9n TARG v(BS0) VAL=0.9 FALL=1 TD=9n
 .meas tran base_r_s1 TRIG v(CIN) VAL=0.9 RISE=1 TD=9n TARG v(BS1) VAL=0.9 FALL=1 TD=9n
 .meas tran base_r_s2 TRIG v(CIN) VAL=0.9 RISE=1 TD=9n TARG v(BS2) VAL=0.9 FALL=1 TD=9n
@@ -4876,7 +4849,7 @@ XLSC8 SC8 SLOADC8 INVLOAD
 .meas tran simd0_f_c4 TRIG v(CIN) VAL=0.9 FALL=1 TD=29n TARG v(SC4) VAL=0.9 FALL=1 TD=29n
 .meas tran simd0_f_c8 TRIG v(CIN) VAL=0.9 FALL=1 TD=29n TARG v(SC8) VAL=0.9 FALL=1 TD=29n
 
-* SIMD Mode 1 upper lane: B4 toggles with A[7:4]=F; measure S[7:4] and C8.
+
 .meas tran simd1_hi_r_s4 TRIG v(B4) VAL=0.9 RISE=1 TD=59n TARG v(SS4) VAL=0.9 FALL=1 TD=59n
 .meas tran simd1_hi_r_s5 TRIG v(B4) VAL=0.9 RISE=1 TD=59n TARG v(SS5) VAL=0.9 FALL=1 TD=59n
 .meas tran simd1_hi_r_s6 TRIG v(B4) VAL=0.9 RISE=1 TD=59n TARG v(SS6) VAL=0.9 FALL=1 TD=59n
@@ -4888,7 +4861,7 @@ XLSC8 SC8 SLOADC8 INVLOAD
 .meas tran simd1_hi_f_s7 TRIG v(B4) VAL=0.9 FALL=1 TD=79n TARG v(SS7) VAL=0.9 RISE=1 TD=79n
 .meas tran simd1_hi_f_c8 TRIG v(B4) VAL=0.9 FALL=1 TD=79n TARG v(SC8) VAL=0.9 FALL=1 TD=79n
 
-* SIMD Mode 1 lower lane: Cin toggles with A[3:0]=F; measure S[3:0] and C4.
+
 .meas tran simd1_lo_r_s0 TRIG v(CIN) VAL=0.9 RISE=1 TD=99n TARG v(SS0) VAL=0.9 FALL=1 TD=99n
 .meas tran simd1_lo_r_s1 TRIG v(CIN) VAL=0.9 RISE=1 TD=99n TARG v(SS1) VAL=0.9 FALL=1 TD=99n
 .meas tran simd1_lo_r_s2 TRIG v(CIN) VAL=0.9 RISE=1 TD=99n TARG v(SS2) VAL=0.9 FALL=1 TD=99n
@@ -4900,8 +4873,7 @@ XLSC8 SC8 SLOADC8 INVLOAD
 .meas tran simd1_lo_f_s3 TRIG v(CIN) VAL=0.9 FALL=1 TD=119n TARG v(SS3) VAL=0.9 RISE=1 TD=119n
 .meas tran simd1_lo_f_c4 TRIG v(CIN) VAL=0.9 FALL=1 TD=119n TARG v(SC4) VAL=0.9 FALL=1 TD=119n
 
-* ---------------------------------------------------------------------------
-* Worst-case delay aggregation (all relevant outputs, both polarities).
+
 .meas tran base_r_mx00 PARAM='(base_r_s0+base_r_s1+abs(base_r_s0-base_r_s1))/2'
 .meas tran base_r_mx01 PARAM='(base_r_s2+base_r_s3+abs(base_r_s2-base_r_s3))/2'
 .meas tran base_r_mx02 PARAM='(base_r_s4+base_r_s5+abs(base_r_s4-base_r_s5))/2'
@@ -4968,8 +4940,7 @@ XLSC8 SC8 SLOADC8 INVLOAD
 .meas tran tpd_simd1_lo_wc PARAM='(simd1_lo_r_max+simd1_lo_f_max+abs(simd1_lo_r_max-simd1_lo_f_max))/2'
 .meas tran tpd_simd_mode1_wc PARAM='(tpd_simd1_hi_wc+tpd_simd1_lo_wc+abs(tpd_simd1_hi_wc-tpd_simd1_lo_wc))/2'
 
-* DFF post-layout timing sweep results used for fmax calculation.
-* Setup=70ps; measured signed hold=-40ps; zero-hold is conservative.
+
 .param TSETUP=70p THOLD_SIGNED=-40p THOLD_ZERO=0p
 .meas tran tclk_base_signed PARAM='tpd_base_mode0_wc+TSETUP+THOLD_SIGNED'
 .meas tran tclk_simd0_signed PARAM='tpd_simd0_mode0_wc+TSETUP+THOLD_SIGNED'
@@ -4984,7 +4955,7 @@ XLSC8 SC8 SLOADC8 INVLOAD
 .meas tran fmax_simd0_zero_mhz PARAM='1e-6/tclk_simd0_zero'
 .meas tran fmax_simd1_zero_mhz PARAM='1e-6/tclk_simd1_zero'
 
-* Common conservative period for fair three-way power comparison (slowest mode).
+
 .meas tran tclk_common_zero PARAM='(tclk_base_zero+tclk_simd0_zero+abs(tclk_base_zero-tclk_simd0_zero))/2'
 .meas tran tclk_common_zero2 PARAM='(tclk_common_zero+tclk_simd1_zero+abs(tclk_common_zero-tclk_simd1_zero))/2'
 .meas tran fmax_common_zero_mhz PARAM='1e-6/tclk_common_zero2'
