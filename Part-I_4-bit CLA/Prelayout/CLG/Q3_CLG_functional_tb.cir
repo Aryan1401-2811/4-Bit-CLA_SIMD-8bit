@@ -1,5 +1,4 @@
-* Q3 CLG functional testbench: 162 legal combinations of (Pc,G) per bit and C0; internal complemented outputs checked as well.
-* Standalone functional verification deck generated from the confirmed final CLA4 netlist.
+*  functional verification
 .include TSMC_180nm.txt
 .global gnd vdd vdd_inv
 .param LAMBDA=0.09u
@@ -7,9 +6,6 @@ VDD vdd gnd 1.8
 VX vdd vdd_inv 0
 .temp 27
 
-* Legal bit states: (A,B)=00 -> (Pc,G)=00; 01/10 -> 10; 11 -> 11.
-* Exhaustive count: 3^4 carry states x 2 C0 values = 162 vectors.
-* Exact gate and block subcircuits extracted from the final full-circuit netlist.
 .subckt INV A Y params: LAMBDA=0.09u width_N=0.9u width_P=1.8u
 MP1 Y A vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
 + AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
@@ -119,7 +115,6 @@ XC4 PC23B C2B G23B C4 OAI21_FAST LAMBDA={LAMBDA}
 .ends CLG
 
 
-* ---------------- Standalone DUT and stimulus ----------------
 VPC1 PC1 gnd PWL(0n 0
 + 1n 0 1.1n 0 11n 0 11.1n 0 21n 0 21.1n 0
 + 31n 0 31.1n 0 41n 0 41.1n 0 51n 0 51.1n 0
@@ -740,7 +735,6 @@ VVALID VALID gnd PULSE(0 1.8 3n 20p 20p 6n 10n)
 XCLG PC1 PC2 PC3 PCN0 PCN2 GN0 GN2 G1 G2 G3 C0 C1 C2B C2 C3 C4 C0B PC23B G23B CLG
 + LAMBDA={LAMBDA}
 
-* ---------------- Ideal Boolean reference and error monitor ----------------
 BREFC0B C0BREF gnd V = 1.8-V(C0)
 BREFG0 G0REF gnd V = 1.8-V(GN0)
 BREFPC0 PC0REF gnd V = 1.8-V(PCN0)
@@ -790,12 +784,6 @@ set wr_singlescale
 set wr_vecnames
 set numdgt=7
 wrdata Q3_CLG_waveforms.txt v(PC1) v(PC2) v(PC3) v(PCN0) v(PCN2) v(GN0) v(GN2) v(G1) v(G2) v(G3) v(C0) v(C1) v(C2B) v(C2) v(C3) v(C4) v(C0B) v(PC23B) v(G23B) v(VALID) v(ERRCHK) v(C1REF) v(C2BREF) v(C2REF) v(C3REF) v(C4REF) v(C0BREF) v(PC23BREF) v(G23BREF) v(E_C1) v(E_C2B) v(E_C2) v(E_C3) v(E_C4) v(E_C0B) v(E_PC23B) v(E_G23B)
-* ------------------------------------------------------------
-* NGSPICE-native STACKED report plots (white SVG background).
-* Every trace is vertically offset by 2.0 V for legible stacked lanes.
-* This is a display-only offset; circuit voltages and .meas results are unchanged.
-* Student: Aryan Jhawar | Roll No.: 2025102082
-* Required handout plot identifier: Aryan-Jhawar-2025102082-Q3-Part-I
 set hcopydevtype = svg
 set svg_intopts = ( 1600 1000 22 0 1 2 1 )
 set svg_stropts = ( white Arial Arial )
@@ -816,11 +804,10 @@ set color13 = "#FFD700"
 set color14 = "#800080"
 set color15 = "#008B8B"
 
-* CLG - Carry input terms (stacked)
+
 set curplottitle = Aryan-Jhawar-2025102082-Q3-Part-I
 hardcopy Aryan-Jhawar-2025102082-Q3-Part-I-CLG-CARRY-INPUT-TERMS.svg v(PC3)+20 v(PC2)+18 v(PC1)+16 v(G3)+14 v(G2)+12 v(G1)+10 v(C0)+8 v(PCN2)+6 v(PCN0)+4 v(GN2)+2 v(GN0) title 'Aryan-Jhawar-2025102082-Q3-Part-I | CLG - Carry input terms (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 
-* CLG - Final carry outputs C1 to C4 (stacked)
 set curplottitle = Aryan-Jhawar-2025102082-Q3-Part-I
 hardcopy Aryan-Jhawar-2025102082-Q3-Part-I-CLG-FINAL-CARRIES.svg v(C4)+6 v(C3)+4 v(C2)+2 v(C1) title 'Aryan-Jhawar-2025102082-Q3-Part-I | CLG - Final carry outputs C1 to C4 (stacked)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)'
 
