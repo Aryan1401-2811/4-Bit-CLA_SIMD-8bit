@@ -1,15 +1,4 @@
-* ============================================================================
-* PART-II POST-LAYOUT REGISTERED FUNCTIONAL TEST
-* Design: ADD8_PIPE_SIMD_Q5
-* FIXED DECK: no redundant VGND source; duplicate VCIN PWL point removed.
-* Uses the MAGIC-extracted flat PEX generated from ADD8_PIPE_SIMD_Q5.ext
-* The 10 Part-II test vectors and input timing are copied from the final
-* Part-II pre-layout master verification deck.  Supply = 1.8 V.
-*
-* Outputs sampled at 18, 28, ... 108 ns, matching the one-cycle pipeline.
-* Each vector error sums absolute rail errors on S[7:0], C4_0 and C4_1.
-* A correct vector should have error close to zero (allow for analog residue).
-* ============================================================================
+* x
 
 .option noacct
 .global gnd vdd_inv
@@ -201,7 +190,6 @@ VMODE SIMD_MODE gnd PWL(0.000n 0.0 56.050n 0.0 56.150n 1.8 96.050n 1.8
 
 .meas tran simd_functional_error_total PARAM='simd_t1_err+simd_t2_err+simd_t3_err+simd_t4_err+simd_t5_err+simd_t6_err+simd_t7_err+simd_t8_err+simd_t9_err+simd_t10_err'
 
-* Carry-gate audit: Mode 0 passes lower carry; Mode 1 forces CIN_HI low.
 .meas tran gate_t1 FIND v(CIN_HI) AT=10.0n
 .meas tran gate_t2 FIND v(CIN_HI) AT=20.0n
 .meas tran gate_t3 FIND v(CIN_HI) AT=30.0n
