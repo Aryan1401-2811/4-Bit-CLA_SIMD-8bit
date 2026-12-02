@@ -19,7 +19,7 @@ module tb_CLA4_REGISTERED;
         .Sum(Sum), .Cout(Cout)
     );
 
-    always #10 clk = ~clk; // 20 ns clock period
+    always #10 clk = ~clk;
 
     initial begin
         $dumpfile("cla4_registered.vcd");
@@ -135,7 +135,6 @@ module tb_SIMD_CLA8_REGISTERED;
         testMode[8]=1'b1; testA[8]=8'hA5; testB[8]=8'h3C; testCin[8]=1'b1;
         expectedSum[8]=8'hD2; expectedCout0[8]=1'b1; expectedCout1[8]=1'b0;
 
-        // Present the first operands and mode before the first rising edge.
         A = testA[0];
         B = testB[0];
         SIMD_MODE = testMode[0];
