@@ -250,16 +250,13 @@ XNEG_F1 DNEG_F1 CLK QNEG_F1 DFF_LOAD
 .meas tran neg_f_10 AVG v(QNEG_F10) FROM=12n TO=18n
 .meas tran neg_f_5 AVG v(QNEG_F5) FROM=12n TO=18n
 .meas tran neg_f_1 AVG v(QNEG_F1) FROM=12n TO=18n
-* =========================================================
-* EXACT SIGNED HOLD BOUNDARY TESTS
-* Clock 50% crossing = 10.050 ns
-* =========================================================
 
-* Rising data: -70 ps should PASS; -75 ps should FAIL
+
+
 VNEG_R70 DNEG_R70 gnd PWL(0n 0 9.930n 0 10.030n 1.8 40n 1.8)
 VNEG_R75 DNEG_R75 gnd PWL(0n 0 9.925n 0 10.025n 1.8 40n 1.8)
 
-* Falling data: -28 ps should PASS; -29 ps should FAIL
+
 VNEG_F28 DNEG_F28 gnd PWL(0n 1.8 9.972n 1.8 10.072n 0 40n 0)
 VNEG_F29 DNEG_F29 gnd PWL(0n 1.8 9.971n 1.8 10.071n 0 40n 0)
 
