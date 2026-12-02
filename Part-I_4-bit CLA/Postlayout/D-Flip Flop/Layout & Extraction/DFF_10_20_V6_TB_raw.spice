@@ -1,0 +1,100 @@
+* NGSPICE file created from DFF_10_20_V6_TB.ext - technology: scmos
+
+.option scale=90n
+
+M1000 vdd_inv a_16_10# a_42_10# vdd_inv pfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1001 vdd_inv a_122_10# Q vdd_inv pfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1002 a_30_10# a_13_28# a_96_10# vdd_inv pfet w=20 l=2
++  ad=0.16n pd=56u as=0.12n ps=32u
+M1003 gnd CLK a_13_28# Gnd nfet w=10 l=2
++  ad=80p pd=36u as=80p ps=36u
+M1004 D CLK a_16_10# vdd_inv pfet w=20 l=2
++  ad=0.16n pd=56u as=0.12n ps=32u
+M1005 vdd_inv a_96_10# a_122_10# vdd_inv pfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1006 gnd a_16_10# a_42_10# Gnd nfet w=10 l=2
++  ad=80p pd=36u as=80p ps=36u
+M1007 gnd a_96_10# a_122_10# Gnd nfet w=10 l=2
++  ad=80p pd=36u as=80p ps=36u
+M1008 a_16_10# a_13_28# D Gnd nfet w=10 l=2
++  ad=59.999996p pd=22u as=80p ps=36u
+M1009 a_30_10# CLK a_16_10# Gnd nfet w=10 l=2
++  ad=80p pd=36u as=59.999996p ps=22u
+M1010 a_96_10# CLK Q vdd_inv pfet w=20 l=2
++  ad=0.12n pd=32u as=0.16n ps=56u
+M1011 a_16_10# a_13_28# a_30_10# vdd_inv pfet w=20 l=2
++  ad=0.12n pd=32u as=0.16n ps=56u
+M1012 gnd a_42_10# a_30_10# Gnd nfet w=10 l=2
++  ad=80p pd=36u as=80p ps=36u
+M1013 Q a_13_28# a_96_10# Gnd nfet w=10 l=2
++  ad=80p pd=36u as=59.999996p ps=22u
+M1014 gnd a_122_10# Q Gnd nfet w=10 l=2
++  ad=80p pd=36u as=80p ps=36u
+M1015 vdd_inv a_42_10# a_30_10# vdd_inv pfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1016 vdd_inv CLK a_13_28# vdd_inv pfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1017 a_96_10# CLK a_30_10# Gnd nfet w=10 l=2
++  ad=59.999996p pd=22u as=80p ps=36u
+C0 a_42_10# gnd 0.001956f
+C1 a_96_10# Q 0.191726f
+C2 a_13_28# CLK 0.061316f
+C3 vdd_inv a_16_10# 0.029323f
+C4 a_96_10# a_30_10# 1.88695f
+C5 a_16_10# D 0.217498f
+C6 a_13_28# gnd 0.002278f
+C7 CLK Q 0.375963f
+C8 CLK a_30_10# 0.051516f
+C9 Q gnd 0.011391f
+C10 vdd_inv D 0.056511f
+C11 CLK a_96_10# 1.8467f
+C12 a_16_10# a_42_10# 0.110408f
+C13 a_30_10# gnd 5.44e-19
+C14 vdd_inv a_122_10# 0.167124f
+C15 a_96_10# gnd 0.002047f
+C16 a_122_10# D 1.80926f
+C17 a_13_28# a_16_10# 0.100049f
+C18 vdd_inv a_42_10# 0.171788f
+C19 a_42_10# D 0.147615f
+C20 a_16_10# Q 1.04745f
+C21 CLK gnd 0.014785f
+C22 vdd_inv a_13_28# 0.185125f
+C23 a_16_10# a_30_10# 0.22218f
+C24 a_13_28# D 0.030669f
+C25 a_16_10# a_96_10# 0.038676f
+C26 vdd_inv Q 0.201587f
+C27 a_13_28# a_122_10# 1.8963f
+C28 D Q 2.24227f
+C29 vdd_inv a_30_10# 0.164673f
+C30 a_30_10# D 0.041309f
+C31 a_122_10# Q 0.096456f
+C32 a_13_28# a_42_10# 0.098043f
+C33 CLK a_16_10# 1.79917f
+C34 vdd_inv a_96_10# 0.029323f
+C35 a_122_10# a_30_10# 0.06394f
+C36 a_96_10# D 0.029569f
+C37 a_16_10# gnd 0.002047f
+C38 a_96_10# a_122_10# 0.021579f
+C39 vdd_inv CLK 0.104118f
+C40 a_42_10# a_30_10# 2.12216f
+C41 CLK D 0.384842f
+C42 a_13_28# Q 0.187292f
+C43 CLK a_122_10# 0.02936f
+C44 D gnd 0.01144f
+C45 a_13_28# a_30_10# 0.258194f
+C46 a_122_10# gnd 0.001956f
+C47 a_13_28# a_96_10# 0.109505f
+C48 CLK a_42_10# 0.029264f
+C49 a_30_10# Q 0.010183f
+C50 Q 0 3.52651f $ **FLOATING
+C51 D 0 2.46635f $ **FLOATING
+C52 a_30_10# 0 2.72463f $ **FLOATING
+C53 a_122_10# 0 1.96576f $ **FLOATING
+C54 a_96_10# 0 1.30188f $ **FLOATING
+C55 a_42_10# 0 1.88974f $ **FLOATING
+C56 a_16_10# 0 1.44255f $ **FLOATING
+C57 CLK 0 3.05428f $ **FLOATING
+C58 a_13_28# 0 3.60157f $ **FLOATING
+C59 vdd_inv 0 19.3071f $ **FLOATING

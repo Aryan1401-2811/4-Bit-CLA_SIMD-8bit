@@ -1,0 +1,260 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * q5 clg post-layout functional testbench: 162 legal combinations of (pc,g) per bit and c0; internal complemented outputs checked as well.
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdd_inv                                    1.8
+pc1                                          0
+pc2                                          0
+pc3                                          0
+pcn0                                       1.8
+pcn2                                       1.8
+gn0                                        1.8
+gn2                                        1.8
+g1                                           0
+g2                                           0
+g3                                           0
+c0                                           0
+valid                                        0
+c2b                                        1.8
+c1                                 9.53738e-09
+g23b                                       1.8
+c0b                                        1.8
+c2                                 6.24641e-09
+c3                                 9.54368e-09
+c4                                 9.80546e-09
+pc23b                                      1.8
+c0bref                                     1.8
+g0ref                                        0
+pc0ref                                       0
+t0ref                                        0
+c1ref                                        0
+t1ref                                        0
+or1ref                                       0
+c2bref                                     1.8
+c2ref                                        0
+t2ref                                        0
+or2ref                                       0
+c3ref                                        0
+pc23bref                                   1.8
+t3ref                                        0
+or3ref                                       0
+g23bref                                    1.8
+p23ref                                       0
+t23ref                                       0
+c4ref                                        0
+e_c1                                         0
+e_c2b                                        0
+e_c2                                         0
+e_c3                                         0
+e_c4                                         0
+e_c0b                                        0
+e_pc23b                                      0
+e_g23b                                       0
+errraw                             8.15297e-08
+errchk                                       0
+berrchk#branch                               0
+berrraw#branch                               0
+berr_g23b#branch                             0
+berr_pc23b#branch                            0
+berr_c0b#branch                              0
+berr_c4#branch                               0
+berr_c3#branch                               0
+berr_c2#branch                               0
+berr_c2b#branch                              0
+berr_c1#branch                               0
+brefc4#branch                                0
+breft23#branch                               0
+brefp23#branch                               0
+brefg23b#branch                              0
+brefor3#branch                               0
+breft3#branch                                0
+brefpc23b#branch                             0
+brefc3#branch                                0
+brefor2#branch                               0
+breft2#branch                                0
+brefc2#branch                                0
+brefc2b#branch                               0
+brefor1#branch                               0
+breft1#branch                                0
+brefc1#branch                                0
+breft0#branch                                0
+brefpc0#branch                               0
+brefg0#branch                                0
+brefc0b#branch                               0
+vvalid#branch                                0
+vc0#branch                                   0
+vg3#branch                                   0
+vg2#branch                                   0
+vg1#branch                                   0
+vgn2#branch                                  0
+vgn0#branch                                  0
+vpcn2#branch                                 0
+vpcn0#branch                                 0
+vpc3#branch                                  0
+vpc2#branch                                  0
+vpc1#branch                                  0
+vx#branch                           1.7337e-10
+vdd#branch                         -1.7337e-10
+
+ Reference value :  2.79050e-07 Reference value :  5.71100e-07 Reference value :  8.41948e-07 Reference value :  1.12294e-06 Reference value :  1.40118e-06
+No. of Data Rows : 36426
+
+  Measurements for Transient Analysis
+
+clg_max_error_v     =  4.83776e-04 at=  1.83020e-07
+clg_max_error_v_c1_max_error_v=  7.87960e-05 at=  1.30214e-08
+clg_max_error_v_c2b_max_error_v=  1.59962e-04 at=  1.83020e-07
+clg_max_error_v_c2_max_error_v=  1.11181e-05 at=  7.63002e-07
+clg_max_error_v_c3_max_error_v=  9.23156e-05 at=  7.33020e-07
+clg_max_error_v_c4_max_error_v=  1.40760e-04 at=  1.83020e-07
+clg_max_error_v_c0b_max_error_v=  2.85856e-05 at=  1.30200e-08
+clg_max_error_v_pc23b_max_error_v=  1.34824e-04 at=  1.23020e-07
+clg_max_error_v_g23b_max_error_v=  1.17849e-04 at=  8.63021e-07
+
+
+The file "aryan-jhawar-2025102082-q5-part-i-clg-carry-input-terms.svg" has the Scalable Vector Graphics format.
+
+The file "aryan-jhawar-2025102082-q5-part-i-clg-final-carries.svg" has the Scalable Vector Graphics format.
+
+The file "aryan-jhawar-2025102082-q5-part-i-clg-complemented-internals.svg" has the Scalable Vector Graphics format.
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdd_inv                                    1.8
+pc1                                          0
+pc2                                          0
+pc3                                          0
+pcn0                                       1.8
+pcn2                                       1.8
+gn0                                        1.8
+gn2                                        1.8
+g1                                           0
+g2                                           0
+g3                                           0
+c0                                           0
+valid                                        0
+c2b                                        1.8
+c1                                 9.53738e-09
+g23b                                       1.8
+c0b                                        1.8
+c2                                 6.24641e-09
+c3                                 9.54368e-09
+c4                                 9.80546e-09
+pc23b                                      1.8
+c0bref                                     1.8
+g0ref                                        0
+pc0ref                                       0
+t0ref                                        0
+c1ref                                        0
+t1ref                                        0
+or1ref                                       0
+c2bref                                     1.8
+c2ref                                        0
+t2ref                                        0
+or2ref                                       0
+c3ref                                        0
+pc23bref                                   1.8
+t3ref                                        0
+or3ref                                       0
+g23bref                                    1.8
+p23ref                                       0
+t23ref                                       0
+c4ref                                        0
+e_c1                                         0
+e_c2b                                        0
+e_c2                                         0
+e_c3                                         0
+e_c4                                         0
+e_c0b                                        0
+e_pc23b                                      0
+e_g23b                                       0
+errraw                             8.15297e-08
+errchk                                       0
+berrchk#branch                               0
+berrraw#branch                               0
+berr_g23b#branch                             0
+berr_pc23b#branch                            0
+berr_c0b#branch                              0
+berr_c4#branch                               0
+berr_c3#branch                               0
+berr_c2#branch                               0
+berr_c2b#branch                              0
+berr_c1#branch                               0
+brefc4#branch                                0
+breft23#branch                               0
+brefp23#branch                               0
+brefg23b#branch                              0
+brefor3#branch                               0
+breft3#branch                                0
+brefpc23b#branch                             0
+brefc3#branch                                0
+brefor2#branch                               0
+breft2#branch                                0
+brefc2#branch                                0
+brefc2b#branch                               0
+brefor1#branch                               0
+breft1#branch                                0
+brefc1#branch                                0
+breft0#branch                                0
+brefpc0#branch                               0
+brefg0#branch                                0
+brefc0b#branch                               0
+vvalid#branch                                0
+vc0#branch                                   0
+vg3#branch                                   0
+vg2#branch                                   0
+vg1#branch                                   0
+vgn2#branch                                  0
+vgn0#branch                                  0
+vpcn2#branch                                 0
+vpcn0#branch                                 0
+vpc3#branch                                  0
+vpc2#branch                                  0
+vpc1#branch                                  0
+vx#branch                           1.7337e-10
+vdd#branch                         -1.7337e-10
+
+ Reference value :  0.00000e+00 Reference value :  2.91404e-07 Reference value :  5.81549e-07 Reference value :  8.58108e-07 Reference value :  1.13100e-06 Reference value :  1.40696e-06
+No. of Data Rows : 36426
+
+  Measurements for Transient Analysis
+
+clg_max_error_v     =  4.83776e-04 at=  1.83020e-07
+clg_max_error_v_c1_max_error_v=  7.87960e-05 at=  1.30214e-08
+clg_max_error_v_c2b_max_error_v=  1.59962e-04 at=  1.83020e-07
+clg_max_error_v_c2_max_error_v=  1.11181e-05 at=  7.63002e-07
+clg_max_error_v_c3_max_error_v=  9.23156e-05 at=  7.33020e-07
+clg_max_error_v_c4_max_error_v=  1.40760e-04 at=  1.83020e-07
+clg_max_error_v_c0b_max_error_v=  2.85856e-05 at=  1.30200e-08
+clg_max_error_v_pc23b_max_error_v=  1.34824e-04 at=  1.23020e-07
+clg_max_error_v_g23b_max_error_v=  1.17849e-04 at=  8.63021e-07
+
+
+Total analysis time (seconds) = 2.88022
+
+Total elapsed time (seconds) = 3.055 
+
+Total DRAM available = 16384.000 MB.
+DRAM currently available = 4975.922 MB.
+Maximum ngspice program size =   43.531 MB.
+Current ngspice program size =   43.531 MB.
+

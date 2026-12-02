@@ -1,0 +1,1153 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * tg master-slave dff timing characterization
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdd_inv                                    1.8
+clk                                          0
+dsr50                                        0
+dsr55                                        0
+dsr60                                        0
+dsr65                                        0
+dsr70                                        0
+dsr75                                        0
+dsr80                                        0
+dsr85                                        0
+dsr90                                        0
+dsr95                                        0
+dsr100                                       0
+dsf10                                      1.8
+dsf15                                      1.8
+dsf20                                      1.8
+dsf25                                      1.8
+dsf30                                      1.8
+dsf35                                      1.8
+dsf40                                      1.8
+dsf45                                      1.8
+dsf50                                      1.8
+xsr50.xdut.clkb                            1.8
+xsr50.xdut.xm.x                    2.39303e-09
+xsr50.xdut.xm.xb                           1.8
+xsr50.xdut.qm                      9.50907e-09
+xsr50.xdut.xs.x                    1.30986e-08
+xsr50.xdut.xs.xb                           1.8
+qsr50                              1.07056e-08
+xsr55.xdut.clkb                            1.8
+xsr55.xdut.xm.x                    2.39303e-09
+xsr55.xdut.xm.xb                           1.8
+xsr55.xdut.qm                      9.50907e-09
+xsr55.xdut.xs.x                    1.30986e-08
+xsr55.xdut.xs.xb                           1.8
+qsr55                              1.07056e-08
+xsr60.xdut.clkb                            1.8
+xsr60.xdut.xm.x                    2.39303e-09
+xsr60.xdut.xm.xb                           1.8
+xsr60.xdut.qm                      9.50907e-09
+xsr60.xdut.xs.x                    1.30986e-08
+xsr60.xdut.xs.xb                           1.8
+qsr60                              1.07056e-08
+xsr65.xdut.clkb                            1.8
+xsr65.xdut.xm.x                    2.39303e-09
+xsr65.xdut.xm.xb                           1.8
+xsr65.xdut.qm                      9.50907e-09
+xsr65.xdut.xs.x                    1.30986e-08
+xsr65.xdut.xs.xb                           1.8
+qsr65                              1.07056e-08
+xsr70.xdut.clkb                            1.8
+xsr70.xdut.xm.x                    2.39303e-09
+xsr70.xdut.xm.xb                           1.8
+xsr70.xdut.qm                      9.50907e-09
+xsr70.xdut.xs.x                    1.30986e-08
+xsr70.xdut.xs.xb                           1.8
+qsr70                              1.07056e-08
+xsr75.xdut.clkb                            1.8
+xsr75.xdut.xm.x                    2.39303e-09
+xsr75.xdut.xm.xb                           1.8
+xsr75.xdut.qm                      9.50907e-09
+xsr75.xdut.xs.x                    1.30986e-08
+xsr75.xdut.xs.xb                           1.8
+qsr75                              1.07056e-08
+xsr80.xdut.clkb                            1.8
+xsr80.xdut.xm.x                    2.39303e-09
+xsr80.xdut.xm.xb                           1.8
+xsr80.xdut.qm                      9.50907e-09
+xsr80.xdut.xs.x                    1.30986e-08
+xsr80.xdut.xs.xb                           1.8
+qsr80                              1.07056e-08
+xsr85.xdut.clkb                            1.8
+xsr85.xdut.xm.x                    2.39303e-09
+xsr85.xdut.xm.xb                           1.8
+xsr85.xdut.qm                      9.50907e-09
+xsr85.xdut.xs.x                    1.30986e-08
+xsr85.xdut.xs.xb                           1.8
+qsr85                              1.07056e-08
+xsr90.xdut.clkb                            1.8
+xsr90.xdut.xm.x                    2.39303e-09
+xsr90.xdut.xm.xb                           1.8
+xsr90.xdut.qm                      9.50907e-09
+xsr90.xdut.xs.x                    1.30986e-08
+xsr90.xdut.xs.xb                           1.8
+qsr90                              1.07056e-08
+xsr95.xdut.clkb                            1.8
+xsr95.xdut.xm.x                    2.39303e-09
+xsr95.xdut.xm.xb                           1.8
+xsr95.xdut.qm                      9.50907e-09
+xsr95.xdut.xs.x                    1.30986e-08
+xsr95.xdut.xs.xb                           1.8
+qsr95                              1.07056e-08
+xsr100.xdut.clkb                           1.8
+xsr100.xdut.xm.x                   2.39303e-09
+xsr100.xdut.xm.xb                          1.8
+xsr100.xdut.qm                     9.50907e-09
+xsr100.xdut.xs.x                   1.30986e-08
+xsr100.xdut.xs.xb                          1.8
+qsr100                             1.07056e-08
+xsf10.xdut.clkb                            1.8
+xsf10.xdut.xm.x                            1.8
+xsf10.xdut.xm.xb                   7.11605e-09
+xsf10.xdut.qm                              1.8
+xsf10.xdut.xs.x                    4.00494e-08
+xsf10.xdut.xs.xb                           1.8
+qsf10                               2.4181e-08
+xsf15.xdut.clkb                            1.8
+xsf15.xdut.xm.x                            1.8
+xsf15.xdut.xm.xb                   7.11605e-09
+xsf15.xdut.qm                              1.8
+xsf15.xdut.xs.x                    4.00494e-08
+xsf15.xdut.xs.xb                           1.8
+qsf15                               2.4181e-08
+xsf20.xdut.clkb                            1.8
+xsf20.xdut.xm.x                            1.8
+xsf20.xdut.xm.xb                   7.11605e-09
+xsf20.xdut.qm                              1.8
+xsf20.xdut.xs.x                    4.00494e-08
+xsf20.xdut.xs.xb                           1.8
+qsf20                               2.4181e-08
+xsf25.xdut.clkb                            1.8
+xsf25.xdut.xm.x                            1.8
+xsf25.xdut.xm.xb                   7.11605e-09
+xsf25.xdut.qm                              1.8
+xsf25.xdut.xs.x                    4.00494e-08
+xsf25.xdut.xs.xb                           1.8
+qsf25                               2.4181e-08
+xsf30.xdut.clkb                            1.8
+xsf30.xdut.xm.x                            1.8
+xsf30.xdut.xm.xb                   7.11605e-09
+xsf30.xdut.qm                              1.8
+xsf30.xdut.xs.x                    4.00494e-08
+xsf30.xdut.xs.xb                           1.8
+qsf30                               2.4181e-08
+xsf35.xdut.clkb                            1.8
+xsf35.xdut.xm.x                            1.8
+xsf35.xdut.xm.xb                   7.11605e-09
+xsf35.xdut.qm                              1.8
+xsf35.xdut.xs.x                    4.00494e-08
+xsf35.xdut.xs.xb                           1.8
+qsf35                               2.4181e-08
+xsf40.xdut.clkb                            1.8
+xsf40.xdut.xm.x                            1.8
+xsf40.xdut.xm.xb                   7.11605e-09
+xsf40.xdut.qm                              1.8
+xsf40.xdut.xs.x                    4.00494e-08
+xsf40.xdut.xs.xb                           1.8
+qsf40                               2.4181e-08
+xsf45.xdut.clkb                            1.8
+xsf45.xdut.xm.x                            1.8
+xsf45.xdut.xm.xb                   7.11605e-09
+xsf45.xdut.qm                              1.8
+xsf45.xdut.xs.x                    4.00494e-08
+xsf45.xdut.xs.xb                           1.8
+qsf45                               2.4181e-08
+xsf50.xdut.clkb                            1.8
+xsf50.xdut.xm.x                            1.8
+xsf50.xdut.xm.xb                   7.11605e-09
+xsf50.xdut.qm                              1.8
+xsf50.xdut.xs.x                    4.00494e-08
+xsf50.xdut.xs.xb                           1.8
+qsf50                               2.4181e-08
+dhf0                                       1.8
+dhf1                                       1.8
+dhf2                                       1.8
+dhf5                                       1.8
+dhf10                                      1.8
+dhf20                                      1.8
+dhf50                                      1.8
+dhf100                                     1.8
+dhr0                                         0
+dhr1                                         0
+dhr2                                         0
+dhr5                                         0
+dhr10                                        0
+dhr20                                        0
+dhr50                                        0
+dhr100                                       0
+xhf0.xdut.clkb                             1.8
+xhf0.xdut.xm.x                             1.8
+xhf0.xdut.xm.xb                    7.11605e-09
+xhf0.xdut.qm                               1.8
+xhf0.xdut.xs.x                     4.00494e-08
+xhf0.xdut.xs.xb                            1.8
+qhf0                                2.4181e-08
+xhf1.xdut.clkb                             1.8
+xhf1.xdut.xm.x                             1.8
+xhf1.xdut.xm.xb                    7.11605e-09
+xhf1.xdut.qm                               1.8
+xhf1.xdut.xs.x                     4.00494e-08
+xhf1.xdut.xs.xb                            1.8
+qhf1                                2.4181e-08
+xhf2.xdut.clkb                             1.8
+xhf2.xdut.xm.x                             1.8
+xhf2.xdut.xm.xb                    7.11605e-09
+xhf2.xdut.qm                               1.8
+xhf2.xdut.xs.x                     4.00494e-08
+xhf2.xdut.xs.xb                            1.8
+qhf2                                2.4181e-08
+xhf5.xdut.clkb                             1.8
+xhf5.xdut.xm.x                             1.8
+xhf5.xdut.xm.xb                    7.11605e-09
+xhf5.xdut.qm                               1.8
+xhf5.xdut.xs.x                     4.00494e-08
+xhf5.xdut.xs.xb                            1.8
+qhf5                                2.4181e-08
+xhf10.xdut.clkb                            1.8
+xhf10.xdut.xm.x                            1.8
+xhf10.xdut.xm.xb                   7.11605e-09
+xhf10.xdut.qm                              1.8
+xhf10.xdut.xs.x                    4.00494e-08
+xhf10.xdut.xs.xb                           1.8
+qhf10                               2.4181e-08
+xhf20.xdut.clkb                            1.8
+xhf20.xdut.xm.x                            1.8
+xhf20.xdut.xm.xb                   7.11605e-09
+xhf20.xdut.qm                              1.8
+xhf20.xdut.xs.x                    4.00494e-08
+xhf20.xdut.xs.xb                           1.8
+qhf20                               2.4181e-08
+xhf50.xdut.clkb                            1.8
+xhf50.xdut.xm.x                            1.8
+xhf50.xdut.xm.xb                   7.11605e-09
+xhf50.xdut.qm                              1.8
+xhf50.xdut.xs.x                    4.00494e-08
+xhf50.xdut.xs.xb                           1.8
+qhf50                               2.4181e-08
+xhf100.xdut.clkb                           1.8
+xhf100.xdut.xm.x                           1.8
+xhf100.xdut.xm.xb                  7.11605e-09
+xhf100.xdut.qm                             1.8
+xhf100.xdut.xs.x                   4.00494e-08
+xhf100.xdut.xs.xb                          1.8
+qhf100                              2.4181e-08
+xhr0.xdut.clkb                             1.8
+xhr0.xdut.xm.x                     2.39303e-09
+xhr0.xdut.xm.xb                            1.8
+xhr0.xdut.qm                       9.50907e-09
+xhr0.xdut.xs.x                     1.30986e-08
+xhr0.xdut.xs.xb                            1.8
+qhr0                               1.07056e-08
+xhr1.xdut.clkb                             1.8
+xhr1.xdut.xm.x                     2.39303e-09
+xhr1.xdut.xm.xb                            1.8
+xhr1.xdut.qm                       9.50907e-09
+xhr1.xdut.xs.x                     1.30986e-08
+xhr1.xdut.xs.xb                            1.8
+qhr1                               1.07056e-08
+xhr2.xdut.clkb                             1.8
+xhr2.xdut.xm.x                     2.39303e-09
+xhr2.xdut.xm.xb                            1.8
+xhr2.xdut.qm                       9.50907e-09
+xhr2.xdut.xs.x                     1.30986e-08
+xhr2.xdut.xs.xb                            1.8
+qhr2                               1.07056e-08
+xhr5.xdut.clkb                             1.8
+xhr5.xdut.xm.x                     2.39303e-09
+xhr5.xdut.xm.xb                            1.8
+xhr5.xdut.qm                       9.50907e-09
+xhr5.xdut.xs.x                     1.30986e-08
+xhr5.xdut.xs.xb                            1.8
+qhr5                               1.07056e-08
+xhr10.xdut.clkb                            1.8
+xhr10.xdut.xm.x                    2.39303e-09
+xhr10.xdut.xm.xb                           1.8
+xhr10.xdut.qm                      9.50907e-09
+xhr10.xdut.xs.x                    1.30986e-08
+xhr10.xdut.xs.xb                           1.8
+qhr10                              1.07056e-08
+xhr20.xdut.clkb                            1.8
+xhr20.xdut.xm.x                    2.39303e-09
+xhr20.xdut.xm.xb                           1.8
+xhr20.xdut.qm                      9.50907e-09
+xhr20.xdut.xs.x                    1.30986e-08
+xhr20.xdut.xs.xb                           1.8
+qhr20                              1.07056e-08
+xhr50.xdut.clkb                            1.8
+xhr50.xdut.xm.x                    2.39303e-09
+xhr50.xdut.xm.xb                           1.8
+xhr50.xdut.qm                      9.50907e-09
+xhr50.xdut.xs.x                    1.30986e-08
+xhr50.xdut.xs.xb                           1.8
+qhr50                              1.07056e-08
+xhr100.xdut.clkb                           1.8
+xhr100.xdut.xm.x                   2.39303e-09
+xhr100.xdut.xm.xb                          1.8
+xhr100.xdut.qm                     9.50907e-09
+xhr100.xdut.xs.x                   1.30986e-08
+xhr100.xdut.xs.xb                          1.8
+qhr100                             1.07056e-08
+dneg_r50                                     0
+dneg_r25                                     0
+dneg_r10                                     0
+dneg_r5                                      0
+dneg_r1                                      0
+dneg_f50                                   1.8
+dneg_f25                                   1.8
+dneg_f10                                   1.8
+dneg_f5                                    1.8
+dneg_f1                                    1.8
+xneg_r50.xdut.clkb                         1.8
+xneg_r50.xdut.xm.x                 2.39303e-09
+xneg_r50.xdut.xm.xb                        1.8
+xneg_r50.xdut.qm                   9.50907e-09
+xneg_r50.xdut.xs.x                 1.30986e-08
+xneg_r50.xdut.xs.xb                        1.8
+qneg_r50                           1.07056e-08
+xneg_r25.xdut.clkb                         1.8
+xneg_r25.xdut.xm.x                 2.39303e-09
+xneg_r25.xdut.xm.xb                        1.8
+xneg_r25.xdut.qm                   9.50907e-09
+xneg_r25.xdut.xs.x                 1.30986e-08
+xneg_r25.xdut.xs.xb                        1.8
+qneg_r25                           1.07056e-08
+xneg_r10.xdut.clkb                         1.8
+xneg_r10.xdut.xm.x                 2.39303e-09
+xneg_r10.xdut.xm.xb                        1.8
+xneg_r10.xdut.qm                   9.50907e-09
+xneg_r10.xdut.xs.x                 1.30986e-08
+xneg_r10.xdut.xs.xb                        1.8
+qneg_r10                           1.07056e-08
+xneg_r5.xdut.clkb                          1.8
+xneg_r5.xdut.xm.x                  2.39303e-09
+xneg_r5.xdut.xm.xb                         1.8
+xneg_r5.xdut.qm                    9.50907e-09
+xneg_r5.xdut.xs.x                  1.30986e-08
+xneg_r5.xdut.xs.xb                         1.8
+qneg_r5                            1.07056e-08
+xneg_r1.xdut.clkb                          1.8
+xneg_r1.xdut.xm.x                  2.39303e-09
+xneg_r1.xdut.xm.xb                         1.8
+xneg_r1.xdut.qm                    9.50907e-09
+xneg_r1.xdut.xs.x                  1.30986e-08
+xneg_r1.xdut.xs.xb                         1.8
+qneg_r1                            1.07056e-08
+xneg_f50.xdut.clkb                         1.8
+xneg_f50.xdut.xm.x                         1.8
+xneg_f50.xdut.xm.xb                7.11605e-09
+xneg_f50.xdut.qm                           1.8
+xneg_f50.xdut.xs.x                 4.00494e-08
+xneg_f50.xdut.xs.xb                        1.8
+qneg_f50                            2.4181e-08
+xneg_f25.xdut.clkb                         1.8
+xneg_f25.xdut.xm.x                         1.8
+xneg_f25.xdut.xm.xb                7.11605e-09
+xneg_f25.xdut.qm                           1.8
+xneg_f25.xdut.xs.x                 4.00494e-08
+xneg_f25.xdut.xs.xb                        1.8
+qneg_f25                            2.4181e-08
+xneg_f10.xdut.clkb                         1.8
+xneg_f10.xdut.xm.x                         1.8
+xneg_f10.xdut.xm.xb                7.11605e-09
+xneg_f10.xdut.qm                           1.8
+xneg_f10.xdut.xs.x                 4.00494e-08
+xneg_f10.xdut.xs.xb                        1.8
+qneg_f10                            2.4181e-08
+xneg_f5.xdut.clkb                          1.8
+xneg_f5.xdut.xm.x                          1.8
+xneg_f5.xdut.xm.xb                 7.11605e-09
+xneg_f5.xdut.qm                            1.8
+xneg_f5.xdut.xs.x                  4.00494e-08
+xneg_f5.xdut.xs.xb                         1.8
+qneg_f5                             2.4181e-08
+xneg_f1.xdut.clkb                          1.8
+xneg_f1.xdut.xm.x                          1.8
+xneg_f1.xdut.xm.xb                 7.11605e-09
+xneg_f1.xdut.qm                            1.8
+xneg_f1.xdut.xs.x                  4.00494e-08
+xneg_f1.xdut.xs.xb                         1.8
+qneg_f1                             2.4181e-08
+dneg_r70                                     0
+dneg_r75                                     0
+dneg_f28                                   1.8
+dneg_f29                                   1.8
+xneg_r70.xdut.clkb                         1.8
+xneg_r70.xdut.xm.x                 2.39303e-09
+xneg_r70.xdut.xm.xb                        1.8
+xneg_r70.xdut.qm                   9.50907e-09
+xneg_r70.xdut.xs.x                 1.30986e-08
+xneg_r70.xdut.xs.xb                        1.8
+qneg_r70                           1.07056e-08
+xneg_r75.xdut.clkb                         1.8
+xneg_r75.xdut.xm.x                 2.39303e-09
+xneg_r75.xdut.xm.xb                        1.8
+xneg_r75.xdut.qm                   9.50907e-09
+xneg_r75.xdut.xs.x                 1.30986e-08
+xneg_r75.xdut.xs.xb                        1.8
+qneg_r75                           1.07056e-08
+xneg_f28.xdut.clkb                         1.8
+xneg_f28.xdut.xm.x                         1.8
+xneg_f28.xdut.xm.xb                7.11605e-09
+xneg_f28.xdut.qm                           1.8
+xneg_f28.xdut.xs.x                 4.00494e-08
+xneg_f28.xdut.xs.xb                        1.8
+qneg_f28                            2.4181e-08
+xneg_f29.xdut.clkb                         1.8
+xneg_f29.xdut.xm.x                         1.8
+xneg_f29.xdut.xm.xb                7.11605e-09
+xneg_f29.xdut.qm                           1.8
+xneg_f29.xdut.xs.x                 4.00494e-08
+xneg_f29.xdut.xs.xb                        1.8
+qneg_f29                            2.4181e-08
+dcr                                          0
+dcf                                        1.8
+xcr.xdut.clkb                              1.8
+xcr.xdut.xm.x                      2.39303e-09
+xcr.xdut.xm.xb                             1.8
+xcr.xdut.qm                        9.50907e-09
+xcr.xdut.xs.x                      1.30986e-08
+xcr.xdut.xs.xb                             1.8
+qcr                                1.07056e-08
+xcf.xdut.clkb                              1.8
+xcf.xdut.xm.x                              1.8
+xcf.xdut.xm.xb                     7.11605e-09
+xcf.xdut.qm                                1.8
+xcf.xdut.xs.x                      4.00494e-08
+xcf.xdut.xs.xb                             1.8
+qcf                                 2.4181e-08
+vdcf#branch                       -5.40013e-12
+vdcr#branch                        5.40024e-12
+vneg_f29#branch                   -5.40024e-12
+vneg_f28#branch                   -5.40013e-12
+vneg_r75#branch                    5.40024e-12
+vneg_r70#branch                    5.40024e-12
+vneg_f1#branch                    -5.40024e-12
+vneg_f5#branch                    -5.40024e-12
+vneg_f10#branch                    -5.4003e-12
+vneg_f25#branch                   -5.40019e-12
+vneg_f50#branch                   -5.40024e-12
+vneg_r1#branch                     5.40024e-12
+vneg_r5#branch                     5.40024e-12
+vneg_r10#branch                    5.40024e-12
+vneg_r25#branch                    5.40024e-12
+vneg_r50#branch                    5.40024e-12
+vdhr100#branch                     5.40024e-12
+vdhr50#branch                      5.40024e-12
+vdhr20#branch                      5.40024e-12
+vdhr10#branch                      5.40024e-12
+vdhr5#branch                       5.40024e-12
+vdhr2#branch                       5.40024e-12
+vdhr1#branch                       5.40024e-12
+vdhr0#branch                       5.40024e-12
+vdhf100#branch                    -5.40024e-12
+vdhf50#branch                     -5.40008e-12
+vdhf20#branch                     -5.40024e-12
+vdhf10#branch                     -5.40019e-12
+vdhf5#branch                      -5.40024e-12
+vdhf2#branch                      -5.40019e-12
+vdhf1#branch                      -5.40024e-12
+vdhf0#branch                      -5.40019e-12
+vdsf50#branch                     -5.40019e-12
+vdsf45#branch                     -5.40019e-12
+vdsf40#branch                     -5.40019e-12
+vdsf35#branch                     -5.40024e-12
+vdsf30#branch                     -5.40019e-12
+vdsf25#branch                     -5.40013e-12
+vdsf20#branch                     -5.40008e-12
+vdsf15#branch                     -5.40008e-12
+vdsf10#branch                     -5.40019e-12
+vdsr100#branch                     5.40024e-12
+vdsr95#branch                      5.40024e-12
+vdsr90#branch                      5.40024e-12
+vdsr85#branch                      5.40024e-12
+vdsr80#branch                      5.40024e-12
+vdsr75#branch                      5.40024e-12
+vdsr70#branch                      5.40024e-12
+vdsr65#branch                      5.40024e-12
+vdsr60#branch                      5.40024e-12
+vdsr55#branch                      5.40024e-12
+vdsr50#branch                      5.40024e-12
+vclk#branch                                  0
+vx#branch                          4.28828e-09
+vdd#branch                        -4.28828e-09
+
+ Reference value :  2.80280e-10 Reference value :  6.63280e-10 Reference value :  1.03728e-09 Reference value :  1.42128e-09 Reference value :  1.79828e-09 Reference value :  2.18428e-09 Reference value :  2.56928e-09 Reference value :  2.93728e-09 Reference value :  3.30328e-09 Reference value :  3.68428e-09 Reference value :  4.06728e-09 Reference value :  4.44528e-09 Reference value :  4.82428e-09 Reference value :  5.19928e-09 Reference value :  5.57028e-09 Reference value :  5.93928e-09 Reference value :  6.31028e-09 Reference value :  6.68128e-09 Reference value :  7.05528e-09 Reference value :  7.40528e-09 Reference value :  7.76528e-09 Reference value :  8.13228e-09 Reference value :  8.50628e-09 Reference value :  8.86828e-09 Reference value :  9.24028e-09 Reference value :  9.61428e-09 Reference value :  9.95070e-09 Reference value :  1.01685e-08 Reference value :  1.05455e-08 Reference value :  1.09235e-08 Reference value :  1.12995e-08 Reference value :  1.16635e-08 Reference value :  1.20065e-08 Reference value :  1.23705e-08 Reference value :  1.27345e-08 Reference value :  1.30975e-08 Reference value :  1.34605e-08 Reference value :  1.38255e-08 Reference value :  1.41865e-08 Reference value :  1.45465e-08 Reference value :  1.49085e-08 Reference value :  1.52705e-08 Reference value :  1.56355e-08 Reference value :  1.59955e-08 Reference value :  1.63615e-08 Reference value :  1.67215e-08 Reference value :  1.70905e-08 Reference value :  1.74575e-08 Reference value :  1.78245e-08 Reference value :  1.81855e-08 Reference value :  1.85425e-08 Reference value :  1.89035e-08 Reference value :  1.92715e-08 Reference value :  1.96295e-08 Reference value :  1.99605e-08 Reference value :  2.03165e-08 Reference value :  2.06815e-08 Reference value :  2.10515e-08 Reference value :  2.14215e-08 Reference value :  2.17795e-08 Reference value :  2.21395e-08 Reference value :  2.24975e-08 Reference value :  2.28595e-08 Reference value :  2.32215e-08 Reference value :  2.35835e-08 Reference value :  2.39485e-08 Reference value :  2.43205e-08 Reference value :  2.46795e-08 Reference value :  2.50175e-08 Reference value :  2.53775e-08 Reference value :  2.57375e-08 Reference value :  2.60985e-08 Reference value :  2.64585e-08 Reference value :  2.68155e-08 Reference value :  2.71565e-08 Reference value :  2.75115e-08 Reference value :  2.78725e-08 Reference value :  2.82305e-08 Reference value :  2.85895e-08 Reference value :  2.89465e-08 Reference value :  2.93055e-08 Reference value :  2.96685e-08 Reference value :  3.00285e-08 Reference value :  3.03985e-08 Reference value :  3.07465e-08 Reference value :  3.11105e-08 Reference value :  3.14715e-08 Reference value :  3.18235e-08 Reference value :  3.21865e-08 Reference value :  3.25475e-08 Reference value :  3.28985e-08 Reference value :  3.32625e-08 Reference value :  3.36265e-08 Reference value :  3.39875e-08 Reference value :  3.43375e-08 Reference value :  3.46975e-08 Reference value :  3.50525e-08 Reference value :  3.54025e-08 Reference value :  3.57665e-08 Reference value :  3.61305e-08 Reference value :  3.64855e-08 Reference value :  3.68385e-08 Reference value :  3.71965e-08 Reference value :  3.75435e-08 Reference value :  3.79045e-08 Reference value :  3.82565e-08 Reference value :  3.85745e-08 Reference value :  3.88495e-08 Reference value :  3.92065e-08 Reference value :  3.95405e-08 Reference value :  3.98925e-08
+No. of Data Rows : 40197
+
+  Measurements for Transient Analysis
+
+setup_r_50          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_r_55          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_r_60          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_r_65          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_r_70          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_r_75          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_r_80          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_r_85          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_r_90          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_r_95          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_r_100         =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_f_10          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_f_15          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_f_20          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_f_25          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_f_30          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_f_35          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_f_40          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_f_45          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_f_50          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_f_0            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_1            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_2            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_5            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_10           =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_20           =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_50           =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_100          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_r_0            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_1            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_2            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_5            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_10           =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_20           =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_50           =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_100          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_50            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_25            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_10            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_5             =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_1             =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_f_50            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_f_25            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_f_10            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_f_5             =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_f_1             =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_r_70            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_75            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_f_28            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_f_29            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+tcq_rise            =  2.01150e-10 targ=  3.02512e-08 trig=  3.00500e-08
+tcq_fall            =  1.55877e-10 targ=  3.02059e-08 trig=  3.00500e-08
+
+Warning: can't parse 'qsr50': ignored
+Warning: can't parse 'qsr55': ignored
+Warning: can't parse 'qsr60': ignored
+Warning: can't parse 'qsr65': ignored
+Warning: can't parse 'qsr70': ignored
+Warning: can't parse 'qsr75': ignored
+Warning: can't parse 'qsr80': ignored
+Warning: can't parse 'qsr85': ignored
+Warning: can't parse 'qsr90': ignored
+Warning: can't parse 'qsr95': ignored
+Warning: can't parse 'qsr100': ignored
+Warning: can't parse 'qsf10': ignored
+Warning: can't parse 'qsf15': ignored
+Warning: can't parse 'qsf20': ignored
+Warning: can't parse 'qsf25': ignored
+Warning: can't parse 'qsf30': ignored
+Warning: can't parse 'qsf35': ignored
+Warning: can't parse 'qsf40': ignored
+Warning: can't parse 'qsf45': ignored
+Warning: can't parse 'qsf50': ignored
+Warning: can't parse 'qhf0': ignored
+Warning: can't parse 'qhf1': ignored
+Warning: can't parse 'qhf2': ignored
+Warning: can't parse 'qhf5': ignored
+Warning: can't parse 'qhf10': ignored
+Warning: can't parse 'qhf20': ignored
+Warning: can't parse 'qhf50': ignored
+Warning: can't parse 'qhf100': ignored
+Warning: can't parse 'qhr0': ignored
+Warning: can't parse 'qhr1': ignored
+Warning: can't parse 'qhr2': ignored
+Warning: can't parse 'qhr5': ignored
+Warning: can't parse 'qhr10': ignored
+Warning: can't parse 'qhr20': ignored
+Warning: can't parse 'qhr50': ignored
+Warning: can't parse 'qhr100': ignored
+Warning: can't parse 'qneg_r50': ignored
+Warning: can't parse 'qneg_r25': ignored
+Warning: can't parse 'qneg_r10': ignored
+Warning: can't parse 'qneg_r5': ignored
+Warning: can't parse 'qneg_r1': ignored
+Warning: can't parse 'qneg_f50': ignored
+Warning: can't parse 'qneg_f25': ignored
+Warning: can't parse 'qneg_f10': ignored
+Warning: can't parse 'qneg_f5': ignored
+Warning: can't parse 'qneg_f1': ignored
+Warning: can't parse 'qneg_r70': ignored
+Warning: can't parse 'qneg_r75': ignored
+Warning: can't parse 'qneg_f28': ignored
+Warning: can't parse 'qneg_f29': ignored
+Warning: can't parse 'clk': ignored
+Warning: can't parse 'qcr': ignored
+Warning: can't parse 'qcf': ignored
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdd_inv                                    1.8
+clk                                          0
+dsr50                                        0
+dsr55                                        0
+dsr60                                        0
+dsr65                                        0
+dsr70                                        0
+dsr75                                        0
+dsr80                                        0
+dsr85                                        0
+dsr90                                        0
+dsr95                                        0
+dsr100                                       0
+dsf10                                      1.8
+dsf15                                      1.8
+dsf20                                      1.8
+dsf25                                      1.8
+dsf30                                      1.8
+dsf35                                      1.8
+dsf40                                      1.8
+dsf45                                      1.8
+dsf50                                      1.8
+xsr50.xdut.clkb                            1.8
+xsr50.xdut.xm.x                    2.39303e-09
+xsr50.xdut.xm.xb                           1.8
+xsr50.xdut.qm                      9.50907e-09
+xsr50.xdut.xs.x                    1.30986e-08
+xsr50.xdut.xs.xb                           1.8
+qsr50                              1.07056e-08
+xsr55.xdut.clkb                            1.8
+xsr55.xdut.xm.x                    2.39303e-09
+xsr55.xdut.xm.xb                           1.8
+xsr55.xdut.qm                      9.50907e-09
+xsr55.xdut.xs.x                    1.30986e-08
+xsr55.xdut.xs.xb                           1.8
+qsr55                              1.07056e-08
+xsr60.xdut.clkb                            1.8
+xsr60.xdut.xm.x                    2.39303e-09
+xsr60.xdut.xm.xb                           1.8
+xsr60.xdut.qm                      9.50907e-09
+xsr60.xdut.xs.x                    1.30986e-08
+xsr60.xdut.xs.xb                           1.8
+qsr60                              1.07056e-08
+xsr65.xdut.clkb                            1.8
+xsr65.xdut.xm.x                    2.39303e-09
+xsr65.xdut.xm.xb                           1.8
+xsr65.xdut.qm                      9.50907e-09
+xsr65.xdut.xs.x                    1.30986e-08
+xsr65.xdut.xs.xb                           1.8
+qsr65                              1.07056e-08
+xsr70.xdut.clkb                            1.8
+xsr70.xdut.xm.x                    2.39303e-09
+xsr70.xdut.xm.xb                           1.8
+xsr70.xdut.qm                      9.50907e-09
+xsr70.xdut.xs.x                    1.30986e-08
+xsr70.xdut.xs.xb                           1.8
+qsr70                              1.07056e-08
+xsr75.xdut.clkb                            1.8
+xsr75.xdut.xm.x                    2.39303e-09
+xsr75.xdut.xm.xb                           1.8
+xsr75.xdut.qm                      9.50907e-09
+xsr75.xdut.xs.x                    1.30986e-08
+xsr75.xdut.xs.xb                           1.8
+qsr75                              1.07056e-08
+xsr80.xdut.clkb                            1.8
+xsr80.xdut.xm.x                    2.39303e-09
+xsr80.xdut.xm.xb                           1.8
+xsr80.xdut.qm                      9.50907e-09
+xsr80.xdut.xs.x                    1.30986e-08
+xsr80.xdut.xs.xb                           1.8
+qsr80                              1.07056e-08
+xsr85.xdut.clkb                            1.8
+xsr85.xdut.xm.x                    2.39303e-09
+xsr85.xdut.xm.xb                           1.8
+xsr85.xdut.qm                      9.50907e-09
+xsr85.xdut.xs.x                    1.30986e-08
+xsr85.xdut.xs.xb                           1.8
+qsr85                              1.07056e-08
+xsr90.xdut.clkb                            1.8
+xsr90.xdut.xm.x                    2.39303e-09
+xsr90.xdut.xm.xb                           1.8
+xsr90.xdut.qm                      9.50907e-09
+xsr90.xdut.xs.x                    1.30986e-08
+xsr90.xdut.xs.xb                           1.8
+qsr90                              1.07056e-08
+xsr95.xdut.clkb                            1.8
+xsr95.xdut.xm.x                    2.39303e-09
+xsr95.xdut.xm.xb                           1.8
+xsr95.xdut.qm                      9.50907e-09
+xsr95.xdut.xs.x                    1.30986e-08
+xsr95.xdut.xs.xb                           1.8
+qsr95                              1.07056e-08
+xsr100.xdut.clkb                           1.8
+xsr100.xdut.xm.x                   2.39303e-09
+xsr100.xdut.xm.xb                          1.8
+xsr100.xdut.qm                     9.50907e-09
+xsr100.xdut.xs.x                   1.30986e-08
+xsr100.xdut.xs.xb                          1.8
+qsr100                             1.07056e-08
+xsf10.xdut.clkb                            1.8
+xsf10.xdut.xm.x                            1.8
+xsf10.xdut.xm.xb                   7.11605e-09
+xsf10.xdut.qm                              1.8
+xsf10.xdut.xs.x                    4.00494e-08
+xsf10.xdut.xs.xb                           1.8
+qsf10                               2.4181e-08
+xsf15.xdut.clkb                            1.8
+xsf15.xdut.xm.x                            1.8
+xsf15.xdut.xm.xb                   7.11605e-09
+xsf15.xdut.qm                              1.8
+xsf15.xdut.xs.x                    4.00494e-08
+xsf15.xdut.xs.xb                           1.8
+qsf15                               2.4181e-08
+xsf20.xdut.clkb                            1.8
+xsf20.xdut.xm.x                            1.8
+xsf20.xdut.xm.xb                   7.11605e-09
+xsf20.xdut.qm                              1.8
+xsf20.xdut.xs.x                    4.00494e-08
+xsf20.xdut.xs.xb                           1.8
+qsf20                               2.4181e-08
+xsf25.xdut.clkb                            1.8
+xsf25.xdut.xm.x                            1.8
+xsf25.xdut.xm.xb                   7.11605e-09
+xsf25.xdut.qm                              1.8
+xsf25.xdut.xs.x                    4.00494e-08
+xsf25.xdut.xs.xb                           1.8
+qsf25                               2.4181e-08
+xsf30.xdut.clkb                            1.8
+xsf30.xdut.xm.x                            1.8
+xsf30.xdut.xm.xb                   7.11605e-09
+xsf30.xdut.qm                              1.8
+xsf30.xdut.xs.x                    4.00494e-08
+xsf30.xdut.xs.xb                           1.8
+qsf30                               2.4181e-08
+xsf35.xdut.clkb                            1.8
+xsf35.xdut.xm.x                            1.8
+xsf35.xdut.xm.xb                   7.11605e-09
+xsf35.xdut.qm                              1.8
+xsf35.xdut.xs.x                    4.00494e-08
+xsf35.xdut.xs.xb                           1.8
+qsf35                               2.4181e-08
+xsf40.xdut.clkb                            1.8
+xsf40.xdut.xm.x                            1.8
+xsf40.xdut.xm.xb                   7.11605e-09
+xsf40.xdut.qm                              1.8
+xsf40.xdut.xs.x                    4.00494e-08
+xsf40.xdut.xs.xb                           1.8
+qsf40                               2.4181e-08
+xsf45.xdut.clkb                            1.8
+xsf45.xdut.xm.x                            1.8
+xsf45.xdut.xm.xb                   7.11605e-09
+xsf45.xdut.qm                              1.8
+xsf45.xdut.xs.x                    4.00494e-08
+xsf45.xdut.xs.xb                           1.8
+qsf45                               2.4181e-08
+xsf50.xdut.clkb                            1.8
+xsf50.xdut.xm.x                            1.8
+xsf50.xdut.xm.xb                   7.11605e-09
+xsf50.xdut.qm                              1.8
+xsf50.xdut.xs.x                    4.00494e-08
+xsf50.xdut.xs.xb                           1.8
+qsf50                               2.4181e-08
+dhf0                                       1.8
+dhf1                                       1.8
+dhf2                                       1.8
+dhf5                                       1.8
+dhf10                                      1.8
+dhf20                                      1.8
+dhf50                                      1.8
+dhf100                                     1.8
+dhr0                                         0
+dhr1                                         0
+dhr2                                         0
+dhr5                                         0
+dhr10                                        0
+dhr20                                        0
+dhr50                                        0
+dhr100                                       0
+xhf0.xdut.clkb                             1.8
+xhf0.xdut.xm.x                             1.8
+xhf0.xdut.xm.xb                    7.11605e-09
+xhf0.xdut.qm                               1.8
+xhf0.xdut.xs.x                     4.00494e-08
+xhf0.xdut.xs.xb                            1.8
+qhf0                                2.4181e-08
+xhf1.xdut.clkb                             1.8
+xhf1.xdut.xm.x                             1.8
+xhf1.xdut.xm.xb                    7.11605e-09
+xhf1.xdut.qm                               1.8
+xhf1.xdut.xs.x                     4.00494e-08
+xhf1.xdut.xs.xb                            1.8
+qhf1                                2.4181e-08
+xhf2.xdut.clkb                             1.8
+xhf2.xdut.xm.x                             1.8
+xhf2.xdut.xm.xb                    7.11605e-09
+xhf2.xdut.qm                               1.8
+xhf2.xdut.xs.x                     4.00494e-08
+xhf2.xdut.xs.xb                            1.8
+qhf2                                2.4181e-08
+xhf5.xdut.clkb                             1.8
+xhf5.xdut.xm.x                             1.8
+xhf5.xdut.xm.xb                    7.11605e-09
+xhf5.xdut.qm                               1.8
+xhf5.xdut.xs.x                     4.00494e-08
+xhf5.xdut.xs.xb                            1.8
+qhf5                                2.4181e-08
+xhf10.xdut.clkb                            1.8
+xhf10.xdut.xm.x                            1.8
+xhf10.xdut.xm.xb                   7.11605e-09
+xhf10.xdut.qm                              1.8
+xhf10.xdut.xs.x                    4.00494e-08
+xhf10.xdut.xs.xb                           1.8
+qhf10                               2.4181e-08
+xhf20.xdut.clkb                            1.8
+xhf20.xdut.xm.x                            1.8
+xhf20.xdut.xm.xb                   7.11605e-09
+xhf20.xdut.qm                              1.8
+xhf20.xdut.xs.x                    4.00494e-08
+xhf20.xdut.xs.xb                           1.8
+qhf20                               2.4181e-08
+xhf50.xdut.clkb                            1.8
+xhf50.xdut.xm.x                            1.8
+xhf50.xdut.xm.xb                   7.11605e-09
+xhf50.xdut.qm                              1.8
+xhf50.xdut.xs.x                    4.00494e-08
+xhf50.xdut.xs.xb                           1.8
+qhf50                               2.4181e-08
+xhf100.xdut.clkb                           1.8
+xhf100.xdut.xm.x                           1.8
+xhf100.xdut.xm.xb                  7.11605e-09
+xhf100.xdut.qm                             1.8
+xhf100.xdut.xs.x                   4.00494e-08
+xhf100.xdut.xs.xb                          1.8
+qhf100                              2.4181e-08
+xhr0.xdut.clkb                             1.8
+xhr0.xdut.xm.x                     2.39303e-09
+xhr0.xdut.xm.xb                            1.8
+xhr0.xdut.qm                       9.50907e-09
+xhr0.xdut.xs.x                     1.30986e-08
+xhr0.xdut.xs.xb                            1.8
+qhr0                               1.07056e-08
+xhr1.xdut.clkb                             1.8
+xhr1.xdut.xm.x                     2.39303e-09
+xhr1.xdut.xm.xb                            1.8
+xhr1.xdut.qm                       9.50907e-09
+xhr1.xdut.xs.x                     1.30986e-08
+xhr1.xdut.xs.xb                            1.8
+qhr1                               1.07056e-08
+xhr2.xdut.clkb                             1.8
+xhr2.xdut.xm.x                     2.39303e-09
+xhr2.xdut.xm.xb                            1.8
+xhr2.xdut.qm                       9.50907e-09
+xhr2.xdut.xs.x                     1.30986e-08
+xhr2.xdut.xs.xb                            1.8
+qhr2                               1.07056e-08
+xhr5.xdut.clkb                             1.8
+xhr5.xdut.xm.x                     2.39303e-09
+xhr5.xdut.xm.xb                            1.8
+xhr5.xdut.qm                       9.50907e-09
+xhr5.xdut.xs.x                     1.30986e-08
+xhr5.xdut.xs.xb                            1.8
+qhr5                               1.07056e-08
+xhr10.xdut.clkb                            1.8
+xhr10.xdut.xm.x                    2.39303e-09
+xhr10.xdut.xm.xb                           1.8
+xhr10.xdut.qm                      9.50907e-09
+xhr10.xdut.xs.x                    1.30986e-08
+xhr10.xdut.xs.xb                           1.8
+qhr10                              1.07056e-08
+xhr20.xdut.clkb                            1.8
+xhr20.xdut.xm.x                    2.39303e-09
+xhr20.xdut.xm.xb                           1.8
+xhr20.xdut.qm                      9.50907e-09
+xhr20.xdut.xs.x                    1.30986e-08
+xhr20.xdut.xs.xb                           1.8
+qhr20                              1.07056e-08
+xhr50.xdut.clkb                            1.8
+xhr50.xdut.xm.x                    2.39303e-09
+xhr50.xdut.xm.xb                           1.8
+xhr50.xdut.qm                      9.50907e-09
+xhr50.xdut.xs.x                    1.30986e-08
+xhr50.xdut.xs.xb                           1.8
+qhr50                              1.07056e-08
+xhr100.xdut.clkb                           1.8
+xhr100.xdut.xm.x                   2.39303e-09
+xhr100.xdut.xm.xb                          1.8
+xhr100.xdut.qm                     9.50907e-09
+xhr100.xdut.xs.x                   1.30986e-08
+xhr100.xdut.xs.xb                          1.8
+qhr100                             1.07056e-08
+dneg_r50                                     0
+dneg_r25                                     0
+dneg_r10                                     0
+dneg_r5                                      0
+dneg_r1                                      0
+dneg_f50                                   1.8
+dneg_f25                                   1.8
+dneg_f10                                   1.8
+dneg_f5                                    1.8
+dneg_f1                                    1.8
+xneg_r50.xdut.clkb                         1.8
+xneg_r50.xdut.xm.x                 2.39303e-09
+xneg_r50.xdut.xm.xb                        1.8
+xneg_r50.xdut.qm                   9.50907e-09
+xneg_r50.xdut.xs.x                 1.30986e-08
+xneg_r50.xdut.xs.xb                        1.8
+qneg_r50                           1.07056e-08
+xneg_r25.xdut.clkb                         1.8
+xneg_r25.xdut.xm.x                 2.39303e-09
+xneg_r25.xdut.xm.xb                        1.8
+xneg_r25.xdut.qm                   9.50907e-09
+xneg_r25.xdut.xs.x                 1.30986e-08
+xneg_r25.xdut.xs.xb                        1.8
+qneg_r25                           1.07056e-08
+xneg_r10.xdut.clkb                         1.8
+xneg_r10.xdut.xm.x                 2.39303e-09
+xneg_r10.xdut.xm.xb                        1.8
+xneg_r10.xdut.qm                   9.50907e-09
+xneg_r10.xdut.xs.x                 1.30986e-08
+xneg_r10.xdut.xs.xb                        1.8
+qneg_r10                           1.07056e-08
+xneg_r5.xdut.clkb                          1.8
+xneg_r5.xdut.xm.x                  2.39303e-09
+xneg_r5.xdut.xm.xb                         1.8
+xneg_r5.xdut.qm                    9.50907e-09
+xneg_r5.xdut.xs.x                  1.30986e-08
+xneg_r5.xdut.xs.xb                         1.8
+qneg_r5                            1.07056e-08
+xneg_r1.xdut.clkb                          1.8
+xneg_r1.xdut.xm.x                  2.39303e-09
+xneg_r1.xdut.xm.xb                         1.8
+xneg_r1.xdut.qm                    9.50907e-09
+xneg_r1.xdut.xs.x                  1.30986e-08
+xneg_r1.xdut.xs.xb                         1.8
+qneg_r1                            1.07056e-08
+xneg_f50.xdut.clkb                         1.8
+xneg_f50.xdut.xm.x                         1.8
+xneg_f50.xdut.xm.xb                7.11605e-09
+xneg_f50.xdut.qm                           1.8
+xneg_f50.xdut.xs.x                 4.00494e-08
+xneg_f50.xdut.xs.xb                        1.8
+qneg_f50                            2.4181e-08
+xneg_f25.xdut.clkb                         1.8
+xneg_f25.xdut.xm.x                         1.8
+xneg_f25.xdut.xm.xb                7.11605e-09
+xneg_f25.xdut.qm                           1.8
+xneg_f25.xdut.xs.x                 4.00494e-08
+xneg_f25.xdut.xs.xb                        1.8
+qneg_f25                            2.4181e-08
+xneg_f10.xdut.clkb                         1.8
+xneg_f10.xdut.xm.x                         1.8
+xneg_f10.xdut.xm.xb                7.11605e-09
+xneg_f10.xdut.qm                           1.8
+xneg_f10.xdut.xs.x                 4.00494e-08
+xneg_f10.xdut.xs.xb                        1.8
+qneg_f10                            2.4181e-08
+xneg_f5.xdut.clkb                          1.8
+xneg_f5.xdut.xm.x                          1.8
+xneg_f5.xdut.xm.xb                 7.11605e-09
+xneg_f5.xdut.qm                            1.8
+xneg_f5.xdut.xs.x                  4.00494e-08
+xneg_f5.xdut.xs.xb                         1.8
+qneg_f5                             2.4181e-08
+xneg_f1.xdut.clkb                          1.8
+xneg_f1.xdut.xm.x                          1.8
+xneg_f1.xdut.xm.xb                 7.11605e-09
+xneg_f1.xdut.qm                            1.8
+xneg_f1.xdut.xs.x                  4.00494e-08
+xneg_f1.xdut.xs.xb                         1.8
+qneg_f1                             2.4181e-08
+dneg_r70                                     0
+dneg_r75                                     0
+dneg_f28                                   1.8
+dneg_f29                                   1.8
+xneg_r70.xdut.clkb                         1.8
+xneg_r70.xdut.xm.x                 2.39303e-09
+xneg_r70.xdut.xm.xb                        1.8
+xneg_r70.xdut.qm                   9.50907e-09
+xneg_r70.xdut.xs.x                 1.30986e-08
+xneg_r70.xdut.xs.xb                        1.8
+qneg_r70                           1.07056e-08
+xneg_r75.xdut.clkb                         1.8
+xneg_r75.xdut.xm.x                 2.39303e-09
+xneg_r75.xdut.xm.xb                        1.8
+xneg_r75.xdut.qm                   9.50907e-09
+xneg_r75.xdut.xs.x                 1.30986e-08
+xneg_r75.xdut.xs.xb                        1.8
+qneg_r75                           1.07056e-08
+xneg_f28.xdut.clkb                         1.8
+xneg_f28.xdut.xm.x                         1.8
+xneg_f28.xdut.xm.xb                7.11605e-09
+xneg_f28.xdut.qm                           1.8
+xneg_f28.xdut.xs.x                 4.00494e-08
+xneg_f28.xdut.xs.xb                        1.8
+qneg_f28                            2.4181e-08
+xneg_f29.xdut.clkb                         1.8
+xneg_f29.xdut.xm.x                         1.8
+xneg_f29.xdut.xm.xb                7.11605e-09
+xneg_f29.xdut.qm                           1.8
+xneg_f29.xdut.xs.x                 4.00494e-08
+xneg_f29.xdut.xs.xb                        1.8
+qneg_f29                            2.4181e-08
+dcr                                          0
+dcf                                        1.8
+xcr.xdut.clkb                              1.8
+xcr.xdut.xm.x                      2.39303e-09
+xcr.xdut.xm.xb                             1.8
+xcr.xdut.qm                        9.50907e-09
+xcr.xdut.xs.x                      1.30986e-08
+xcr.xdut.xs.xb                             1.8
+qcr                                1.07056e-08
+xcf.xdut.clkb                              1.8
+xcf.xdut.xm.x                              1.8
+xcf.xdut.xm.xb                     7.11605e-09
+xcf.xdut.qm                                1.8
+xcf.xdut.xs.x                      4.00494e-08
+xcf.xdut.xs.xb                             1.8
+qcf                                 2.4181e-08
+vdcf#branch                       -5.40013e-12
+vdcr#branch                        5.40024e-12
+vneg_f29#branch                   -5.40024e-12
+vneg_f28#branch                   -5.40013e-12
+vneg_r75#branch                    5.40024e-12
+vneg_r70#branch                    5.40024e-12
+vneg_f1#branch                    -5.40024e-12
+vneg_f5#branch                    -5.40024e-12
+vneg_f10#branch                    -5.4003e-12
+vneg_f25#branch                   -5.40019e-12
+vneg_f50#branch                   -5.40024e-12
+vneg_r1#branch                     5.40024e-12
+vneg_r5#branch                     5.40024e-12
+vneg_r10#branch                    5.40024e-12
+vneg_r25#branch                    5.40024e-12
+vneg_r50#branch                    5.40024e-12
+vdhr100#branch                     5.40024e-12
+vdhr50#branch                      5.40024e-12
+vdhr20#branch                      5.40024e-12
+vdhr10#branch                      5.40024e-12
+vdhr5#branch                       5.40024e-12
+vdhr2#branch                       5.40024e-12
+vdhr1#branch                       5.40024e-12
+vdhr0#branch                       5.40024e-12
+vdhf100#branch                    -5.40024e-12
+vdhf50#branch                     -5.40008e-12
+vdhf20#branch                     -5.40024e-12
+vdhf10#branch                     -5.40019e-12
+vdhf5#branch                      -5.40024e-12
+vdhf2#branch                      -5.40019e-12
+vdhf1#branch                      -5.40024e-12
+vdhf0#branch                      -5.40019e-12
+vdsf50#branch                     -5.40019e-12
+vdsf45#branch                     -5.40019e-12
+vdsf40#branch                     -5.40019e-12
+vdsf35#branch                     -5.40024e-12
+vdsf30#branch                     -5.40019e-12
+vdsf25#branch                     -5.40013e-12
+vdsf20#branch                     -5.40008e-12
+vdsf15#branch                     -5.40008e-12
+vdsf10#branch                     -5.40019e-12
+vdsr100#branch                     5.40024e-12
+vdsr95#branch                      5.40024e-12
+vdsr90#branch                      5.40024e-12
+vdsr85#branch                      5.40024e-12
+vdsr80#branch                      5.40024e-12
+vdsr75#branch                      5.40024e-12
+vdsr70#branch                      5.40024e-12
+vdsr65#branch                      5.40024e-12
+vdsr60#branch                      5.40024e-12
+vdsr55#branch                      5.40024e-12
+vdsr50#branch                      5.40024e-12
+vclk#branch                                  0
+vx#branch                          4.28828e-09
+vdd#branch                        -4.28828e-09
+
+ Reference value :  0.00000e+00 Reference value :  3.45280e-10 Reference value :  7.06280e-10 Reference value :  1.06728e-09 Reference value :  1.40128e-09 Reference value :  1.76328e-09 Reference value :  2.12628e-09 Reference value :  2.48328e-09 Reference value :  2.83528e-09 Reference value :  3.19428e-09 Reference value :  3.55928e-09 Reference value :  3.92428e-09 Reference value :  4.28128e-09 Reference value :  4.63428e-09 Reference value :  4.99128e-09 Reference value :  5.35628e-09 Reference value :  5.72128e-09 Reference value :  6.08228e-09 Reference value :  6.43428e-09 Reference value :  6.78828e-09 Reference value :  7.14728e-09 Reference value :  7.51228e-09 Reference value :  7.83928e-09 Reference value :  8.19728e-09 Reference value :  8.55428e-09 Reference value :  8.91028e-09 Reference value :  9.26728e-09 Reference value :  9.61828e-09 Reference value :  9.94250e-09 Reference value :  1.01385e-08 Reference value :  1.04945e-08 Reference value :  1.08655e-08 Reference value :  1.12315e-08 Reference value :  1.15895e-08 Reference value :  1.19405e-08 Reference value :  1.22885e-08 Reference value :  1.26395e-08 Reference value :  1.29965e-08 Reference value :  1.33595e-08 Reference value :  1.37215e-08 Reference value :  1.40775e-08 Reference value :  1.44245e-08 Reference value :  1.47735e-08 Reference value :  1.51385e-08 Reference value :  1.55015e-08 Reference value :  1.58615e-08 Reference value :  1.62075e-08 Reference value :  1.65555e-08 Reference value :  1.69095e-08 Reference value :  1.72715e-08 Reference value :  1.76335e-08 Reference value :  1.79885e-08 Reference value :  1.83355e-08 Reference value :  1.86835e-08 Reference value :  1.90455e-08 Reference value :  1.94075e-08 Reference value :  1.97695e-08 Reference value :  2.01145e-08 Reference value :  2.04715e-08 Reference value :  2.08395e-08 Reference value :  2.12095e-08 Reference value :  2.15765e-08 Reference value :  2.19375e-08 Reference value :  2.22875e-08 Reference value :  2.26375e-08 Reference value :  2.29955e-08 Reference value :  2.33605e-08 Reference value :  2.37245e-08 Reference value :  2.40785e-08 Reference value :  2.44325e-08 Reference value :  2.47935e-08 Reference value :  2.51445e-08 Reference value :  2.55065e-08 Reference value :  2.58705e-08 Reference value :  2.62335e-08 Reference value :  2.65835e-08 Reference value :  2.69345e-08 Reference value :  2.72865e-08 Reference value :  2.76525e-08 Reference value :  2.80165e-08 Reference value :  2.83755e-08 Reference value :  2.87395e-08 Reference value :  2.90925e-08 Reference value :  2.94435e-08 Reference value :  2.97815e-08 Reference value :  3.01415e-08 Reference value :  3.04995e-08 Reference value :  3.08575e-08 Reference value :  3.12285e-08 Reference value :  3.15955e-08 Reference value :  3.19495e-08 Reference value :  3.23055e-08 Reference value :  3.26585e-08 Reference value :  3.30185e-08 Reference value :  3.33745e-08 Reference value :  3.37295e-08 Reference value :  3.40905e-08 Reference value :  3.44395e-08 Reference value :  3.47915e-08 Reference value :  3.51505e-08 Reference value :  3.54985e-08 Reference value :  3.58615e-08 Reference value :  3.62225e-08 Reference value :  3.65725e-08 Reference value :  3.69335e-08 Reference value :  3.72865e-08 Reference value :  3.76345e-08 Reference value :  3.79975e-08 Reference value :  3.83515e-08 Reference value :  3.87075e-08 Reference value :  3.90665e-08 Reference value :  3.94285e-08 Reference value :  3.97805e-08
+No. of Data Rows : 40197
+
+  Measurements for Transient Analysis
+
+setup_r_50          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_r_55          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_r_60          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_r_65          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_r_70          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_r_75          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_r_80          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_r_85          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_r_90          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_r_95          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_r_100         =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_f_10          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_f_15          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_f_20          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_f_25          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+setup_f_30          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_f_35          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_f_40          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_f_45          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+setup_f_50          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_f_0            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_1            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_2            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_5            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_10           =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_20           =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_50           =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_f_100          =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+hold_r_0            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_1            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_2            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_5            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_10           =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_20           =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_50           =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+hold_r_100          =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_50            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_25            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_10            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_5             =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_1             =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_f_50            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_f_25            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_f_10            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_f_5             =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_f_1             =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_r_70            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+neg_r_75            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_f_28            =  1.80000e+00 from=  1.20000e-08 to=  1.80005e-08
+neg_f_29            =  8.31256e-09 from=  1.20000e-08 to=  1.80005e-08
+tcq_rise            =  2.01150e-10 targ=  3.02512e-08 trig=  3.00500e-08
+tcq_fall            =  1.55877e-10 targ=  3.02059e-08 trig=  3.00500e-08
+
+
+Total analysis time (seconds) = 56.15
+
+Total elapsed time (seconds) = 56.671 
+
+Total DRAM available = 16384.000 MB.
+DRAM currently available = 4702.578 MB.
+Maximum ngspice program size =  281.062 MB.
+Current ngspice program size =  281.062 MB.
+

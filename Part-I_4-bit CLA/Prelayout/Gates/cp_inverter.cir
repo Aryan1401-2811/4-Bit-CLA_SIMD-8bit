@@ -1,0 +1,39 @@
+*1Q3_Inverter
+.include TSMC_180nm.txt
+.param LAMBDA=0.09u
+.param width_N={10*LAMBDA}
+.param width_P={20*LAMBDA}
+.global gnd vdd
+
+VDD vdd gnd 1.8V
+VX vdd vdd_inv 0V
+VIN in gnd PULSE(0 1.8 1ns 100ps 100ps 9.9ns 20ns)
+
+CL out gnd 10f
+
+MP1 out in vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+MN1 out in gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+.meas tran trise TRIG v(out) VAL=0.18 RISE=1 TARG v(out) VAL=1.62 RISE=1
+.meas tran tfall TRIG v(out) VAL=1.62 FALL=1 TARG v(out) VAL=0.18 FALL=1
+.meas tran tphl TRIG v(in) VAL=0.9 RISE=1 TARG v(out) VAL=0.9 FALL=1
+.meas tran tplh TRIG v(in) VAL=0.9 FALL=1 TARG v(out) VAL=0.9 RISE=1
+.meas tran out_low AVG v(out) FROM=3n TO=9n
+.meas tran out_high AVG v(out) FROM=13n TO=19n
+.tran 1p 100n
+.control
+run
+set curplottitle="Aryan-Jhawar-2025102082-Q3-Inverter-Transient"
+plot v(in) v(out)
+set curplottitle="Aryan-Jhawar-2025102082-Q3-Inverter-Current"
+plot abs(i(VX))
+dc VIN 0 1.8 0.01
+set curplottitle="Aryan-Jhawar-2025102082-Q3-Inverter-DC"
+plot v(out) vs v(in)
+.endc
+.end

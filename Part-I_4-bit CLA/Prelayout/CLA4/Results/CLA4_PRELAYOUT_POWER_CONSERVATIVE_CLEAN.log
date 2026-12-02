@@ -1,0 +1,259 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: cp_cla4_registered_v3_altpolarity_blocklookahead
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdd_inv                                    1.8
+clk                                          0
+c0                                           0
+a0                                         1.8
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+xda0.clkb                                  1.8
+xda0.xm.x                                  1.8
+xda0.xm.xb                         7.07085e-09
+xda0.qm                                    1.8
+xda0.xs.x                          3.86417e-08
+xda0.xs.xb                                 1.8
+qa0                                2.34802e-08
+xda1.clkb                                  1.8
+xda1.xm.x                                  1.8
+xda1.xm.xb                         7.07085e-09
+xda1.qm                                    1.8
+xda1.xs.x                          3.86417e-08
+xda1.xs.xb                                 1.8
+qa1                                2.34802e-08
+xda2.clkb                                  1.8
+xda2.xm.x                                  1.8
+xda2.xm.xb                         7.07085e-09
+xda2.qm                                    1.8
+xda2.xs.x                          3.86417e-08
+xda2.xs.xb                                 1.8
+qa2                                2.34802e-08
+xda3.clkb                                  1.8
+xda3.xm.x                                  1.8
+xda3.xm.xb                         7.07085e-09
+xda3.qm                                    1.8
+xda3.xs.x                          3.86417e-08
+xda3.xs.xb                                 1.8
+qa3                                2.34802e-08
+xdb0.clkb                                  1.8
+xdb0.xm.x                          2.49557e-09
+xdb0.xm.xb                                 1.8
+xdb0.qm                            9.56643e-09
+xdb0.xs.x                          1.33098e-08
+xdb0.xs.xb                                 1.8
+qb0                                1.08142e-08
+xdb1.clkb                                  1.8
+xdb1.xm.x                          2.49557e-09
+xdb1.xm.xb                                 1.8
+xdb1.qm                            9.56643e-09
+xdb1.xs.x                          1.33098e-08
+xdb1.xs.xb                                 1.8
+qb1                                1.08142e-08
+xdb2.clkb                                  1.8
+xdb2.xm.x                          2.49557e-09
+xdb2.xm.xb                                 1.8
+xdb2.qm                            9.56643e-09
+xdb2.xs.x                          1.33098e-08
+xdb2.xs.xb                                 1.8
+qb2                                1.08142e-08
+xdb3.clkb                                  1.8
+xdb3.xm.x                          2.49557e-09
+xdb3.xm.xb                                 1.8
+xdb3.qm                            9.56643e-09
+xdb3.xs.x                          1.33098e-08
+xdb3.xs.xb                                 1.8
+qb3                                1.08142e-08
+xpg.xp0.abar                               1.8
+xpg.xp0.bbar                               1.8
+xpg.xp0.n1                                 1.8
+p0                                 2.51546e-08
+xpg.xp0.n2                            0.429185
+xpg.xp0.nmid1                      1.25239e-08
+xpg.xp0.nmid2                      1.25773e-08
+xpg.xp1.abar                               1.8
+xpg.xp1.bbar                               1.8
+xpg.xp1.n1                                 1.8
+p1                                 2.51546e-08
+xpg.xp1.n2                            0.429185
+xpg.xp1.nmid1                      1.25239e-08
+xpg.xp1.nmid2                      1.25773e-08
+xpg.xp2.abar                               1.8
+xpg.xp2.bbar                               1.8
+xpg.xp2.n1                                 1.8
+p2                                 2.51546e-08
+xpg.xp2.n2                            0.429185
+xpg.xp2.nmid1                      1.25239e-08
+xpg.xp2.nmid2                      1.25773e-08
+xpg.xp3.abar                               1.8
+xpg.xp3.bbar                               1.8
+xpg.xp3.n1                                 1.8
+p3                                 2.51546e-08
+xpg.xp3.n2                            0.429185
+xpg.xp3.nmid1                      1.25239e-08
+xpg.xp3.nmid2                      1.25773e-08
+xpg.xg1.n                                  1.8
+xpg.xg1.xn1.nmid                     0.0379382
+g1                                  6.5387e-09
+xpg.xg2.n                                  1.8
+xpg.xg2.xn1.nmid                     0.0379382
+g2                                  6.5387e-09
+xpg.xg3.n                                  1.8
+xpg.xg3.xn1.nmid                     0.0379382
+g3                                  6.5387e-09
+xpg.xpc1.xn1.nmid                          1.8
+xpg.xpc1.n                                 1.8
+pc1                                6.53871e-09
+xpg.xpc2.xn1.nmid                          1.8
+xpg.xpc2.n                                 1.8
+pc2                                6.53871e-09
+xpg.xpc3.xn1.nmid                          1.8
+xpg.xpc3.n                                 1.8
+pc3                                6.53871e-09
+xpg.xpcn0.xn.nmid                          1.8
+pcn0                                       1.8
+xpg.xpcn2.xn.nmid                          1.8
+pcn2                                       1.8
+gn0                                        1.8
+xpg.xgn0.xn.nmid                     0.0379382
+gn2                                        1.8
+xpg.xgn2.xn.nmid                     0.0379382
+c0b                                        1.8
+c1                                 9.77623e-09
+xclg.xc1.nmid                      6.51749e-09
+xclg.xc1.npu                             1.756
+xclg.xc2b.nstack                     0.0379382
+c2b                                        1.8
+xclg.xc2b.npu                              1.8
+c2                                 7.07085e-09
+c3                                 9.77623e-09
+xclg.xc3.nmid                      6.51749e-09
+xclg.xc3.npu                             1.756
+pc23b                                      1.8
+xclg.xpc23b.xn.nmid                  0.0379382
+xclg.xg23b.nstack                    0.0379382
+g23b                                       1.8
+xclg.xg23b.npu                             1.8
+c4                                 9.53774e-09
+xclg.xc4.nmid                      6.35849e-09
+xclg.xc4.npu                           1.75594
+xsum.xs0.abar                              1.8
+xsum.xs0.bbar                              1.8
+xsum.xs0.n1                                1.8
+s0                                 2.50544e-08
+xsum.xs0.n2                           0.429467
+xsum.xs0.nmid1                     1.24705e-08
+xsum.xs0.nmid2                     1.25272e-08
+xsum.xs1.abar                              1.8
+xsum.xs1.bbar                              1.8
+xsum.xs1.n1                                1.8
+s1                                 2.50545e-08
+xsum.xs1.n2                           0.429467
+xsum.xs1.nmid1                     1.24704e-08
+xsum.xs1.nmid2                     1.25272e-08
+xsum.xs2.abar                              1.8
+xsum.xs2.bbar                              1.8
+xsum.xs2.n1                                1.8
+s2                                 2.50544e-08
+xsum.xs2.n2                           0.429467
+xsum.xs2.nmid1                     1.24704e-08
+xsum.xs2.nmid2                     1.25272e-08
+xsum.xs3.abar                              1.8
+xsum.xs3.bbar                              1.8
+xsum.xs3.n1                                1.8
+s3                                 2.50544e-08
+xsum.xs3.n2                           0.429467
+xsum.xs3.nmid1                     1.24704e-08
+xsum.xs3.nmid2                     1.25272e-08
+lout0                                      1.8
+lout1                                      1.8
+lout2                                      1.8
+lout3                                      1.8
+lout4                                      1.8
+xds0.clkb                                  1.8
+xds0.xm.x                                  1.8
+xds0.xm.xb                         7.11605e-09
+xds0.qm                                    1.8
+xds0.xs.x                                  1.8
+xds0.xs.xb                         7.11605e-09
+qs0n                                       1.8
+xds1.clkb                                  1.8
+xds1.xm.x                                  1.8
+xds1.xm.xb                         7.11605e-09
+xds1.qm                                    1.8
+xds1.xs.x                                  1.8
+xds1.xs.xb                         7.11605e-09
+qs1n                                       1.8
+xds2.clkb                                  1.8
+xds2.xm.x                                  1.8
+xds2.xm.xb                         7.11605e-09
+xds2.qm                                    1.8
+xds2.xs.x                                  1.8
+xds2.xs.xb                         7.11605e-09
+qs2n                                       1.8
+xds3.clkb                                  1.8
+xds3.xm.x                                  1.8
+xds3.xm.xb                         7.11605e-09
+xds3.qm                                    1.8
+xds3.xs.x                                  1.8
+xds3.xs.xb                         7.11605e-09
+qs3n                                       1.8
+xdc4.clkb                                  1.8
+xdc4.xm.x                                  1.8
+xdc4.xm.xb                         7.11605e-09
+xdc4.qm                                    1.8
+xdc4.xs.x                                  1.8
+xdc4.xs.xb                         7.11605e-09
+qc4n                                       1.8
+qs0                                7.11605e-09
+qs1                                7.11605e-09
+qs2                                7.11605e-09
+qs3                                7.11605e-09
+qc4                                7.11605e-09
+vb3#branch                         5.40024e-12
+vb2#branch                         5.40024e-12
+vb1#branch                         5.40024e-12
+vb0#branch                         5.40024e-12
+va3#branch                         -5.4001e-12
+va2#branch                         -5.4001e-12
+va1#branch                         -5.4001e-12
+va0#branch                         -5.4001e-12
+vc0#branch                                   0
+vclk#branch                                  0
+vx#branch                           2.0601e-09
+vdd#branch                         -2.0601e-09
+
+
+No. of Data Rows : 8653
+
+  Measurements for Transient Analysis
+
+iavg                =  2.22909e-03 from=  2.24734e-09 to=  8.23454e-09
+
+
+Total analysis time (seconds) = 2.68461
+
+Total elapsed time (seconds) = 2.698 
+
+Total DRAM available = 16384.000 MB.
+DRAM currently available = 4771.875 MB.
+Maximum ngspice program size =   17.078 MB.
+Current ngspice program size =   17.078 MB.
+

@@ -1,0 +1,872 @@
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 3.24e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 5.04e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 5.04e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 1.224e-11 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 8.64e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Note: No compatibility mode selected!
+
+
+Circuit: * ============================================================================
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+clks                                         0
+a0s                                          0
+a1s                                          0
+a2s                                          0
+a3s                                          0
+a4s                                          0
+a5s                                          0
+a6s                                          0
+a7s                                          0
+b0s                                        1.8
+b1s                                        1.8
+b2s                                        1.8
+b3s                                        1.8
+b4s                                        1.8
+b5s                                        1.8
+b6s                                        1.8
+b7s                                        1.8
+cins                                         0
+clkz                                         0
+a0z                                          0
+a1z                                          0
+a2z                                          0
+a3z                                          0
+a4z                                          0
+a5z                                          0
+a6z                                          0
+a7z                                          0
+b0z                                        1.8
+b1z                                        1.8
+b2z                                        1.8
+b3z                                        1.8
+b4z                                        1.8
+b5z                                        1.8
+b6z                                        1.8
+b7z                                        1.8
+cinz                                         0
+mode0s                                       0
+mode1s                                     1.8
+vddnode_bs                                 1.8
+vddnode_m0s                                1.8
+vddnode_m1s                                1.8
+xbases.bs0                                 1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/p0          1.3302
+xbases.bs1                                 1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/p1          1.3302
+xbases.cla4_pipe_q5_0/clg_q5_0/c1      1.8558e-08
+xbases.bs2                                 1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/p2          1.3302
+xbases.cla4_pipe_q5_0/clg_q5_0/c2     6.24641e-09
+xbases.bs3                                 1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/p3          1.3302
+xbases.cla4_pipe_q5_0/clg_q5_0/c3     1.85617e-08
+xbases.cla4_pipe_q5_0/sum4_q5_0/lout0     1.06397e-08
+xbases.cla4_pipe_q5_0/sum4_q5_0/lout1     1.06468e-08
+xbases.cla4_pipe_q5_0/sum4_q5_0/lout2     1.06468e-08
+xbases.cla4_pipe_q5_0/sum4_q5_0/lout3     1.06468e-08
+xbases.cla4_pipe_q5_0/pg4_q5_0/a0        0.858696
+xbases.cla4_pipe_q5_0/pg4_q5_0/a1        0.858696
+xbases.cla4_pipe_q5_0/dff_10_20_v6_tb_10/q             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/a2        0.858696
+xbases.cla4_pipe_q5_0/dff_10_20_v6_tb_11/q             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/b0     2.26903e-08
+xbases.cla4_pipe_q5_0/pg4_q5_0/a3        0.858696
+xbases.cla4_pipe_q5_0/dff_10_20_v6_tb_12/q             1.8
+xbases.cla4_pipe_q5_0/dff_10_20_v6_tb_12/d             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/pc1     2.66453e-06
+xbases.cla4_pipe_q5_0/clg_q5_0/c2b             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/g1     6.24641e-09
+xbases.cla4_pipe_q5_0/pg4_q5_0/pc3     2.66453e-06
+xbases.cla4_pipe_q5_0/clg_q5_0/g23b             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/g2     6.24641e-09
+xbases.cla4_pipe_q5_0/pg4_q5_0/g3     6.24641e-09
+xbases.cla4_pipe_q5_0/clg_q5_0/c0b             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/gn0             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/pcn0         1.56396
+xbases.cla4_pipe_q5_0/pg4_q5_0/gn2             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/pcn2         1.56396
+xbases.bc4_0                        9.3559e-09
+xbases.cla4_pipe_q5_0/clg_q5_0/pc23b             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/pc2     2.66453e-06
+xbases.cla4_pipe_q5_0/pg4_q5_0/b1     2.26903e-08
+xbases.cla4_pipe_q5_0/pg4_q5_0/b2     2.26903e-08
+xbases.cla4_pipe_q5_0/pg4_q5_0/b3     2.26903e-08
+xbases.cla4_pipe_q5_0/dff_10_20_v6_tb_8/q        0.858696
+xbases.cla4_pipe_q5_0/dff_10_20_v6_tb_9/q             1.8
+qb0s                                  0.858696
+qb1s                               6.80691e-09
+qb2s                               6.80691e-09
+xbases.cla4_pipe_q5_0/pg4_q5_0/n_g2             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/n_pc2         1.56396
+xbases.cla4_pipe_q5_0/pg4_q5_0/n_pc3         1.56396
+xbases.cla4_pipe_q5_0/pg4_q5_0/n_g3             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/n_g1             1.8
+xbases.cla4_pipe_q5_0/pg4_q5_0/n_pc1         1.56396
+qbc40s                             6.80691e-09
+qb3s                               6.80691e-09
+xbases.bs4                                 1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/p0          1.3302
+xbases.bs5                                 1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/p1          1.3302
+xbases.cla4_pipe_q5_1/clg_q5_0/c1     1.85617e-08
+xbases.bs6                                 1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/p2          1.3302
+xbases.cla4_pipe_q5_1/clg_q5_0/c2     6.24641e-09
+xbases.bs7                                 1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/p3          1.3302
+xbases.cla4_pipe_q5_1/clg_q5_0/c3     1.85617e-08
+xbases.cla4_pipe_q5_1/sum4_q5_0/lout0     1.06468e-08
+xbases.cla4_pipe_q5_1/sum4_q5_0/lout1     1.06468e-08
+xbases.cla4_pipe_q5_1/sum4_q5_0/lout2     1.06468e-08
+xbases.cla4_pipe_q5_1/sum4_q5_0/lout3     1.06468e-08
+xbases.cla4_pipe_q5_1/pg4_q5_0/a0        0.858696
+xbases.cla4_pipe_q5_1/pg4_q5_0/a1        0.858696
+xbases.cla4_pipe_q5_1/dff_10_20_v6_tb_10/q             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/a2        0.858696
+xbases.cla4_pipe_q5_1/dff_10_20_v6_tb_11/q             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/b0     2.26903e-08
+xbases.cla4_pipe_q5_1/pg4_q5_0/a3        0.858696
+xbases.cla4_pipe_q5_1/dff_10_20_v6_tb_12/q             1.8
+xbases.cla4_pipe_q5_1/dff_10_20_v6_tb_12/d             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/pc1     2.66453e-06
+xbases.cla4_pipe_q5_1/clg_q5_0/c2b             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/g1     6.24641e-09
+xbases.cla4_pipe_q5_1/pg4_q5_0/pc3     2.66453e-06
+xbases.cla4_pipe_q5_1/clg_q5_0/g23b             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/g2     6.24641e-09
+xbases.cla4_pipe_q5_1/pg4_q5_0/g3     6.24641e-09
+xbases.cla4_pipe_q5_1/clg_q5_0/c0b             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/gn0             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/pcn0         1.56396
+xbases.cla4_pipe_q5_1/pg4_q5_0/gn2             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/pcn2         1.56396
+xbases.bc4_1                        9.3559e-09
+xbases.cla4_pipe_q5_1/clg_q5_0/pc23b             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/pc2     2.66453e-06
+xbases.cla4_pipe_q5_1/pg4_q5_0/b1     2.26903e-08
+xbases.cla4_pipe_q5_1/pg4_q5_0/b2     2.26903e-08
+xbases.cla4_pipe_q5_1/pg4_q5_0/b3     2.26903e-08
+xbases.cla4_pipe_q5_1/dff_10_20_v6_tb_8/q             1.8
+xbases.cla4_pipe_q5_1/dff_10_20_v6_tb_9/q             1.8
+qb4s                               6.80691e-09
+qb5s                               6.80691e-09
+qb6s                               6.80691e-09
+xbases.cla4_pipe_q5_1/pg4_q5_0/n_g2             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/n_pc2         1.56396
+xbases.cla4_pipe_q5_1/pg4_q5_0/n_pc3         1.56396
+xbases.cla4_pipe_q5_1/pg4_q5_0/n_g3             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/n_g1             1.8
+xbases.cla4_pipe_q5_1/pg4_q5_0/n_pc1         1.56396
+qbc41s                             6.80691e-09
+qb7s                               6.80691e-09
+xsimd0s.cin_hi                     6.24641e-09
+xsimd0s.sc4_0                      9.35591e-09
+xsimd0s.ss0                                1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/p0          1.3302
+xsimd0s.ss1                                1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/p1          1.3302
+xsimd0s.cla4_pipe_q5_0/clg_q5_0/c1      1.8558e-08
+xsimd0s.ss2                                1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/p2          1.3302
+xsimd0s.cla4_pipe_q5_0/clg_q5_0/c2     6.24641e-09
+xsimd0s.ss3                                1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/p3          1.3302
+xsimd0s.cla4_pipe_q5_0/clg_q5_0/c3     1.85617e-08
+xsimd0s.cla4_pipe_q5_0/sum4_q5_0/lout0     1.06468e-08
+xsimd0s.cla4_pipe_q5_0/sum4_q5_0/lout1     1.06468e-08
+xsimd0s.cla4_pipe_q5_0/sum4_q5_0/lout2     1.06468e-08
+xsimd0s.cla4_pipe_q5_0/sum4_q5_0/lout3     1.06468e-08
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/a0        0.858696
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/a1        0.858696
+xsimd0s.cla4_pipe_q5_0/dff_10_20_v6_tb_10/q             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/a2        0.858696
+xsimd0s.cla4_pipe_q5_0/dff_10_20_v6_tb_11/q             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/b0     2.26903e-08
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/a3        0.858696
+xsimd0s.cla4_pipe_q5_0/dff_10_20_v6_tb_12/q             1.8
+xsimd0s.cla4_pipe_q5_0/dff_10_20_v6_tb_12/d             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/pc1     2.66453e-06
+xsimd0s.cla4_pipe_q5_0/clg_q5_0/c2b             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/g1     6.24641e-09
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/pc3     2.66453e-06
+xsimd0s.cla4_pipe_q5_0/clg_q5_0/g23b             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/g2     6.24641e-09
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/g3     6.24641e-09
+xsimd0s.cla4_pipe_q5_0/clg_q5_0/c0b             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/gn0             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/pcn0         1.56396
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/gn2             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/pcn2         1.56396
+xsimd0s.cla4_pipe_q5_0/clg_q5_0/pc23b             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/pc2     2.66453e-06
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/b1     2.26903e-08
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/b2     2.26903e-08
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/b3     2.26903e-08
+xsimd0s.cla4_pipe_q5_0/dff_10_20_v6_tb_8/q             1.8
+xsimd0s.cla4_pipe_q5_0/dff_10_20_v6_tb_9/q             1.8
+q00s                               6.80691e-09
+q01s                               6.80691e-09
+q02s                               6.80691e-09
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/n_g2             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/n_pc2         1.56396
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/n_pc3         1.56396
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/n_g3             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/n_g1             1.8
+xsimd0s.cla4_pipe_q5_0/pg4_q5_0/n_pc1         1.56396
+q0c40s                             6.80691e-09
+q03s                               6.80691e-09
+xsimd0s.ss4                                1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/p0          1.3302
+xsimd0s.ss5                                1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/p1          1.3302
+xsimd0s.cla4_pipe_q5_1/clg_q5_0/c1     1.85617e-08
+xsimd0s.ss6                                1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/p2          1.3302
+xsimd0s.cla4_pipe_q5_1/clg_q5_0/c2     6.24641e-09
+xsimd0s.ss7                                1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/p3          1.3302
+xsimd0s.cla4_pipe_q5_1/clg_q5_0/c3     1.85617e-08
+xsimd0s.cla4_pipe_q5_1/sum4_q5_0/lout0     1.06468e-08
+xsimd0s.cla4_pipe_q5_1/sum4_q5_0/lout1     1.06468e-08
+xsimd0s.cla4_pipe_q5_1/sum4_q5_0/lout2     1.06468e-08
+xsimd0s.cla4_pipe_q5_1/sum4_q5_0/lout3     1.06468e-08
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/a0        0.858696
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/a1        0.858696
+xsimd0s.cla4_pipe_q5_1/dff_10_20_v6_tb_10/q             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/a2        0.858696
+xsimd0s.cla4_pipe_q5_1/dff_10_20_v6_tb_11/q             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/b0     2.26903e-08
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/a3        0.858696
+xsimd0s.cla4_pipe_q5_1/dff_10_20_v6_tb_12/q             1.8
+xsimd0s.cla4_pipe_q5_1/dff_10_20_v6_tb_12/d             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/pc1     2.66453e-06
+xsimd0s.cla4_pipe_q5_1/clg_q5_0/c2b             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/g1     6.24641e-09
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/pc3     2.66453e-06
+xsimd0s.cla4_pipe_q5_1/clg_q5_0/g23b             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/g2     6.24641e-09
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/g3     6.24641e-09
+xsimd0s.cla4_pipe_q5_1/clg_q5_0/c0b             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/gn0             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/pcn0         1.56396
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/gn2             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/pcn2         1.56396
+xsimd0s.sc4_1                      9.35591e-09
+xsimd0s.cla4_pipe_q5_1/clg_q5_0/pc23b             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/pc2     2.66453e-06
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/b1     2.26903e-08
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/b2     2.26903e-08
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/b3     2.26903e-08
+xsimd0s.cla4_pipe_q5_1/dff_10_20_v6_tb_8/q             1.8
+xsimd0s.cla4_pipe_q5_1/dff_10_20_v6_tb_9/q             1.8
+q04s                               6.80691e-09
+q05s                               6.80691e-09
+q06s                               6.80691e-09
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/n_g2             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/n_pc2         1.56396
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/n_pc3         1.56396
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/n_g3             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/n_g1             1.8
+xsimd0s.cla4_pipe_q5_1/pg4_q5_0/n_pc1         1.56396
+q0c41s                             6.80691e-09
+q07s                               6.80691e-09
+xsimd1s.cin_hi                     6.24641e-09
+xsimd1s.sc4_0                      9.35589e-09
+xsimd1s.ss0                                1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/p0          1.3302
+xsimd1s.ss1                                1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/p1          1.3302
+xsimd1s.cla4_pipe_q5_0/clg_q5_0/c1      1.8558e-08
+xsimd1s.ss2                                1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/p2          1.3302
+xsimd1s.cla4_pipe_q5_0/clg_q5_0/c2     6.24641e-09
+xsimd1s.ss3                                1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/p3          1.3302
+xsimd1s.cla4_pipe_q5_0/clg_q5_0/c3     1.85617e-08
+xsimd1s.cla4_pipe_q5_0/sum4_q5_0/lout0     1.06468e-08
+xsimd1s.cla4_pipe_q5_0/sum4_q5_0/lout1     1.06468e-08
+xsimd1s.cla4_pipe_q5_0/sum4_q5_0/lout2     1.06468e-08
+xsimd1s.cla4_pipe_q5_0/sum4_q5_0/lout3     1.06468e-08
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/a0        0.858696
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/a1        0.858696
+xsimd1s.cla4_pipe_q5_0/dff_10_20_v6_tb_10/q             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/a2        0.858696
+xsimd1s.cla4_pipe_q5_0/dff_10_20_v6_tb_11/q             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/b0     2.26903e-08
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/a3        0.858696
+xsimd1s.cla4_pipe_q5_0/dff_10_20_v6_tb_12/q             1.8
+xsimd1s.cla4_pipe_q5_0/dff_10_20_v6_tb_12/d             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/pc1     2.66453e-06
+xsimd1s.cla4_pipe_q5_0/clg_q5_0/c2b             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/g1     6.24641e-09
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/pc3     2.66453e-06
+xsimd1s.cla4_pipe_q5_0/clg_q5_0/g23b             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/g2     6.24641e-09
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/g3     6.24641e-09
+xsimd1s.cla4_pipe_q5_0/clg_q5_0/c0b             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/gn0             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/pcn0         1.56396
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/gn2             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/pcn2         1.56396
+xsimd1s.cla4_pipe_q5_0/clg_q5_0/pc23b             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/pc2     2.66453e-06
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/b1     2.26903e-08
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/b2     2.26903e-08
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/b3     2.26903e-08
+xsimd1s.cla4_pipe_q5_0/dff_10_20_v6_tb_8/q             1.8
+xsimd1s.cla4_pipe_q5_0/dff_10_20_v6_tb_9/q             1.8
+q10s                               6.80691e-09
+q11s                               6.80691e-09
+q12s                               6.80691e-09
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/n_g2             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/n_pc2         1.56396
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/n_pc3         1.56396
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/n_g3             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/n_g1             1.8
+xsimd1s.cla4_pipe_q5_0/pg4_q5_0/n_pc1         1.56396
+q1c40s                             6.80691e-09
+q13s                               6.80691e-09
+xsimd1s.ss4                                1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/p0          1.3302
+xsimd1s.ss5                                1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/p1          1.3302
+xsimd1s.cla4_pipe_q5_1/clg_q5_0/c1     1.85617e-08
+xsimd1s.ss6                                1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/p2          1.3302
+xsimd1s.cla4_pipe_q5_1/clg_q5_0/c2     6.24641e-09
+xsimd1s.ss7                                1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/p3          1.3302
+xsimd1s.cla4_pipe_q5_1/clg_q5_0/c3     1.85617e-08
+xsimd1s.cla4_pipe_q5_1/sum4_q5_0/lout0     1.06468e-08
+xsimd1s.cla4_pipe_q5_1/sum4_q5_0/lout1     1.06468e-08
+xsimd1s.cla4_pipe_q5_1/sum4_q5_0/lout2     1.06468e-08
+xsimd1s.cla4_pipe_q5_1/sum4_q5_0/lout3     1.06468e-08
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/a0        0.858696
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/a1        0.858696
+xsimd1s.cla4_pipe_q5_1/dff_10_20_v6_tb_10/q             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/a2        0.858696
+xsimd1s.cla4_pipe_q5_1/dff_10_20_v6_tb_11/q             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/b0     2.26903e-08
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/a3        0.858696
+xsimd1s.cla4_pipe_q5_1/dff_10_20_v6_tb_12/q             1.8
+xsimd1s.cla4_pipe_q5_1/dff_10_20_v6_tb_12/d             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/pc1     2.66453e-06
+xsimd1s.cla4_pipe_q5_1/clg_q5_0/c2b             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/g1     6.24641e-09
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/pc3     2.66453e-06
+xsimd1s.cla4_pipe_q5_1/clg_q5_0/g23b             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/g2     6.24641e-09
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/g3     6.24641e-09
+xsimd1s.cla4_pipe_q5_1/clg_q5_0/c0b             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/gn0             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/pcn0         1.56396
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/gn2             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/pcn2         1.56396
+xsimd1s.sc4_1                      9.35589e-09
+xsimd1s.cla4_pipe_q5_1/clg_q5_0/pc23b             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/pc2     2.66453e-06
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/b1     2.26903e-08
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/b2     2.26903e-08
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/b3     2.26903e-08
+xsimd1s.cla4_pipe_q5_1/dff_10_20_v6_tb_8/q             1.8
+xsimd1s.cla4_pipe_q5_1/dff_10_20_v6_tb_9/q             1.8
+q14s                               6.80691e-09
+q15s                               6.80691e-09
+q16s                               6.80691e-09
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/n_g2             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/n_pc2         1.56396
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/n_pc3         1.56396
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/n_g3             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/n_g1             1.8
+xsimd1s.cla4_pipe_q5_1/pg4_q5_0/n_pc1         1.56396
+q1c41s                             6.80691e-09
+q17s                               6.80691e-09
+mode0z                                       0
+mode1z                                     1.8
+vddnode_bz                                 1.8
+vddnode_m0z                                1.8
+vddnode_m1z                                1.8
+xbasez.bs0                                 1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/p0          1.3302
+xbasez.bs1                                 1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/p1          1.3302
+xbasez.cla4_pipe_q5_0/clg_q5_0/c1      1.8558e-08
+xbasez.bs2                                 1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/p2          1.3302
+xbasez.cla4_pipe_q5_0/clg_q5_0/c2     6.24641e-09
+xbasez.bs3                                 1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/p3          1.3302
+xbasez.cla4_pipe_q5_0/clg_q5_0/c3     1.85617e-08
+xbasez.cla4_pipe_q5_0/sum4_q5_0/lout0     1.06397e-08
+xbasez.cla4_pipe_q5_0/sum4_q5_0/lout1     1.06468e-08
+xbasez.cla4_pipe_q5_0/sum4_q5_0/lout2     1.06468e-08
+xbasez.cla4_pipe_q5_0/sum4_q5_0/lout3     1.06468e-08
+xbasez.cla4_pipe_q5_0/pg4_q5_0/a0        0.858696
+xbasez.cla4_pipe_q5_0/pg4_q5_0/a1        0.858696
+xbasez.cla4_pipe_q5_0/dff_10_20_v6_tb_10/q             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/a2        0.858696
+xbasez.cla4_pipe_q5_0/dff_10_20_v6_tb_11/q             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/b0     2.26903e-08
+xbasez.cla4_pipe_q5_0/pg4_q5_0/a3        0.858696
+xbasez.cla4_pipe_q5_0/dff_10_20_v6_tb_12/q             1.8
+xbasez.cla4_pipe_q5_0/dff_10_20_v6_tb_12/d             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/pc1     2.66453e-06
+xbasez.cla4_pipe_q5_0/clg_q5_0/c2b             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/g1     6.24641e-09
+xbasez.cla4_pipe_q5_0/pg4_q5_0/pc3     2.66453e-06
+xbasez.cla4_pipe_q5_0/clg_q5_0/g23b             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/g2     6.24641e-09
+xbasez.cla4_pipe_q5_0/pg4_q5_0/g3     6.24641e-09
+xbasez.cla4_pipe_q5_0/clg_q5_0/c0b             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/gn0             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/pcn0         1.56396
+xbasez.cla4_pipe_q5_0/pg4_q5_0/gn2             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/pcn2         1.56396
+xbasez.bc4_0                        9.3559e-09
+xbasez.cla4_pipe_q5_0/clg_q5_0/pc23b             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/pc2     2.66453e-06
+xbasez.cla4_pipe_q5_0/pg4_q5_0/b1     2.26903e-08
+xbasez.cla4_pipe_q5_0/pg4_q5_0/b2     2.26903e-08
+xbasez.cla4_pipe_q5_0/pg4_q5_0/b3     2.26903e-08
+xbasez.cla4_pipe_q5_0/dff_10_20_v6_tb_8/q        0.858696
+xbasez.cla4_pipe_q5_0/dff_10_20_v6_tb_9/q             1.8
+qb0z                                  0.858696
+qb1z                               6.80691e-09
+qb2z                               6.80691e-09
+xbasez.cla4_pipe_q5_0/pg4_q5_0/n_g2             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/n_pc2         1.56396
+xbasez.cla4_pipe_q5_0/pg4_q5_0/n_pc3         1.56396
+xbasez.cla4_pipe_q5_0/pg4_q5_0/n_g3             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/n_g1             1.8
+xbasez.cla4_pipe_q5_0/pg4_q5_0/n_pc1         1.56396
+qbc40z                             6.80691e-09
+qb3z                               6.80691e-09
+xbasez.bs4                                 1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/p0          1.3302
+xbasez.bs5                                 1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/p1          1.3302
+xbasez.cla4_pipe_q5_1/clg_q5_0/c1     1.85617e-08
+xbasez.bs6                                 1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/p2          1.3302
+xbasez.cla4_pipe_q5_1/clg_q5_0/c2     6.24641e-09
+xbasez.bs7                                 1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/p3          1.3302
+xbasez.cla4_pipe_q5_1/clg_q5_0/c3     1.85617e-08
+xbasez.cla4_pipe_q5_1/sum4_q5_0/lout0     1.06468e-08
+xbasez.cla4_pipe_q5_1/sum4_q5_0/lout1     1.06468e-08
+xbasez.cla4_pipe_q5_1/sum4_q5_0/lout2     1.06468e-08
+xbasez.cla4_pipe_q5_1/sum4_q5_0/lout3     1.06468e-08
+xbasez.cla4_pipe_q5_1/pg4_q5_0/a0        0.858696
+xbasez.cla4_pipe_q5_1/pg4_q5_0/a1        0.858696
+xbasez.cla4_pipe_q5_1/dff_10_20_v6_tb_10/q             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/a2        0.858696
+xbasez.cla4_pipe_q5_1/dff_10_20_v6_tb_11/q             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/b0     2.26903e-08
+xbasez.cla4_pipe_q5_1/pg4_q5_0/a3        0.858696
+xbasez.cla4_pipe_q5_1/dff_10_20_v6_tb_12/q             1.8
+xbasez.cla4_pipe_q5_1/dff_10_20_v6_tb_12/d             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/pc1     2.66453e-06
+xbasez.cla4_pipe_q5_1/clg_q5_0/c2b             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/g1     6.24641e-09
+xbasez.cla4_pipe_q5_1/pg4_q5_0/pc3     2.66453e-06
+xbasez.cla4_pipe_q5_1/clg_q5_0/g23b             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/g2     6.24641e-09
+xbasez.cla4_pipe_q5_1/pg4_q5_0/g3     6.24641e-09
+xbasez.cla4_pipe_q5_1/clg_q5_0/c0b             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/gn0             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/pcn0         1.56396
+xbasez.cla4_pipe_q5_1/pg4_q5_0/gn2             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/pcn2         1.56396
+xbasez.bc4_1                       9.35589e-09
+xbasez.cla4_pipe_q5_1/clg_q5_0/pc23b             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/pc2     2.66453e-06
+xbasez.cla4_pipe_q5_1/pg4_q5_0/b1     2.26903e-08
+xbasez.cla4_pipe_q5_1/pg4_q5_0/b2     2.26903e-08
+xbasez.cla4_pipe_q5_1/pg4_q5_0/b3     2.26903e-08
+xbasez.cla4_pipe_q5_1/dff_10_20_v6_tb_8/q             1.8
+xbasez.cla4_pipe_q5_1/dff_10_20_v6_tb_9/q             1.8
+qb4z                               6.80691e-09
+qb5z                               6.80691e-09
+qb6z                               6.80691e-09
+xbasez.cla4_pipe_q5_1/pg4_q5_0/n_g2             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/n_pc2         1.56396
+xbasez.cla4_pipe_q5_1/pg4_q5_0/n_pc3         1.56396
+xbasez.cla4_pipe_q5_1/pg4_q5_0/n_g3             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/n_g1             1.8
+xbasez.cla4_pipe_q5_1/pg4_q5_0/n_pc1         1.56396
+qbc41z                             6.80691e-09
+qb7z                               6.80691e-09
+xsimd0z.cin_hi                     6.24641e-09
+xsimd0z.sc4_0                      9.35591e-09
+xsimd0z.ss0                                1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/p0          1.3302
+xsimd0z.ss1                                1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/p1          1.3302
+xsimd0z.cla4_pipe_q5_0/clg_q5_0/c1      1.8558e-08
+xsimd0z.ss2                                1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/p2          1.3302
+xsimd0z.cla4_pipe_q5_0/clg_q5_0/c2     6.24641e-09
+xsimd0z.ss3                                1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/p3          1.3302
+xsimd0z.cla4_pipe_q5_0/clg_q5_0/c3     1.85617e-08
+xsimd0z.cla4_pipe_q5_0/sum4_q5_0/lout0     1.06468e-08
+xsimd0z.cla4_pipe_q5_0/sum4_q5_0/lout1     1.06468e-08
+xsimd0z.cla4_pipe_q5_0/sum4_q5_0/lout2     1.06468e-08
+xsimd0z.cla4_pipe_q5_0/sum4_q5_0/lout3     1.06468e-08
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/a0        0.858696
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/a1        0.858696
+xsimd0z.cla4_pipe_q5_0/dff_10_20_v6_tb_10/q             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/a2        0.858696
+xsimd0z.cla4_pipe_q5_0/dff_10_20_v6_tb_11/q             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/b0     2.26903e-08
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/a3        0.858696
+xsimd0z.cla4_pipe_q5_0/dff_10_20_v6_tb_12/q             1.8
+xsimd0z.cla4_pipe_q5_0/dff_10_20_v6_tb_12/d             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/pc1     2.66453e-06
+xsimd0z.cla4_pipe_q5_0/clg_q5_0/c2b             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/g1     6.24641e-09
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/pc3     2.66453e-06
+xsimd0z.cla4_pipe_q5_0/clg_q5_0/g23b             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/g2     6.24641e-09
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/g3     6.24641e-09
+xsimd0z.cla4_pipe_q5_0/clg_q5_0/c0b             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/gn0             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/pcn0         1.56396
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/gn2             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/pcn2         1.56396
+xsimd0z.cla4_pipe_q5_0/clg_q5_0/pc23b             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/pc2     2.66453e-06
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/b1     2.26903e-08
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/b2     2.26903e-08
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/b3     2.26903e-08
+xsimd0z.cla4_pipe_q5_0/dff_10_20_v6_tb_8/q             1.8
+xsimd0z.cla4_pipe_q5_0/dff_10_20_v6_tb_9/q             1.8
+q00z                               6.80691e-09
+q01z                               6.80691e-09
+q02z                               6.80691e-09
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/n_g2             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/n_pc2         1.56396
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/n_pc3         1.56396
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/n_g3             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/n_g1             1.8
+xsimd0z.cla4_pipe_q5_0/pg4_q5_0/n_pc1         1.56396
+q0c40z                             6.80691e-09
+q03z                               6.80691e-09
+xsimd0z.ss4                                1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/p0          1.3302
+xsimd0z.ss5                                1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/p1          1.3302
+xsimd0z.cla4_pipe_q5_1/clg_q5_0/c1     1.85617e-08
+xsimd0z.ss6                                1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/p2          1.3302
+xsimd0z.cla4_pipe_q5_1/clg_q5_0/c2     6.24641e-09
+xsimd0z.ss7                                1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/p3          1.3302
+xsimd0z.cla4_pipe_q5_1/clg_q5_0/c3     1.85617e-08
+xsimd0z.cla4_pipe_q5_1/sum4_q5_0/lout0     1.06468e-08
+xsimd0z.cla4_pipe_q5_1/sum4_q5_0/lout1     1.06468e-08
+xsimd0z.cla4_pipe_q5_1/sum4_q5_0/lout2     1.06468e-08
+xsimd0z.cla4_pipe_q5_1/sum4_q5_0/lout3     1.06468e-08
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/a0        0.858696
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/a1        0.858696
+xsimd0z.cla4_pipe_q5_1/dff_10_20_v6_tb_10/q             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/a2        0.858696
+xsimd0z.cla4_pipe_q5_1/dff_10_20_v6_tb_11/q             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/b0     2.26903e-08
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/a3        0.858696
+xsimd0z.cla4_pipe_q5_1/dff_10_20_v6_tb_12/q             1.8
+xsimd0z.cla4_pipe_q5_1/dff_10_20_v6_tb_12/d             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/pc1     2.66453e-06
+xsimd0z.cla4_pipe_q5_1/clg_q5_0/c2b             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/g1     6.24641e-09
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/pc3     2.66453e-06
+xsimd0z.cla4_pipe_q5_1/clg_q5_0/g23b             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/g2     6.24641e-09
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/g3     6.24641e-09
+xsimd0z.cla4_pipe_q5_1/clg_q5_0/c0b             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/gn0             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/pcn0         1.56396
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/gn2             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/pcn2         1.56396
+xsimd0z.sc4_1                       9.3559e-09
+xsimd0z.cla4_pipe_q5_1/clg_q5_0/pc23b             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/pc2     2.66453e-06
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/b1     2.26903e-08
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/b2     2.26903e-08
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/b3     2.26903e-08
+xsimd0z.cla4_pipe_q5_1/dff_10_20_v6_tb_8/q             1.8
+xsimd0z.cla4_pipe_q5_1/dff_10_20_v6_tb_9/q             1.8
+q04z                               6.80691e-09
+q05z                               6.80691e-09
+q06z                               6.80691e-09
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/n_g2             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/n_pc2         1.56396
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/n_pc3         1.56396
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/n_g3             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/n_g1             1.8
+xsimd0z.cla4_pipe_q5_1/pg4_q5_0/n_pc1         1.56396
+q0c41z                             6.80691e-09
+q07z                               6.80691e-09
+xsimd1z.cin_hi                     6.24641e-09
+xsimd1z.sc4_0                      9.35591e-09
+xsimd1z.ss0                                1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/p0          1.3302
+xsimd1z.ss1                                1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/p1          1.3302
+xsimd1z.cla4_pipe_q5_0/clg_q5_0/c1      1.8558e-08
+xsimd1z.ss2                                1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/p2          1.3302
+xsimd1z.cla4_pipe_q5_0/clg_q5_0/c2     6.24641e-09
+xsimd1z.ss3                                1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/p3          1.3302
+xsimd1z.cla4_pipe_q5_0/clg_q5_0/c3     1.85617e-08
+xsimd1z.cla4_pipe_q5_0/sum4_q5_0/lout0     1.06468e-08
+xsimd1z.cla4_pipe_q5_0/sum4_q5_0/lout1     1.06468e-08
+xsimd1z.cla4_pipe_q5_0/sum4_q5_0/lout2     1.06468e-08
+xsimd1z.cla4_pipe_q5_0/sum4_q5_0/lout3     1.06468e-08
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/a0        0.858696
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/a1        0.858696
+xsimd1z.cla4_pipe_q5_0/dff_10_20_v6_tb_10/q             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/a2        0.858696
+xsimd1z.cla4_pipe_q5_0/dff_10_20_v6_tb_11/q             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/b0     2.26903e-08
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/a3        0.858696
+xsimd1z.cla4_pipe_q5_0/dff_10_20_v6_tb_12/q             1.8
+xsimd1z.cla4_pipe_q5_0/dff_10_20_v6_tb_12/d             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/pc1     2.66453e-06
+xsimd1z.cla4_pipe_q5_0/clg_q5_0/c2b             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/g1     6.24641e-09
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/pc3     2.66453e-06
+xsimd1z.cla4_pipe_q5_0/clg_q5_0/g23b             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/g2     6.24641e-09
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/g3     6.24641e-09
+xsimd1z.cla4_pipe_q5_0/clg_q5_0/c0b             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/gn0             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/pcn0         1.56396
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/gn2             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/pcn2         1.56396
+xsimd1z.cla4_pipe_q5_0/clg_q5_0/pc23b             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/pc2     2.66453e-06
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/b1     2.26903e-08
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/b2     2.26903e-08
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/b3     2.26903e-08
+xsimd1z.cla4_pipe_q5_0/dff_10_20_v6_tb_8/q             1.8
+xsimd1z.cla4_pipe_q5_0/dff_10_20_v6_tb_9/q             1.8
+q10z                               6.80691e-09
+q11z                               6.80691e-09
+q12z                               6.80691e-09
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/n_g2             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/n_pc2         1.56396
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/n_pc3         1.56396
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/n_g3             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/n_g1             1.8
+xsimd1z.cla4_pipe_q5_0/pg4_q5_0/n_pc1         1.56396
+q1c40z                             6.80691e-09
+q13z                               6.80691e-09
+xsimd1z.ss4                                1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/p0         1.35353
+xsimd1z.ss5                                1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/p1         1.35353
+xsimd1z.cla4_pipe_q5_1/clg_q5_0/c1     1.85671e-08
+xsimd1z.ss6                                1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/p2         1.35353
+xsimd1z.cla4_pipe_q5_1/clg_q5_0/c2     6.24641e-09
+xsimd1z.ss7                                1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/p3         1.35353
+xsimd1z.cla4_pipe_q5_1/clg_q5_0/c3     1.85671e-08
+xsimd1z.cla4_pipe_q5_1/sum4_q5_0/lout0     1.06468e-08
+xsimd1z.cla4_pipe_q5_1/sum4_q5_0/lout1     1.06468e-08
+xsimd1z.cla4_pipe_q5_1/sum4_q5_0/lout2     1.06468e-08
+xsimd1z.cla4_pipe_q5_1/sum4_q5_0/lout3     1.06468e-08
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/a0        0.858696
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/a1        0.858696
+xsimd1z.cla4_pipe_q5_1/dff_10_20_v6_tb_10/q             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/a2        0.858696
+xsimd1z.cla4_pipe_q5_1/dff_10_20_v6_tb_11/q             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/b0     2.26903e-08
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/a3        0.858696
+xsimd1z.cla4_pipe_q5_1/dff_10_20_v6_tb_12/q             1.8
+xsimd1z.cla4_pipe_q5_1/dff_10_20_v6_tb_12/d             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/pc1     3.45704e-06
+xsimd1z.cla4_pipe_q5_1/clg_q5_0/c2b             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/g1     6.49772e-09
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/pc3     2.87643e-06
+xsimd1z.cla4_pipe_q5_1/clg_q5_0/g23b             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/g2     6.49772e-09
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/g3     6.49772e-09
+xsimd1z.cla4_pipe_q5_1/clg_q5_0/c0b             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/gn0             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/pcn0         1.56265
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/gn2             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/pcn2         1.56265
+xsimd1z.sc4_1                       9.6125e-09
+xsimd1z.cla4_pipe_q5_1/clg_q5_0/pc23b             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/pc2     2.87643e-06
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/b1     2.31869e-08
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/b2     2.31869e-08
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/b3     2.31869e-08
+xsimd1z.cla4_pipe_q5_1/dff_10_20_v6_tb_8/q             1.8
+xsimd1z.cla4_pipe_q5_1/dff_10_20_v6_tb_9/q             1.8
+q14z                               7.05517e-09
+q15z                               7.05517e-09
+q16z                               7.05517e-09
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/n_g2             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/n_pc2         1.56265
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/n_pc3         1.56265
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/n_g3             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/n_g1             1.8
+xsimd1z.cla4_pipe_q5_1/pg4_q5_0/n_pc1         1.55553
+q1c41z                               7.116e-09
+q17z                                 7.116e-09
+vdd_m1z#branch                     -0.00436883
+vdd_m0z#branch                     -0.00437125
+vdd_bz#branch                      -0.00461535
+vmd1z#branch                                 0
+vmd0z#branch                                 0
+vdd_m1s#branch                     -0.00437125
+vdd_m0s#branch                     -0.00437125
+vdd_bs#branch                      -0.00461535
+vmd1s#branch                                 0
+vmd0s#branch                                 0
+vcinz#branch                                 0
+vb7z#branch                       -1.62298e-11
+vb6z#branch                       -1.62298e-11
+vb5z#branch                       -1.62296e-11
+vb4z#branch                       -1.62298e-11
+vb3z#branch                         -1.623e-11
+vb2z#branch                       -1.62303e-11
+vb1z#branch                       -1.62303e-11
+vb0z#branch                       -1.62301e-11
+va7z#branch                          1.623e-11
+va6z#branch                          1.623e-11
+va5z#branch                          1.623e-11
+va4z#branch                          1.623e-11
+va3z#branch                          1.623e-11
+va2z#branch                          1.623e-11
+va1z#branch                          1.623e-11
+va0z#branch                           1.62e-11
+vclkz#branch                                 0
+vcins#branch                                 0
+vb7s#branch                       -1.62297e-11
+vb6s#branch                       -1.62297e-11
+vb5s#branch                       -1.62298e-11
+vb4s#branch                       -1.62297e-11
+vb3s#branch                       -1.62297e-11
+vb2s#branch                       -1.62303e-11
+vb1s#branch                         -1.623e-11
+vb0s#branch                         -1.623e-11
+va7s#branch                          1.623e-11
+va6s#branch                          1.623e-11
+va5s#branch                          1.623e-11
+va4s#branch                          1.623e-11
+va3s#branch                          1.623e-11
+va2s#branch                          1.623e-11
+va1s#branch                          1.623e-11
+va0s#branch                           1.62e-11
+vclks#branch                                 0
+
+ Reference value :  0.00000e+00 Reference value :  8.45600e-11 Reference value :  1.51287e-10 Reference value :  2.20887e-10 Reference value :  3.14887e-10 Reference value :  4.14887e-10 Reference value :  4.88887e-10 Reference value :  5.74887e-10 Reference value :  6.54059e-10 Reference value :  7.06435e-10 Reference value :  7.94435e-10 Reference value :  8.76435e-10 Reference value :  9.66435e-10 Reference value :  1.04443e-09 Reference value :  1.12643e-09 Reference value :  1.20443e-09 Reference value :  1.27243e-09 Reference value :  1.32790e-09 Reference value :  1.36990e-09 Reference value :  1.43576e-09 Reference value :  1.48776e-09 Reference value :  1.56376e-09 Reference value :  1.63576e-09 Reference value :  1.70576e-09 Reference value :  1.78376e-09 Reference value :  1.86576e-09 Reference value :  1.94835e-09 Reference value :  2.00835e-09 Reference value :  2.04130e-09 Reference value :  2.10730e-09 Reference value :  2.18130e-09 Reference value :  2.25930e-09 Reference value :  2.33530e-09 Reference value :  2.39530e-09 Reference value :  2.45930e-09 Reference value :  2.52730e-09 Reference value :  2.59834e-09 Reference value :  2.64277e-09 Reference value :  2.69779e-09 Reference value :  2.74463e-09 Reference value :  2.81013e-09 Reference value :  2.85463e-09 Reference value :  2.92663e-09 Reference value :  3.00063e-09 Reference value :  3.08063e-09 Reference value :  3.15063e-09 Reference value :  3.21863e-09 Reference value :  3.26717e-09 Reference value :  3.32217e-09 Reference value :  3.36737e-09 Reference value :  3.42217e-09 Reference value :  3.49217e-09 Reference value :  3.55617e-09 Reference value :  3.62417e-09 Reference value :  3.68817e-09 Reference value :  3.75417e-09 Reference value :  3.82417e-09 Reference value :  3.89217e-09 Reference value :  3.93563e-09 Reference value :  3.99963e-09 Reference value :  4.03666e-09 Reference value :  4.09374e-09 Reference value :  4.15549e-09 Reference value :  4.24149e-09 Reference value :  4.31949e-09 Reference value :  4.39749e-09 Reference value :  4.47949e-09 Reference value :  4.54733e-09 Reference value :  4.61504e-09 Reference value :  4.68609e-09 Reference value :  4.74304e-09 Reference value :  4.81304e-09 Reference value :  4.88104e-09 Reference value :  4.95504e-09 Reference value :  5.02504e-09 Reference value :  5.10304e-09 Reference value :  5.18504e-09 Reference value :  5.22650e-09 Reference value :  5.28450e-09 Reference value :  5.33636e-09 Reference value :  5.37620e-09 Reference value :  5.43650e-09 Reference value :  5.49436e-09 Reference value :  5.55636e-09 Reference value :  5.62636e-09 Reference value :  5.70436e-09 Reference value :  5.78036e-09 Reference value :  5.84504e-09 Reference value :  5.89991e-09 Reference value :  5.96991e-09 Reference value :  6.02994e-09 Reference value :  6.08991e-09 Reference value :  6.14591e-09 Reference value :  6.20991e-09 Reference value :  6.27991e-09 Reference value :  6.35191e-09 Reference value :  6.42991e-09 Reference value :  6.49455e-09 Reference value :  6.54337e-09 Reference value :  6.60137e-09 Reference value :  6.65723e-09 Reference value :  6.71435e-09 Reference value :  6.76737e-09 Reference value :  6.82673e-09 Reference value :  6.90323e-09 Reference value :  6.98523e-09 Reference value :  7.07123e-09 Reference value :  7.14640e-09 Reference value :  7.21678e-09 Reference value :  7.30078e-09 Reference value :  7.36681e-09 Reference value :  7.43478e-09 Reference value :  7.52078e-09 Reference value :  7.59678e-09 Reference value :  7.68078e-09 Reference value :  7.75678e-09 Reference value :  7.81336e-09 Reference value :  7.88024e-09 Reference value :  7.93810e-09 Reference value :  7.99610e-09 Reference value :  8.05355e-09 Reference value :  8.12024e-09 Reference value :  8.18210e-09 Reference value :  8.25210e-09 Reference value :  8.32610e-09 Reference value :  8.40810e-09 Reference value :  8.46565e-09 Reference value :  8.53765e-09 Reference value :  8.61365e-09 Reference value :  8.69165e-09 Reference value :  8.74365e-09 Reference value :  8.81565e-09 Reference value :  8.89165e-09 Reference value :  8.96765e-09 Reference value :  9.04765e-09 Reference value :  9.11213e-09 Reference value :  9.17511e-09 Reference value :  9.24097e-09 Reference value :  9.32097e-09 Reference value :  9.39213e-09 Reference value :  9.46111e-09 Reference value :  9.52897e-09 Reference value :  9.61697e-09 Reference value :  9.70097e-09 Reference value :  9.76452e-09 Reference value :  9.84052e-09 Reference value :  9.92252e-09 Reference value :  1.00085e-08 Reference value :  1.00705e-08 Reference value :  1.01445e-08 Reference value :  1.02225e-08 Reference value :  1.03045e-08 Reference value :  1.03845e-08 Reference value :  1.04320e-08 Reference value :  1.05008e-08 Reference value :  1.05538e-08 Reference value :  1.06258e-08 Reference value :  1.07038e-08 Reference value :  1.07540e-08 Reference value :  1.08254e-08 Reference value :  1.08878e-08 Reference value :  1.09698e-08 Reference value :  1.10404e-08 Reference value :  1.10954e-08 Reference value :  1.11714e-08 Reference value :  1.12454e-08 Reference value :  1.13294e-08 Reference value :  1.13914e-08 Reference value :  1.14554e-08 Reference value :  1.15334e-08 Reference value :  1.16134e-08 Reference value :  1.16912e-08 Reference value :  1.17448e-08 Reference value :  1.18147e-08 Reference value :  1.18867e-08 Reference value :  1.19687e-08 Reference value :  1.20500e-08 Reference value :  1.20988e-08 Reference value :  1.21651e-08 Reference value :  1.22307e-08 Reference value :  1.23127e-08 Reference value :  1.23643e-08 Reference value :  1.24343e-08 Reference value :  1.25123e-08 Reference value :  1.25963e-08 Reference value :  1.26743e-08 Reference value :  1.27395e-08 Reference value :  1.28083e-08 Reference value :  1.28863e-08 Reference value :  1.29623e-08 Reference value :  1.30177e-08 Reference value :  1.30897e-08 Reference value :  1.31371e-08 Reference value :  1.32056e-08 Reference value :  1.32736e-08 Reference value :  1.33396e-08 Reference value :  1.34072e-08 Reference value :  1.34577e-08 Reference value :  1.35228e-08 Reference value :  1.35816e-08 Reference value :  1.36408e-08 Reference value :  1.37031e-08 Reference value :  1.37791e-08 Reference value :  1.38591e-08 Reference value :  1.39431e-08 Reference value :  1.40251e-08 Reference value :  1.40811e-08 Reference value :  1.41491e-08 Reference value :  1.42251e-08 Reference value :  1.43006e-08 Reference value :  1.43646e-08 Reference value :  1.44264e-08 Reference value :  1.45044e-08 Reference value :  1.45824e-08 Reference value :  1.46604e-08 Reference value :  1.47346e-08 Reference value :  1.47986e-08 Reference value :  1.48644e-08 Reference value :  1.49373e-08 Reference value :  1.50020e-08 Reference value :  1.50820e-08 Reference value :  1.51660e-08 Reference value :  1.52540e-08 Reference value :  1.53460e-08 Reference value :  1.54140e-08 Reference value :  1.54760e-08 Reference value :  1.55540e-08 Reference value :  1.56079e-08 Reference value :  1.56815e-08 Reference value :  1.57413e-08 Reference value :  1.58173e-08 Reference value :  1.58893e-08 Reference value :  1.59693e-08 Reference value :  1.60453e-08 Reference value :  1.61015e-08 Reference value :  1.61775e-08 Reference value :  1.62333e-08 Reference value :  1.62849e-08 Reference value :  1.63569e-08 Reference value :  1.64349e-08 Reference value :  1.65249e-08 Reference value :  1.66089e-08 Reference value :  1.66929e-08 Reference value :  1.67544e-08 Reference value :  1.68169e-08 Reference value :  1.68923e-08 Reference value :  1.69563e-08 Reference value :  1.70202e-08 Reference value :  1.70982e-08 Reference value :  1.71782e-08 Reference value :  1.72542e-08 Reference value :  1.73282e-08 Reference value :  1.74067e-08 Reference value :  1.74583e-08 Reference value :  1.75282e-08 Reference value :  1.75717e-08 Reference value :  1.76497e-08 Reference value :  1.77317e-08 Reference value :  1.78217e-08 Reference value :  1.79097e-08 Reference value :  1.79917e-08 Reference value :  1.80748e-08 Reference value :  1.81337e-08 Reference value :  1.82012e-08 Reference value :  1.82572e-08 Reference value :  1.83191e-08 Reference value :  1.83871e-08 Reference value :  1.84651e-08 Reference value :  1.85391e-08 Reference value :  1.86191e-08 Reference value :  1.86971e-08 Reference value :  1.87642e-08 Reference value :  1.88252e-08 Reference value :  1.88691e-08 Reference value :  1.89251e-08 Reference value :  1.90051e-08 Reference value :  1.90831e-08 Reference value :  1.91731e-08 Reference value :  1.92511e-08 Reference value :  1.93251e-08 Reference value :  1.94051e-08 Reference value :  1.94566e-08 Reference value :  1.95121e-08 Reference value :  1.95801e-08 Reference value :  1.96439e-08 Reference value :  1.97299e-08 Reference value :  1.98079e-08 Reference value :  1.98859e-08 Reference value :  1.99719e-08 Reference value :  2.00499e-08 Reference value :  2.01061e-08 Reference value :  2.01595e-08 Reference value :  2.02183e-08 Reference value :  2.02979e-08 Reference value :  2.03819e-08 Reference value :  2.04679e-08 Reference value :  2.05479e-08 Reference value :  2.06259e-08 Reference value :  2.07059e-08 Reference value :  2.07691e-08 Reference value :  2.08089e-08 Reference value :  2.08769e-08 Reference value :  2.09320e-08 Reference value :  2.10048e-08 Reference value :  2.10828e-08 Reference value :  2.11648e-08 Reference value :  2.12408e-08 Reference value :  2.13188e-08 Reference value :  2.13888e-08
+No. of Data Rows : 11472
+
+  Measurements for Transient Analysis
+
+ibase_s             =  -3.90316e-03 from=  6.49435e-09 to=  1.94830e-08
+isimd0_s            =  -3.92813e-03 from=  6.49435e-09 to=  1.94830e-08
+isimd1_s            =  -2.72143e-03 from=  6.49435e-09 to=  1.94830e-08
+ibase_s_ma          =  3.90316e+00
+isimd0_s_ma         =  3.92813e+00
+isimd1_s_ma         =  2.72143e+00
+pbase_s_w           =  7.02569e-03
+psimd0_s_w          =  7.07063e-03
+psimd1_s_w          =  4.89857e-03
+pbase_s_mw          =  7.02569e+00
+psimd0_s_mw         =  7.07063e+00
+psimd1_s_mw         =  4.89857e+00
+e10base_s_nj        =  9.12545e-02
+e10simd0_s_nj       =  9.18382e-02
+e10simd1_s_nj       =  6.36260e-02
+edpbase_s           =  8.71706e-21
+edpsimd0_s          =  1.13839e-20
+edpsimd1_s          =  1.71287e-21
+ppen0_s_pct         =  6.39660e-01
+psave1_s_pct        =  3.02763e+01
+edppen0_s_pct       =  3.05935e+01
+edpsave1_s_pct      =  8.03504e+01
+tclk_s_ns           =  1.29887e+00
+fclk_s_mhz          =  7.69901e+02
+ibase_z             =  -3.78693e-03 from=  6.69435e-09 to=  2.00832e-08
+isimd0_z            =  -3.88376e-03 from=  6.69435e-09 to=  2.00832e-08
+isimd1_z            =  -2.64103e-03 from=  6.69435e-09 to=  2.00832e-08
+ibase_z_ma          =  3.78693e+00
+isimd0_z_ma         =  3.88376e+00
+isimd1_z_ma         =  2.64103e+00
+pbase_z_w           =  6.81648e-03
+psimd0_z_w          =  6.99076e-03
+psimd1_z_w          =  4.75385e-03
+pbase_z_mw          =  6.81648e+00
+psimd0_z_mw         =  6.99076e+00
+psimd1_z_mw         =  4.75385e+00
+e10base_z_nj        =  9.12638e-02
+e10simd0_z_nj       =  9.35972e-02
+e10simd1_z_nj       =  6.36478e-02
+edpbase_z           =  8.45749e-21
+edpsimd0_z          =  1.12553e-20
+edpsimd1_z          =  1.66226e-21
+ppen0_z_pct         =  2.55678e+00
+psave1_z_pct        =  3.02595e+01
+edppen0_z_pct       =  3.30812e+01
+edpsave1_z_pct      =  8.03457e+01
+tclk_z_ns           =  1.33887e+00
+fclk_z_mhz          =  7.46899e+02
+
+
+Total analysis time (seconds) = 78.9534
+
+Total elapsed time (seconds) = 79.068 
+
+Total DRAM available = 16384.000 MB.
+DRAM currently available = 4644.844 MB.
+Maximum ngspice program size =   51.797 MB.
+Current ngspice program size =   40.062 MB.
+

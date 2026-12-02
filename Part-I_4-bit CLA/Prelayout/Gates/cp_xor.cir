@@ -1,0 +1,85 @@
+*1Q3_XOR
+.include TSMC_180nm.txt
+.param LAMBDA=0.09u
+.param width_N={20*LAMBDA}
+.param width_P={40*LAMBDA}
+.param width_N_inv={10*LAMBDA}
+.param width_P_inv={20*LAMBDA}
+.global gnd vdd vdd_inv
+
+VDD vdd gnd 1.8V
+VX vdd vdd_inv 0V
+VA A gnd PULSE(0 1.8 40ns 100ps 100ps 40ns 80ns)
+VB B gnd PULSE(0 1.8 20ns 100ps 100ps 40ns 80ns)
+
+CL out gnd 10f
+
+.subckt INV A Y params: LAMBDA=0.09u width_N=0.9u width_P=1.8u
+
+MP1 Y A vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+MN1 Y A gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+.ends INV
+
+XIA A Abar INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XIB B Bbar INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+
+MP1 n1 A vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+MP2 out Bbar n1 vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+MP3 n2 Abar vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+MP4 out B n2 vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+MN1 out A nmid1 gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+MN2 nmid1 B gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+MN3 out Abar nmid2 gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+MN4 nmid2 Bbar gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+
+.meas tran out00 AVG v(out) FROM=5n TO=15n
+.meas tran out01 AVG v(out) FROM=25n TO=35n
+.meas tran out11 AVG v(out) FROM=45n TO=55n
+.meas tran out10 AVG v(out) FROM=65n TO=75n
+.meas tran out00b AVG v(out) FROM=85n TO=95n
+
+.meas tran trise TRIG v(out) VAL=0.18 RISE=1 TARG v(out) VAL=1.62 RISE=1
+.meas tran tfall TRIG v(out) VAL=1.62 FALL=1 TARG v(out) VAL=0.18 FALL=1
+.meas tran tphl TRIG v(A) VAL=0.9 RISE=1 TARG v(out) VAL=0.9 FALL=1
+.meas tran tplh TRIG v(B) VAL=0.9 RISE=1 TARG v(out) VAL=0.9 RISE=1
+
+.tran 1p 100n
+.control
+run
+set curplottitle="Aryan-Jhawar-2025102082-Q3-XOR-Transient"
+plot v(A) v(B) v(out)
+set curplottitle="Aryan-Jhawar-2025102082-Q3-XOR-Output"
+plot v(out)
+set curplottitle="Aryan-Jhawar-2025102082-Q3-XOR-Current"
+plot abs(i(VX))
+.endc
+.end

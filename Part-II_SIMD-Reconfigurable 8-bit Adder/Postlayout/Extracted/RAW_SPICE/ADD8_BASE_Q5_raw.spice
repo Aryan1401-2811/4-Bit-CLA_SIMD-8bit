@@ -1,0 +1,2316 @@
+* NGSPICE file created from ADD8_BASE_Q5.ext - technology: scmos
+
+.option scale=90n
+
+M1000 S0 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.24n pd=52u as=0.4n ps=60u
+M1001 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# CLA4_COMB_Q5_0/PG4_Q5_0/P0 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0.4n pd=60u as=0.32n ps=96u
+M1002 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# CIN gnd Gnd nfet w=20 l=2
++  ad=0.16n pd=56u as=0.12n ps=32u
+M1003 vdd_inv CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0.32n pd=96u as=0.4n ps=60u
+M1004 vdd_inv CIN CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1005 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/P0 S0 Gnd nfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1006 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# CIN S0 vdd_inv pfet w=40 l=2
++  ad=0.4n pd=60u as=0.24n ps=52u
+M1007 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# S0 Gnd nfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1008 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/P0 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1009 gnd CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# Gnd nfet w=20 l=2
++  ad=0.12n pd=32u as=0.16n ps=56u
+M1010 gnd CIN CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# Gnd nfet w=10 l=2
++  ad=80p pd=36u as=80p ps=36u
+M1011 gnd CLA4_COMB_Q5_0/PG4_Q5_0/P0 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# Gnd nfet w=10 l=2
++  ad=80p pd=36u as=80p ps=36u
+M1012 S1 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1013 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# CLA4_COMB_Q5_0/PG4_Q5_0/P1 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=41.28n ps=0.012352
+M1014 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# CLA4_COMB_Q5_0/CLG_Q5_0/C1 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=17.86n ps=6.056m
+M1015 vdd_inv CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1016 vdd_inv CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1017 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/P1 S1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1018 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# CLA4_COMB_Q5_0/CLG_Q5_0/C1 S1 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1019 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# S1 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1020 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1021 gnd CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1022 gnd CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1023 gnd CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1024 S2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1025 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# CLA4_COMB_Q5_0/PG4_Q5_0/P2 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1026 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# CLA4_COMB_Q5_0/CLG_Q5_0/C2 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1027 vdd_inv CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1028 vdd_inv CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1029 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/P2 S2 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1030 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# CLA4_COMB_Q5_0/CLG_Q5_0/C2 S2 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1031 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# S2 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1032 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1033 gnd CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1034 gnd CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1035 gnd CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1036 S3 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1037 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# CLA4_COMB_Q5_0/PG4_Q5_0/P3 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1038 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_0/CLG_Q5_0/C3 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1039 vdd_inv CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1040 vdd_inv CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1041 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/P3 S3 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1042 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# CLA4_COMB_Q5_0/CLG_Q5_0/C3 S3 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1043 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# S3 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1044 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1045 gnd CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1046 gnd CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1047 gnd CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1048 gnd S0 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT0 Gnd nfet w=10 l=2
++  ad=80p pd=36u as=80p ps=36u
+M1049 vdd_inv S0 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT0 vdd_inv pfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1050 gnd S1 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT1 Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1051 vdd_inv S1 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT1 vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1052 gnd S2 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT2 Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1053 vdd_inv S2 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT2 vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1054 gnd S3 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT3 Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1055 vdd_inv S3 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT3 vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1056 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/PC1 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# vdd_inv pfet w=60 l=2
++  ad=0.36n pd=72u as=0.36n ps=72u
+M1057 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_30_10# Gnd nfet w=30 l=2
++  ad=0.24n pd=76u as=0.18n ps=42u
+M1058 gnd CLA4_COMB_Q5_0/PG4_Q5_0/G1 CLA4_COMB_Q5_0/CLG_Q5_0/C2B Gnd nfet w=15 l=2
++  ad=0.172n pd=42u as=0.12n ps=46u
+M1059 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# CLA4_COMB_Q5_0/CLG_Q5_0/C1 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0.36n ps=72u
+M1060 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_30_10# CLA4_COMB_Q5_0/PG4_Q5_0/PC1 gnd Gnd nfet w=30 l=2
++  ad=0.18n pd=42u as=0.172n ps=42u
+M1061 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# CLA4_COMB_Q5_0/PG4_Q5_0/G1 CLA4_COMB_Q5_0/CLG_Q5_0/C2B vdd_inv pfet w=60 l=2
++  ad=0.36n pd=72u as=0.48n ps=0.136m
+M1062 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# vdd_inv pfet w=60 l=2
++  ad=0 pd=0 as=1.2n ps=0.28m
+M1063 CLA4_COMB_Q5_0/CLG_Q5_0/G23B CLA4_COMB_Q5_0/PG4_Q5_0/G2 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_30_10# Gnd nfet w=30 l=2
++  ad=0.36n pd=0.122m as=0.36n ps=84u
+M1064 gnd CLA4_COMB_Q5_0/PG4_Q5_0/G3 CLA4_COMB_Q5_0/CLG_Q5_0/G23B Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1065 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_0/PG4_Q5_0/G2 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0 pd=0 as=0 ps=0
+M1066 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_30_10# CLA4_COMB_Q5_0/PG4_Q5_0/PC3 gnd Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1067 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_0/PG4_Q5_0/G3 CLA4_COMB_Q5_0/CLG_Q5_0/G23B vdd_inv pfet w=60 l=2
++  ad=0 pd=0 as=0.48n ps=0.136m
+M1068 vdd_inv CIN CLA4_COMB_Q5_0/CLG_Q5_0/C0B vdd_inv pfet w=40 l=2
++  ad=0.32n pd=96u as=0.32n ps=96u
+M1069 gnd CIN CLA4_COMB_Q5_0/CLG_Q5_0/C0B Gnd nfet w=20 l=2
++  ad=0.16n pd=56u as=0.16n ps=56u
+M1070 vdd_inv CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/C2 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1071 gnd CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/C2 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1072 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/CLG_Q5_0/C0B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_101# vdd_inv pfet w=80 l=2
++  ad=0.78n pd=100u as=0.48n ps=92u
+M1073 gnd CLA4_COMB_Q5_0/PG4_Q5_0/GN0 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# Gnd nfet w=30 l=2
++  ad=0.24n pd=76u as=0.24n ps=76u
+M1074 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 CLA4_COMB_Q5_0/CLG_Q5_0/C1 Gnd nfet w=30 l=2
++  ad=0.18n pd=42u as=0.24n ps=76u
+M1075 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/CLG_Q5_0/C0B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# Gnd nfet w=30 l=2
++  ad=0.24n pd=76u as=0.18n ps=42u
+M1076 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_101# CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 vdd_inv vdd_inv pfet w=80 l=2
++  ad=0.48n pd=92u as=0.64n ps=0.176m
+M1077 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/GN0 CLA4_COMB_Q5_0/CLG_Q5_0/C1 vdd_inv pfet w=40 l=2
++  ad=0.32n pd=96u as=0.78n ps=100u
+M1078 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_101# vdd_inv pfet w=80 l=2
++  ad=1.56n pd=0.2m as=0.96n ps=0.184m
+M1079 gnd CLA4_COMB_Q5_0/PG4_Q5_0/GN2 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0.6n ps=0.16m
+M1080 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 CLA4_COMB_Q5_0/CLG_Q5_0/C3 Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0.48n ps=0.152m
+M1081 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1082 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_101# CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 vdd_inv vdd_inv pfet w=80 l=2
++  ad=0 pd=0 as=0 ps=0
+M1083 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/GN2 CLA4_COMB_Q5_0/CLG_Q5_0/C3 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1084 C4 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_101# vdd_inv pfet w=80 l=2
++  ad=1.56n pd=0.2m as=0.96n ps=0.184m
+M1085 gnd CLA4_COMB_Q5_0/CLG_Q5_0/G23B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0.6n ps=0.16m
+M1086 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# CLA4_COMB_Q5_0/CLG_Q5_0/PC23B C4 Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0.48n ps=0.152m
+M1087 C4 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1088 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_101# CLA4_COMB_Q5_0/CLG_Q5_0/PC23B vdd_inv vdd_inv pfet w=80 l=2
++  ad=0 pd=0 as=0 ps=0
+M1089 vdd_inv CLA4_COMB_Q5_0/CLG_Q5_0/G23B C4 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1090 CLA4_COMB_Q5_0/CLG_Q5_0/NAND2_30_30_Q5_0/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/PC2 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B Gnd nfet w=30 l=2
++  ad=0.18n pd=42u as=0.24n ps=76u
+M1091 gnd CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/CLG_Q5_0/NAND2_30_30_Q5_0/a_16_10# Gnd nfet w=30 l=2
++  ad=0.24n pd=76u as=0.18n ps=42u
+M1092 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B CLA4_COMB_Q5_0/PG4_Q5_0/PC2 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.18n pd=42u as=0.24n ps=76u
+M1093 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B vdd_inv pfet w=30 l=2
++  ad=0.24n pd=76u as=0.18n ps=42u
+M1094 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_1/a_16_10# A2 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1095 gnd B2 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_1/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1096 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 A2 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1097 vdd_inv B2 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1098 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_1/a_16_66# A2 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.36n pd=72u as=0.48n ps=0.136m
+M1099 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 B2 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_1/a_16_66# vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0.36n ps=72u
+M1100 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 A2 gnd Gnd nfet w=15 l=2
++  ad=90p pd=27u as=0.12n ps=46u
+M1101 gnd B2 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 Gnd nfet w=15 l=2
++  ad=0.12n pd=46u as=90p ps=27u
+M1102 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_2/a_16_66# A3 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.72n pd=0.144m as=0 ps=0
+M1103 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 B3 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_2/a_16_66# vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0 ps=0
+M1104 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 A3 gnd Gnd nfet w=15 l=2
++  ad=0.18n pd=54u as=0 ps=0
+M1105 gnd B3 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1106 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_2/a_16_10# A3 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1107 gnd B3 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_2/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1108 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 A3 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1109 vdd_inv B3 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1110 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_3/a_16_10# A0 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1111 gnd B0 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_3/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1112 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 A0 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1113 vdd_inv B0 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1114 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_3/a_16_66# A0 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.72n pd=0.144m as=0 ps=0
+M1115 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 B0 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_3/a_16_66# vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0 ps=0
+M1116 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 A0 gnd Gnd nfet w=15 l=2
++  ad=0.18n pd=54u as=0 ps=0
+M1117 gnd B0 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1118 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_4/a_16_10# A2 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1119 gnd B2 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_4/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1120 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 A2 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1121 vdd_inv B2 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1122 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_4/a_16_66# A2 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.72n pd=0.144m as=0 ps=0
+M1123 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 B2 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_4/a_16_66# vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0 ps=0
+M1124 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 A2 gnd Gnd nfet w=15 l=2
++  ad=0.18n pd=54u as=0 ps=0
+M1125 gnd B2 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1126 CLA4_COMB_Q5_0/PG4_Q5_0/P0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1127 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# A0 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1128 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# B0 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1129 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1130 vdd_inv B0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1131 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# A0 CLA4_COMB_Q5_0/PG4_Q5_0/P0 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1132 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# B0 CLA4_COMB_Q5_0/PG4_Q5_0/P0 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1133 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/P0 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1134 vdd_inv A0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1135 gnd CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1136 gnd B0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1137 gnd A0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1138 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 CLA4_COMB_Q5_0/PG4_Q5_0/G1 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1139 gnd CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 CLA4_COMB_Q5_0/PG4_Q5_0/G1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1140 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1141 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# A1 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1142 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# B1 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1143 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1144 vdd_inv B1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1145 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# A1 CLA4_COMB_Q5_0/PG4_Q5_0/P1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1146 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# B1 CLA4_COMB_Q5_0/PG4_Q5_0/P1 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1147 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/P1 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1148 vdd_inv A1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1149 gnd CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1150 gnd B1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1151 gnd A1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1152 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1153 gnd CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1154 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1155 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# A2 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1156 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# B2 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1157 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1158 vdd_inv B2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1159 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# A2 CLA4_COMB_Q5_0/PG4_Q5_0/P2 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1160 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# B2 CLA4_COMB_Q5_0/PG4_Q5_0/P2 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1161 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/P2 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1162 vdd_inv A2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1163 gnd CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1164 gnd B2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1165 gnd A2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1166 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 CLA4_COMB_Q5_0/PG4_Q5_0/G2 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1167 gnd CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 CLA4_COMB_Q5_0/PG4_Q5_0/G2 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1168 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1169 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# A3 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1170 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# B3 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1171 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1172 vdd_inv B3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1173 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# A3 CLA4_COMB_Q5_0/PG4_Q5_0/P3 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1174 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# B3 CLA4_COMB_Q5_0/PG4_Q5_0/P3 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1175 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/P3 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1176 vdd_inv A3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1177 gnd CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1178 gnd B3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1179 gnd A3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1180 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1181 gnd CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1182 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 CLA4_COMB_Q5_0/PG4_Q5_0/G3 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1183 gnd CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 CLA4_COMB_Q5_0/PG4_Q5_0/G3 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1184 vdd_inv CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1185 gnd CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1186 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_0/a_16_66# A1 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.72n pd=0.144m as=0 ps=0
+M1187 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 B1 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_0/a_16_66# vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0 ps=0
+M1188 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 A1 gnd Gnd nfet w=15 l=2
++  ad=0.18n pd=54u as=0 ps=0
+M1189 gnd B1 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1190 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_0/a_16_10# A1 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1191 gnd B1 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_0/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1192 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 A1 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1193 vdd_inv B1 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1194 S4 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1195 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# CLA4_COMB_Q5_1/PG4_Q5_0/P0 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1196 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# C4 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1197 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1198 vdd_inv C4 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1199 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/P0 S4 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1200 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# C4 S4 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1201 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# S4 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1202 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1203 gnd CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1204 gnd C4 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1205 gnd CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1206 S5 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1207 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# CLA4_COMB_Q5_1/PG4_Q5_0/P1 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1208 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# CLA4_COMB_Q5_1/CLG_Q5_0/C1 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1209 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1210 vdd_inv CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1211 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/P1 S5 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1212 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# CLA4_COMB_Q5_1/CLG_Q5_0/C1 S5 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1213 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# S5 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1214 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1215 gnd CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1216 gnd CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1217 gnd CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1218 S6 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1219 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# CLA4_COMB_Q5_1/PG4_Q5_0/P2 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1220 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# CLA4_COMB_Q5_1/CLG_Q5_0/C2 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1221 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1222 vdd_inv CLA4_COMB_Q5_1/CLG_Q5_0/C2 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1223 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/P2 S6 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1224 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# CLA4_COMB_Q5_1/CLG_Q5_0/C2 S6 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1225 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# S6 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1226 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1227 gnd CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1228 gnd CLA4_COMB_Q5_1/CLG_Q5_0/C2 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1229 gnd CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1230 S7 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1231 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# CLA4_COMB_Q5_1/PG4_Q5_0/P3 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1232 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_1/CLG_Q5_0/C3 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1233 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1234 vdd_inv CLA4_COMB_Q5_1/CLG_Q5_0/C3 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1235 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/P3 S7 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1236 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# CLA4_COMB_Q5_1/CLG_Q5_0/C3 S7 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1237 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# S7 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1238 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1239 gnd CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1240 gnd CLA4_COMB_Q5_1/CLG_Q5_0/C3 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1241 gnd CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1242 gnd S4 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT0 Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1243 vdd_inv S4 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT0 vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1244 gnd S5 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT1 Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1245 vdd_inv S5 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT1 vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1246 gnd S6 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT2 Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1247 vdd_inv S6 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT2 vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1248 gnd S7 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT3 Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1249 vdd_inv S7 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT3 vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1250 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/PC1 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# vdd_inv pfet w=60 l=2
++  ad=0 pd=0 as=1.2n ps=0.28m
+M1251 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_30_10# Gnd nfet w=30 l=2
++  ad=0.36n pd=0.122m as=0.36n ps=84u
+M1252 gnd CLA4_COMB_Q5_1/PG4_Q5_0/G1 CLA4_COMB_Q5_1/CLG_Q5_0/C2B Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1253 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# CLA4_COMB_Q5_1/CLG_Q5_0/C1 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0 pd=0 as=0 ps=0
+M1254 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_30_10# CLA4_COMB_Q5_1/PG4_Q5_0/PC1 gnd Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1255 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# CLA4_COMB_Q5_1/PG4_Q5_0/G1 CLA4_COMB_Q5_1/CLG_Q5_0/C2B vdd_inv pfet w=60 l=2
++  ad=0 pd=0 as=0.48n ps=0.136m
+M1256 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# vdd_inv pfet w=60 l=2
++  ad=0 pd=0 as=1.2n ps=0.28m
+M1257 CLA4_COMB_Q5_1/CLG_Q5_0/G23B CLA4_COMB_Q5_1/PG4_Q5_0/G2 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_30_10# Gnd nfet w=30 l=2
++  ad=0.36n pd=0.122m as=0.36n ps=84u
+M1258 gnd CLA4_COMB_Q5_1/PG4_Q5_0/G3 CLA4_COMB_Q5_1/CLG_Q5_0/G23B Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1259 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_1/PG4_Q5_0/G2 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0 pd=0 as=0 ps=0
+M1260 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_30_10# CLA4_COMB_Q5_1/PG4_Q5_0/PC3 gnd Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1261 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_1/PG4_Q5_0/G3 CLA4_COMB_Q5_1/CLG_Q5_0/G23B vdd_inv pfet w=60 l=2
++  ad=0 pd=0 as=0.48n ps=0.136m
+M1262 vdd_inv C4 CLA4_COMB_Q5_1/CLG_Q5_0/C0B vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1263 gnd C4 CLA4_COMB_Q5_1/CLG_Q5_0/C0B Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1264 vdd_inv CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/C2 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1265 gnd CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/C2 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1266 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/CLG_Q5_0/C0B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_101# vdd_inv pfet w=80 l=2
++  ad=1.56n pd=0.2m as=0.96n ps=0.184m
+M1267 gnd CLA4_COMB_Q5_1/PG4_Q5_0/GN0 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0.6n ps=0.16m
+M1268 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/CLG_Q5_0/C1 Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0.48n ps=0.152m
+M1269 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/CLG_Q5_0/C0B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1270 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_101# CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 vdd_inv vdd_inv pfet w=80 l=2
++  ad=0 pd=0 as=0 ps=0
+M1271 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/GN0 CLA4_COMB_Q5_1/CLG_Q5_0/C1 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1272 CLA4_COMB_Q5_1/CLG_Q5_0/C3 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_101# vdd_inv pfet w=80 l=2
++  ad=1.56n pd=0.2m as=0.96n ps=0.184m
+M1273 gnd CLA4_COMB_Q5_1/PG4_Q5_0/GN2 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0.6n ps=0.16m
+M1274 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/CLG_Q5_0/C3 Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0.48n ps=0.152m
+M1275 CLA4_COMB_Q5_1/CLG_Q5_0/C3 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1276 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_101# CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 vdd_inv vdd_inv pfet w=80 l=2
++  ad=0 pd=0 as=0 ps=0
+M1277 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/GN2 CLA4_COMB_Q5_1/CLG_Q5_0/C3 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1278 C8 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_101# vdd_inv pfet w=80 l=2
++  ad=1.56n pd=0.2m as=0.96n ps=0.184m
+M1279 gnd CLA4_COMB_Q5_1/CLG_Q5_0/G23B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0.6n ps=0.16m
+M1280 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# CLA4_COMB_Q5_1/CLG_Q5_0/PC23B C8 Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0.48n ps=0.152m
+M1281 C8 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1282 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_101# CLA4_COMB_Q5_1/CLG_Q5_0/PC23B vdd_inv vdd_inv pfet w=80 l=2
++  ad=0 pd=0 as=0 ps=0
+M1283 vdd_inv CLA4_COMB_Q5_1/CLG_Q5_0/G23B C8 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1284 CLA4_COMB_Q5_1/CLG_Q5_0/NAND2_30_30_Q5_0/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/PC2 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1285 gnd CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/CLG_Q5_0/NAND2_30_30_Q5_0/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1286 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B CLA4_COMB_Q5_1/PG4_Q5_0/PC2 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1287 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1288 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_1/a_16_10# A6 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1289 gnd B6 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_1/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1290 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 A6 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1291 vdd_inv B6 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1292 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_1/a_16_66# A6 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.72n pd=0.144m as=0 ps=0
+M1293 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 B6 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_1/a_16_66# vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0 ps=0
+M1294 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 A6 gnd Gnd nfet w=15 l=2
++  ad=0.18n pd=54u as=0 ps=0
+M1295 gnd B6 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1296 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_2/a_16_66# A7 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.72n pd=0.144m as=0 ps=0
+M1297 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 B7 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_2/a_16_66# vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0 ps=0
+M1298 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 A7 gnd Gnd nfet w=15 l=2
++  ad=0.18n pd=54u as=0 ps=0
+M1299 gnd B7 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1300 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_2/a_16_10# A7 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1301 gnd B7 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_2/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1302 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 A7 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1303 vdd_inv B7 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1304 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_3/a_16_10# A4 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1305 gnd B4 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_3/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1306 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 A4 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1307 vdd_inv B4 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1308 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_3/a_16_66# A4 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.72n pd=0.144m as=0 ps=0
+M1309 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 B4 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_3/a_16_66# vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0 ps=0
+M1310 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 A4 gnd Gnd nfet w=15 l=2
++  ad=0.18n pd=54u as=0 ps=0
+M1311 gnd B4 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1312 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_4/a_16_10# A6 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1313 gnd B6 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_4/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1314 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 A6 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1315 vdd_inv B6 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1316 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_4/a_16_66# A6 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.72n pd=0.144m as=0 ps=0
+M1317 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 B6 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_4/a_16_66# vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0 ps=0
+M1318 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 A6 gnd Gnd nfet w=15 l=2
++  ad=0.18n pd=54u as=0 ps=0
+M1319 gnd B6 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1320 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1321 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# A4 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1322 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# B4 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1323 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1324 vdd_inv B4 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1325 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# A4 CLA4_COMB_Q5_1/PG4_Q5_0/P0 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1326 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# B4 CLA4_COMB_Q5_1/PG4_Q5_0/P0 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1327 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/P0 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1328 vdd_inv A4 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1329 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1330 gnd B4 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1331 gnd A4 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1332 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 CLA4_COMB_Q5_1/PG4_Q5_0/G1 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1333 gnd CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 CLA4_COMB_Q5_1/PG4_Q5_0/G1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1334 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1335 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# A5 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1336 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# B5 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1337 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1338 vdd_inv B5 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1339 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# A5 CLA4_COMB_Q5_1/PG4_Q5_0/P1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1340 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# B5 CLA4_COMB_Q5_1/PG4_Q5_0/P1 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1341 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/P1 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1342 vdd_inv A5 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1343 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1344 gnd B5 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1345 gnd A5 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1346 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1347 gnd CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1348 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1349 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# A6 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1350 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# B6 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1351 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1352 vdd_inv B6 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1353 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# A6 CLA4_COMB_Q5_1/PG4_Q5_0/P2 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1354 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# B6 CLA4_COMB_Q5_1/PG4_Q5_0/P2 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1355 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/P2 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1356 vdd_inv A6 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1357 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1358 gnd B6 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1359 gnd A6 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1360 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 CLA4_COMB_Q5_1/PG4_Q5_0/G2 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1361 gnd CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 CLA4_COMB_Q5_1/PG4_Q5_0/G2 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1362 CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# vdd_inv pfet w=40 l=2
++  ad=0.48n pd=0.104m as=0.8n ps=0.12m
+M1363 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# A7 vdd_inv vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1364 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# B7 gnd Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1365 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.8n ps=0.12m
+M1366 vdd_inv B7 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1367 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# A7 CLA4_COMB_Q5_1/PG4_Q5_0/P3 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.32n ps=0.112m
+M1368 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# B7 CLA4_COMB_Q5_1/PG4_Q5_0/P3 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1369 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/P3 Gnd nfet w=20 l=2
++  ad=0.32n pd=0.112m as=0 ps=0
+M1370 vdd_inv A7 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1371 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1372 gnd B7 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1373 gnd A7 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1374 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1375 gnd CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1376 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 CLA4_COMB_Q5_1/PG4_Q5_0/G3 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1377 gnd CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 CLA4_COMB_Q5_1/PG4_Q5_0/G3 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1378 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 vdd_inv pfet w=40 l=2
++  ad=0 pd=0 as=0.32n ps=96u
+M1379 gnd CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1380 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_0/a_16_66# A5 vdd_inv vdd_inv pfet w=60 l=2
++  ad=0.72n pd=0.144m as=0 ps=0
+M1381 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 B5 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_0/a_16_66# vdd_inv pfet w=60 l=2
++  ad=0.48n pd=0.136m as=0 ps=0
+M1382 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 A5 gnd Gnd nfet w=15 l=2
++  ad=0.18n pd=54u as=0 ps=0
+M1383 gnd B5 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 Gnd nfet w=15 l=2
++  ad=0 pd=0 as=0 ps=0
+M1384 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_0/a_16_10# A5 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 Gnd nfet w=30 l=2
++  ad=0.36n pd=84u as=0.24n ps=76u
+M1385 gnd B5 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_0/a_16_10# Gnd nfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1386 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 A5 vdd_inv vdd_inv pfet w=30 l=2
++  ad=0.36n pd=84u as=0 ps=0
+M1387 vdd_inv B5 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 vdd_inv pfet w=30 l=2
++  ad=0 pd=0 as=0 ps=0
+M1388 gnd C4 INV_10_20_Q5_0/a_6_10# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1389 vdd_inv C4 INV_10_20_Q5_0/a_6_10# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+M1390 gnd C8 INV_10_20_Q5_1/a_6_10# Gnd nfet w=10 l=2
++  ad=0 pd=0 as=80p ps=36u
+M1391 vdd_inv C8 INV_10_20_Q5_1/a_6_10# vdd_inv pfet w=20 l=2
++  ad=0 pd=0 as=0.16n ps=56u
+C0 B4 CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.009703f
+C1 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# gnd 0.082929f
+C2 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/CLG_Q5_0/C0B 0.890606f
+C3 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 A3 0.009991f
+C4 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.045401f
+C5 CLA4_COMB_Q5_0/PG4_Q5_0/P0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# 1.81e-19
+C6 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.621165f
+C7 B2 gnd 0.068443f
+C8 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.009991f
+C9 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.185714f
+C10 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# gnd 0.082929f
+C11 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.002588f
+C12 CIN CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.011005f
+C13 B3 gnd 0.041775f
+C14 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0.00954f
+C15 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.719726f
+C16 A7 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.019694f
+C17 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.493073f
+C18 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 vdd_inv 0.178622f
+C19 CLA4_COMB_Q5_0/CLG_Q5_0/G23B CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.328389f
+C20 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.366639f
+C21 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 0.02027f
+C22 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# 0.049796f
+C23 CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.255049f
+C24 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.366639f
+C25 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.010584f
+C26 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# S0 0.100506f
+C27 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.010279f
+C28 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.019982f
+C29 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 A6 0.373975f
+C30 B4 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 0.670007f
+C31 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 B7 0.701327f
+C32 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.019694f
+C33 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/CLG_Q5_0/C2 9.791929f
+C34 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.009299f
+C35 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 0.009991f
+C36 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 10.3195f
+C37 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# S5 0.657522f
+C38 INV_10_20_Q5_1/a_6_10# vdd_inv 0.192915f
+C39 B4 gnd 0.041775f
+C40 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/CLG_Q5_0/C1 0.493073f
+C41 CLA4_COMB_Q5_0/PG4_Q5_0/G1 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.010279f
+C42 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.009991f
+C43 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_3/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/GN0 2.72e-19
+C44 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.021304f
+C45 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.00954f
+C46 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.100506f
+C47 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.009703f
+C48 CIN gnd 0.030198f
+C49 CLA4_COMB_Q5_1/PG4_Q5_0/P3 A5 0.009703f
+C50 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# gnd 0.082929f
+C51 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# B2 0.009299f
+C52 CLA4_COMB_Q5_1/PG4_Q5_0/P2 gnd 0.108483f
+C53 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.009991f
+C54 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# vdd_inv 0.18593f
+C55 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_3/a_16_10# gnd 5.44e-19
+C56 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.009991f
+C57 S7 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.100506f
+C58 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 4.37297f
+C59 A5 B6 0.009415f
+C60 B5 A6 3.46545f
+C61 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.082929f
+C62 A3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.023667f
+C63 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# B3 0.024458f
+C64 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.02027f
+C65 CLA4_COMB_Q5_1/CLG_Q5_0/C2 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.009703f
+C66 CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# 1.81e-19
+C67 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 A0 0.019982f
+C68 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.00954f
+C69 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.009991f
+C70 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 gnd 0.052314f
+C71 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# CLA4_COMB_Q5_1/CLG_Q5_0/C1 0.01262f
+C72 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_101# vdd_inv 8.16e-19
+C73 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.019982f
+C74 B1 gnd 0.041775f
+C75 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/P1 26.460012f
+C76 CLA4_COMB_Q5_0/CLG_Q5_0/C2B C4 0.031578f
+C77 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 0.009991f
+C78 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 gnd 0.053978f
+C79 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_4/a_16_66# 6.35e-19
+C80 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.02027f
+C81 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_3/a_16_66# vdd_inv 6.35e-19
+C82 CLA4_COMB_Q5_0/CLG_Q5_0/C0B gnd 0.202191f
+C83 B0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0.200737f
+C84 A0 CLA4_COMB_Q5_0/PG4_Q5_0/P0 1.056891f
+C85 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_30_10# gnd 4.08e-19
+C86 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT1 S1 0.578113f
+C87 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.011005f
+C88 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.020558f
+C89 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# gnd 0.0026f
+C90 S3 C4 0.010567f
+C91 CLA4_COMB_Q5_0/CLG_Q5_0/C2B vdd_inv 0.412981f
+C92 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.019982f
+C93 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 gnd 0.050436f
+C94 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.493073f
+C95 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# vdd_inv 3.63e-19
+C96 CLA4_COMB_Q5_1/PG4_Q5_0/G1 B6 0.009703f
+C97 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# vdd_inv 3.63e-19
+C98 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.010584f
+C99 B1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.011005f
+C100 CLA4_COMB_Q5_0/PG4_Q5_0/G1 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.040378f
+C101 S1 CLA4_COMB_Q5_0/CLG_Q5_0/C3 0.010279f
+C102 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.02027f
+C103 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# 0.465195f
+C104 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# gnd 0.00123f
+C105 CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.100506f
+C106 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 A0 0.373975f
+C107 A2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.023667f
+C108 A4 A5 0.029973f
+C109 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# 1.81e-19
+C110 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.082807f
+C111 S3 vdd_inv 0.141482f
+C112 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 0.02027f
+C113 C8 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# 0.465195f
+C114 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# 3.63e-19
+C115 B4 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 0.481272f
+C116 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/PG4_Q5_0/PC3 0.794969f
+C117 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# gnd 0.234317f
+C118 CLA4_COMB_Q5_1/PG4_Q5_0/P2 S5 0.010279f
+C119 INV_10_20_Q5_1/a_6_10# C8 0.375577f
+C120 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.045401f
+C121 B0 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.009991f
+C122 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.010279f
+C123 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.02027f
+C124 A0 B0 16.943695f
+C125 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.002875f
+C126 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# S1 1.81e-19
+C127 CLA4_COMB_Q5_1/PG4_Q5_0/P3 gnd 0.108483f
+C128 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_3/a_16_66# CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 6.35e-19
+C129 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 B6 0.00951f
+C130 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CIN 0.024458f
+C131 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# vdd_inv 0.18593f
+C132 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.200737f
+C133 B4 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 0.481272f
+C134 CLA4_COMB_Q5_1/PG4_Q5_0/P1 S4 0.010279f
+C135 C4 vdd_inv 0.407269f
+C136 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.045401f
+C137 gnd B6 0.068443f
+C138 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# 0.002588f
+C139 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# vdd_inv 0.185714f
+C140 CLA4_COMB_Q5_0/PG4_Q5_0/G2 A3 0.009991f
+C141 CLA4_COMB_Q5_1/PG4_Q5_0/P0 B5 0.009991f
+C142 CLA4_COMB_Q5_0/PG4_Q5_0/P3 S3 1.0469f
+C143 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# S2 1.81e-19
+C144 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 5.61011f
+C145 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.023667f
+C146 A4 CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.009991f
+C147 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.255049f
+C148 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.021304f
+C149 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_101# vdd_inv 8.16e-19
+C150 CLA4_COMB_Q5_0/PG4_Q5_0/P1 C4 0.009991f
+C151 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.009991f
+C152 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.009991f
+C153 A6 A7 0.029685f
+C154 B4 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 0.481272f
+C155 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.366639f
+C156 A3 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 0.019694f
+C157 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/CLG_Q5_0/C1 0.009991f
+C158 CLA4_COMB_Q5_1/CLG_Q5_0/G23B gnd 0.106147f
+C159 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.328389f
+C160 A1 A3 0.009703f
+C161 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 B0 0.050941f
+C162 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/CLG_Q5_0/C1 9.791929f
+C163 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# S1 1.81e-19
+C164 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# 3.63e-19
+C165 CLA4_COMB_Q5_0/PG4_Q5_0/P3 C4 0.010279f
+C166 CLA4_COMB_Q5_0/PG4_Q5_0/P1 vdd_inv 0.220683f
+C167 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 gnd 0.050436f
+C168 S7 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# 1.81e-19
+C169 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.00954f
+C170 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 A4 0.303954f
+C171 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.050653f
+C172 A1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.023667f
+C173 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# B1 0.024458f
+C174 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT1 gnd 0.01144f
+C175 CLA4_COMB_Q5_1/CLG_Q5_0/C3 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.009991f
+C176 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# 1.81e-19
+C177 CLA4_COMB_Q5_1/PG4_Q5_0/P1 A5 1.056603f
+C178 A4 gnd 0.043069f
+C179 CLA4_COMB_Q5_0/PG4_Q5_0/P3 vdd_inv 0.220683f
+C180 B4 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 0.481272f
+C181 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.698792f
+C182 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# gnd 0.082929f
+C183 CLA4_COMB_Q5_0/PG4_Q5_0/P2 A3 0.009991f
+C184 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.009703f
+C185 S5 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.010279f
+C186 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_101# vdd_inv 8.16e-19
+C187 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.002875f
+C188 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 A7 0.009991f
+C189 A6 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.051229f
+C190 S7 C4 0.010279f
+C191 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 0.002588f
+C192 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.009991f
+C193 CLA4_COMB_Q5_0/PG4_Q5_0/G1 A3 0.009703f
+C194 A0 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.009991f
+C195 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 vdd_inv 0.264738f
+C196 CLA4_COMB_Q5_0/CLG_Q5_0/C3 gnd 0.081621f
+C197 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/P3 0.009703f
+C198 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# S1 0.100506f
+C199 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.185714f
+C200 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.719726f
+C201 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# gnd 0.00123f
+C202 A2 vdd_inv 0.509619f
+C203 CLA4_COMB_Q5_1/CLG_Q5_0/C3 CLA4_COMB_Q5_1/CLG_Q5_0/C2 10.756299f
+C204 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 B6 0.781261f
+C205 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 gnd 0.050436f
+C206 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.750973f
+C207 A7 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.009991f
+C208 A6 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.019694f
+C209 C4 C8 14.940465f
+C210 S7 vdd_inv 0.141482f
+C211 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# S5 1.81e-19
+C212 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.794969f
+C213 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.009703f
+C214 B5 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.200737f
+C215 A1 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 0.32336f
+C216 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.009991f
+C217 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 6.32115f
+C218 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 A0 0.019982f
+C219 A2 CLA4_COMB_Q5_0/PG4_Q5_0/P1 0.009991f
+C220 B2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.200737f
+C221 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.100506f
+C222 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 A6 0.010279f
+C223 CLA4_COMB_Q5_0/PG4_Q5_0/P0 gnd 0.108483f
+C224 C8 vdd_inv 0.177005f
+C225 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.002875f
+C226 CLA4_COMB_Q5_1/PG4_Q5_0/G1 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.010279f
+C227 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.009991f
+C228 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.010584f
+C229 B6 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.011005f
+C230 CLA4_COMB_Q5_1/PG4_Q5_0/P0 A7 0.009991f
+C231 CLA4_COMB_Q5_0/PG4_Q5_0/G1 CLA4_COMB_Q5_0/PG4_Q5_0/G2 11.688901f
+C232 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.02027f
+C233 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT3 gnd 0.01121f
+C234 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_4/a_16_66# CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 6.35e-19
+C235 A2 CLA4_COMB_Q5_0/PG4_Q5_0/P3 0.009703f
+C236 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/CLG_Q5_0/C2 1.836907f
+C237 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# CLA4_COMB_Q5_0/CLG_Q5_0/C1 0.009299f
+C238 C4 B7 0.049486f
+C239 S6 gnd 0.107434f
+C240 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_2/a_16_10# 2.72e-19
+C241 S0 C4 0.010567f
+C242 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/CLG_Q5_0/C1 0.010279f
+C243 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# vdd_inv 0.185714f
+C244 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# 3.63e-19
+C245 CLA4_COMB_Q5_0/PG4_Q5_0/P2 A1 0.009703f
+C246 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 gnd 0.049542f
+C247 CLA4_COMB_Q5_1/PG4_Q5_0/G2 CLA4_COMB_Q5_1/PG4_Q5_0/G3 13.674525f
+C248 A2 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 0.00951f
+C249 A5 B5 8.281384f
+C250 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.082929f
+C251 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B vdd_inv 0.190025f
+C252 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.01262f
+C253 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.010279f
+C254 B1 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 0.781261f
+C255 CLA4_COMB_Q5_0/PG4_Q5_0/G1 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 0.746445f
+C256 A0 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.009991f
+C257 CLA4_COMB_Q5_0/PG4_Q5_0/G1 A1 0.009703f
+C258 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 A4 0.019982f
+C259 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.657522f
+C260 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.009703f
+C261 vdd_inv B7 0.318823f
+C262 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_1/a_16_66# 6.35e-19
+C263 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.010279f
+C264 CLA4_COMB_Q5_1/PG4_Q5_0/P1 gnd 0.108483f
+C265 S0 vdd_inv 0.141482f
+C266 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.019982f
+C267 B0 gnd 0.041775f
+C268 gnd CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.204427f
+C269 CLA4_COMB_Q5_0/CLG_Q5_0/C3 S2 0.010567f
+C270 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 A4 0.019982f
+C271 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_30_10# gnd 4.08e-19
+C272 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.02027f
+C273 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 vdd_inv 0.472794f
+C274 CLA4_COMB_Q5_1/CLG_Q5_0/C2 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.009703f
+C275 CLA4_COMB_Q5_0/PG4_Q5_0/P1 S0 0.010279f
+C276 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# CLA4_COMB_Q5_0/CLG_Q5_0/C1 0.011005f
+C277 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# gnd 0.082929f
+C278 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.02027f
+C279 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 B6 0.701327f
+C280 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# vdd_inv 3.63e-19
+C281 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# 0.011526f
+C282 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.657522f
+C283 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.029313f
+C284 S6 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# 1.81e-19
+C285 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_3/a_16_10# gnd 5.44e-19
+C286 B7 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.009299f
+C287 S7 C8 0.010279f
+C288 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_4/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/GN2 2.72e-19
+C289 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.019694f
+C290 CLA4_COMB_Q5_1/PG4_Q5_0/G1 B5 0.009703f
+C291 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.043428f
+C292 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.009991f
+C293 S0 CLA4_COMB_Q5_0/PG4_Q5_0/P3 0.010279f
+C294 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.045401f
+C295 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# gnd 0.0026f
+C296 A4 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 0.019982f
+C297 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.009991f
+C298 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 gnd 0.049542f
+C299 CLA4_COMB_Q5_1/CLG_Q5_0/C1 S4 0.010279f
+C300 C4 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.011005f
+C301 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 0.02027f
+C302 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.019982f
+C303 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.029313f
+C304 A6 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.023667f
+C305 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# B6 0.024458f
+C306 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# gnd 0.0026f
+C307 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.029569f
+C308 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# gnd 0.082929f
+C309 B2 vdd_inv 0.494843f
+C310 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.657522f
+C311 A7 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.002875f
+C312 CLA4_COMB_Q5_1/PG4_Q5_0/P1 S5 1.0469f
+C313 B3 vdd_inv 0.318823f
+C314 A2 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.051229f
+C315 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.009991f
+C316 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 A4 0.019982f
+C317 gnd B5 0.041775f
+C318 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B C8 0.493073f
+C319 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT0 gnd 0.01144f
+C320 B2 CLA4_COMB_Q5_0/PG4_Q5_0/P1 0.009703f
+C321 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.366639f
+C322 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# vdd_inv 3.63e-19
+C323 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 gnd 0.204427f
+C324 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 A6 0.051229f
+C325 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.621165f
+C326 CLA4_COMB_Q5_0/PG4_Q5_0/P1 B3 0.009415f
+C327 CIN C4 0.059765f
+C328 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# vdd_inv 3.63e-19
+C329 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# S4 0.657522f
+C330 A5 A7 0.009703f
+C331 CLA4_COMB_Q5_1/PG4_Q5_0/P2 C4 0.009991f
+C332 A3 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.009991f
+C333 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.499039f
+C334 A0 A3 0.029973f
+C335 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# gnd 0.0026f
+C336 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_101# vdd_inv 8.16e-19
+C337 B2 CLA4_COMB_Q5_0/PG4_Q5_0/P3 0.009703f
+C338 A2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.002875f
+C339 B4 vdd_inv 0.318823f
+C340 CLA4_COMB_Q5_1/CLG_Q5_0/G23B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# 0.003401f
+C341 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B CLA4_COMB_Q5_0/CLG_Q5_0/NAND2_30_30_Q5_0/a_16_10# 2.72e-19
+C342 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.009991f
+C343 CLA4_COMB_Q5_0/PG4_Q5_0/P3 B3 1.37163f
+C344 CIN vdd_inv 0.230264f
+C345 S4 CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.009991f
+C346 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.201267f
+C347 S6 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# 1.81e-19
+C348 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 gnd 0.053978f
+C349 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.201267f
+C350 C4 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 0.02027f
+C351 CLA4_COMB_Q5_1/PG4_Q5_0/P2 vdd_inv 0.220683f
+C352 B2 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 0.00951f
+C353 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# 0.011526f
+C354 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0.021304f
+C355 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# S3 0.021304f
+C356 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# gnd 0.082929f
+C357 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# gnd 0.082929f
+C358 CIN CLA4_COMB_Q5_0/PG4_Q5_0/P1 0.009991f
+C359 B2 A2 16.006319f
+C360 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# vdd_inv 3.63e-19
+C361 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.009991f
+C362 A2 B3 0.029397f
+C363 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 vdd_inv 0.264508f
+C364 CLA4_COMB_Q5_1/PG4_Q5_0/G1 A7 0.009703f
+C365 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 A6 0.051229f
+C366 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.00123f
+C367 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 CLA4_COMB_Q5_1/CLG_Q5_0/C0B 0.740406f
+C368 B1 vdd_inv 0.318823f
+C369 CLA4_COMB_Q5_0/PG4_Q5_0/G2 CLA4_COMB_Q5_0/PG4_Q5_0/G3 13.674525f
+C370 CLA4_COMB_Q5_1/CLG_Q5_0/C2B gnd 0.131504f
+C371 A0 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.009991f
+C372 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 vdd_inv 0.152312f
+C373 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.009299f
+C374 CLA4_COMB_Q5_1/CLG_Q5_0/C3 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.009991f
+C375 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_4/a_16_10# 2.72e-19
+C376 CIN CLA4_COMB_Q5_0/PG4_Q5_0/P3 0.009991f
+C377 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.010584f
+C378 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.366639f
+C379 CLA4_COMB_Q5_1/CLG_Q5_0/C0B gnd 0.202191f
+C380 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.750973f
+C381 CLA4_COMB_Q5_0/CLG_Q5_0/C0B vdd_inv 0.411286f
+C382 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.039802f
+C383 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 gnd 0.204229f
+C384 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.009703f
+C385 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.185714f
+C386 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.011005f
+C387 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_1/PG4_Q5_0/PC3 0.043428f
+C388 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.010279f
+C389 CLA4_COMB_Q5_0/PG4_Q5_0/P1 B1 1.32987f
+C390 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B gnd 0.053084f
+C391 A6 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.051229f
+C392 A5 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.32336f
+C393 A7 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.029313f
+C394 S7 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# 1.81e-19
+C395 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.045401f
+C396 CIN CLA4_COMB_Q5_0/PG4_Q5_0/GN0 0.02027f
+C397 A0 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 0.019982f
+C398 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 vdd_inv 0.178622f
+C399 A0 A1 0.029973f
+C400 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.366639f
+C401 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.00954f
+C402 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.366639f
+C403 CLA4_COMB_Q5_0/CLG_Q5_0/C1 S1 1.091009f
+C404 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# gnd 0.00123f
+C405 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.010279f
+C406 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# vdd_inv 0.18593f
+C407 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.00954f
+C408 CLA4_COMB_Q5_0/PG4_Q5_0/P3 B1 0.009703f
+C409 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 gnd 0.052314f
+C410 C4 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.009991f
+C411 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_101# vdd_inv 8.16e-19
+C412 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 0.02027f
+C413 CLA4_COMB_Q5_1/PG4_Q5_0/G1 CLA4_COMB_Q5_1/PG4_Q5_0/G2 11.688901f
+C414 gnd A7 0.043069f
+C415 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 CLA4_COMB_Q5_1/CLG_Q5_0/C1 1.07908f
+C416 B3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.009299f
+C417 CLA4_COMB_Q5_1/PG4_Q5_0/P0 A6 0.009991f
+C418 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.02027f
+C419 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# gnd 0.082929f
+C420 CLA4_COMB_Q5_1/CLG_Q5_0/C1 gnd 0.093583f
+C421 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# CLA4_COMB_Q5_0/CLG_Q5_0/PC23B 0.002588f
+C422 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.043428f
+C423 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.220683f
+C424 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.00954f
+C425 INV_10_20_Q5_0/a_6_10# gnd 0.01121f
+C426 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.010279f
+C427 CLA4_COMB_Q5_0/PG4_Q5_0/P2 A0 0.009991f
+C428 A2 B1 3.46545f
+C429 CLA4_COMB_Q5_0/CLG_Q5_0/C0B CLA4_COMB_Q5_0/PG4_Q5_0/GN0 0.740406f
+C430 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.010279f
+C431 B5 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 0.781261f
+C432 CLA4_COMB_Q5_1/PG4_Q5_0/G1 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.746445f
+C433 CLA4_COMB_Q5_1/PG4_Q5_0/P2 C8 0.009991f
+C434 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# S5 1.81e-19
+C435 B2 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.010279f
+C436 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# gnd 0.082929f
+C437 CLA4_COMB_Q5_0/PG4_Q5_0/G1 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.010279f
+C438 B0 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 0.481272f
+C439 A0 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.009991f
+C440 CLA4_COMB_Q5_0/PG4_Q5_0/P0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.255049f
+C441 CLA4_COMB_Q5_0/CLG_Q5_0/C2 S1 0.010279f
+C442 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# B4 0.024458f
+C443 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/C3 0.082807f
+C444 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/P3 0.023667f
+C445 vdd_inv B6 0.494843f
+C446 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# gnd 0.0026f
+C447 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.019982f
+C448 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.010584f
+C449 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# gnd 0.00123f
+C450 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.020558f
+C451 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# vdd_inv 3.63e-19
+C452 CLA4_COMB_Q5_0/CLG_Q5_0/G23B CLA4_COMB_Q5_0/CLG_Q5_0/PC23B 0.029281f
+C453 B4 B7 0.028821f
+C454 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_2/a_16_66# vdd_inv 6.35e-19
+C455 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.259553f
+C456 gnd CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.202191f
+C457 A3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.002875f
+C458 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.02027f
+C459 S3 CLA4_COMB_Q5_0/CLG_Q5_0/C3 1.132769f
+C460 CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.657522f
+C461 B2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.011005f
+C462 CIN S0 0.965249f
+C463 CLA4_COMB_Q5_1/PG4_Q5_0/P2 B7 0.009703f
+C464 CLA4_COMB_Q5_1/CLG_Q5_0/G23B vdd_inv 0.291069f
+C465 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# gnd 0.082929f
+C466 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.01262f
+C467 S4 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.010279f
+C468 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.010584f
+C469 S5 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.021304f
+C470 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0.010584f
+C471 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.019982f
+C472 gnd CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.053978f
+C473 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# CLA4_COMB_Q5_1/CLG_Q5_0/C0B 0.011526f
+C474 CIN CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.02027f
+C475 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 vdd_inv 0.178622f
+C476 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.259553f
+C477 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# gnd 0.234317f
+C478 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 0.029281f
+C479 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.010279f
+C480 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.010584f
+C481 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# CLA4_COMB_Q5_0/PG4_Q5_0/P0 1.81e-19
+C482 B0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.011005f
+C483 CLA4_COMB_Q5_0/PG4_Q5_0/P2 S1 0.010279f
+C484 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# gnd 0.00123f
+C485 CLA4_COMB_Q5_1/CLG_Q5_0/C2 gnd 0.205336f
+C486 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_3/a_16_66# 6.35e-19
+C487 CLA4_COMB_Q5_0/CLG_Q5_0/C3 C4 0.010279f
+C488 A3 gnd 0.043069f
+C489 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT1 vdd_inv 0.193626f
+C490 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 gnd 0.049542f
+C491 B2 B3 0.029109f
+C492 A4 vdd_inv 0.328723f
+C493 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.465195f
+C494 S7 CLA4_COMB_Q5_1/PG4_Q5_0/P3 1.0469f
+C495 S5 CLA4_COMB_Q5_1/CLG_Q5_0/C1 1.091009f
+C496 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.201267f
+C497 S3 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT3 0.578113f
+C498 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.010584f
+C499 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# S2 0.255049f
+C500 CLA4_COMB_Q5_0/CLG_Q5_0/C1 gnd 0.093583f
+C501 CLA4_COMB_Q5_0/CLG_Q5_0/C3 vdd_inv 0.251412f
+C502 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 A7 0.303954f
+C503 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# gnd 0.00123f
+C504 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_0/a_16_10# 2.72e-19
+C505 C8 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.010279f
+C506 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.18593f
+C507 S5 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.100506f
+C508 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# CLA4_COMB_Q5_1/CLG_Q5_0/C1 0.465195f
+C509 CLA4_COMB_Q5_0/PG4_Q5_0/P0 C4 0.010279f
+C510 B4 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.011005f
+C511 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 vdd_inv 0.178622f
+C512 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.100506f
+C513 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/CLG_Q5_0/C3 0.010279f
+C514 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# gnd 0.082929f
+C515 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.009299f
+C516 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# S1 0.657522f
+C517 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# gnd 0.00123f
+C518 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 0.621165f
+C519 CLA4_COMB_Q5_0/PG4_Q5_0/G2 gnd 0.202191f
+C520 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# vdd_inv 3.63e-19
+C521 C4 S6 0.010279f
+C522 A5 A6 0.009703f
+C523 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.366639f
+C524 CLA4_COMB_Q5_0/PG4_Q5_0/P0 vdd_inv 0.220683f
+C525 A3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.029313f
+C526 B1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.009299f
+C527 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# 0.01262f
+C528 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/CLG_Q5_0/C3 1.858075f
+C529 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# S2 1.81e-19
+C530 CLA4_COMB_Q5_0/CLG_Q5_0/C2 gnd 0.205336f
+C531 CLA4_COMB_Q5_1/PG4_Q5_0/P3 B7 1.37163f
+C532 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.255049f
+C533 CLA4_COMB_Q5_1/CLG_Q5_0/G23B C8 0.53572f
+C534 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 gnd 0.053978f
+C535 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT3 vdd_inv 0.193395f
+C536 A1 gnd 0.043069f
+C537 S5 CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.010279f
+C538 vdd_inv S6 0.141482f
+C539 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/P0 26.460012f
+C540 B2 B1 0.009415f
+C541 B6 B7 0.029109f
+C542 C4 CLA4_COMB_Q5_1/PG4_Q5_0/P1 0.009991f
+C543 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# gnd 0.00123f
+C544 B1 B3 0.009415f
+C545 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 vdd_inv 0.216336f
+C546 A0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0.023667f
+C547 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# B0 0.024458f
+C548 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.201267f
+C549 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 B3 0.701327f
+C550 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.00954f
+C551 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# S1 0.255049f
+C552 C4 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.02027f
+C553 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0.201267f
+C554 B4 CLA4_COMB_Q5_1/PG4_Q5_0/P2 0.009703f
+C555 CLA4_COMB_Q5_1/PG4_Q5_0/P0 S4 1.0469f
+C556 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# vdd_inv 3.63e-19
+C557 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.010279f
+C558 CLA4_COMB_Q5_1/CLG_Q5_0/G23B CLA4_COMB_Q5_1/CLG_Q5_0/PC23B 0.029281f
+C559 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.009991f
+C560 S7 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.021304f
+C561 CLA4_COMB_Q5_1/PG4_Q5_0/P1 vdd_inv 0.220683f
+C562 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0.019982f
+C563 A2 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 0.363984f
+C564 CLA4_COMB_Q5_1/PG4_Q5_0/G1 A6 0.009703f
+C565 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.00123f
+C566 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 0.621165f
+C567 B0 vdd_inv 0.318823f
+C568 A1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.002875f
+C569 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# 0.002588f
+C570 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 B3 0.781261f
+C571 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# S3 0.100506f
+C572 CLA4_COMB_Q5_0/PG4_Q5_0/P2 gnd 0.108483f
+C573 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.37216f
+C574 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# CLA4_COMB_Q5_0/PG4_Q5_0/P2 1.81e-19
+C575 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.201267f
+C576 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.657522f
+C577 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# 1.81e-19
+C578 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# 0.011526f
+C579 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 B7 0.781261f
+C580 CLA4_COMB_Q5_0/PG4_Q5_0/G1 gnd 0.205977f
+C581 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# A4 0.029313f
+C582 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.051229f
+C583 CLA4_COMB_Q5_0/CLG_Q5_0/G23B CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.02152f
+C584 A2 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.009991f
+C585 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0.019982f
+C586 CLA4_COMB_Q5_0/PG4_Q5_0/P1 B0 0.009703f
+C587 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 C4 0.020846f
+C588 A0 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.009991f
+C589 CIN CLA4_COMB_Q5_0/CLG_Q5_0/C0B 0.662925f
+C590 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT2 gnd 0.01144f
+C591 A4 B7 0.029109f
+C592 CLA4_COMB_Q5_1/CLG_Q5_0/C3 gnd 0.081621f
+C593 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0.029281f
+C594 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 A6 0.00951f
+C595 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.621165f
+C596 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# vdd_inv 0.185714f
+C597 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.010584f
+C598 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 gnd 0.217886f
+C599 CLA4_COMB_Q5_0/PG4_Q5_0/P3 B0 0.009703f
+C600 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 vdd_inv 0.216336f
+C601 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.029313f
+C602 A2 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0.010279f
+C603 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.010584f
+C604 B5 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.011005f
+C605 gnd A6 0.071571f
+C606 CLA4_COMB_Q5_1/PG4_Q5_0/G1 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.040378f
+C607 S0 CLA4_COMB_Q5_0/CLG_Q5_0/C3 0.010279f
+C608 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.201267f
+C609 CLA4_COMB_Q5_0/CLG_Q5_0/C2 S2 1.111889f
+C610 CLA4_COMB_Q5_1/PG4_Q5_0/P0 A5 0.010279f
+C611 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# gnd 0.082929f
+C612 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# CLA4_COMB_Q5_0/PG4_Q5_0/P2 0.657522f
+C613 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 B0 0.670007f
+C614 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.029313f
+C615 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.100506f
+C616 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# vdd_inv 0.185714f
+C617 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.259553f
+C618 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0.023667f
+C619 C8 S6 0.010279f
+C620 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.009991f
+C621 A2 B0 0.039676f
+C622 CLA4_COMB_Q5_1/PG4_Q5_0/G1 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.010279f
+C623 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.020558f
+C624 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 A0 0.009991f
+C625 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.200737f
+C626 B4 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.009703f
+C627 vdd_inv B5 0.318823f
+C628 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT2 gnd 0.01144f
+C629 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_3/a_16_10# 2.72e-19
+C630 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT0 vdd_inv 0.193626f
+C631 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.328389f
+C632 S0 CLA4_COMB_Q5_0/PG4_Q5_0/P0 1.0469f
+C633 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_2/a_16_10# gnd 5.44e-19
+C634 CLA4_COMB_Q5_1/PG4_Q5_0/P1 C8 0.009991f
+C635 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/P3 27.466015f
+C636 S7 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.255049f
+C637 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_0/a_16_10# 2.72e-19
+C638 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 vdd_inv 0.37216f
+C639 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/PC23B 2.476261f
+C640 B4 B6 0.038524f
+C641 gnd CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.204229f
+C642 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_4/a_16_66# vdd_inv 6.35e-19
+C643 A1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.029313f
+C644 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.029313f
+C645 CLA4_COMB_Q5_0/PG4_Q5_0/P2 S2 1.0469f
+C646 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# gnd 0.082929f
+C647 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# 3.63e-19
+C648 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.02027f
+C649 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 CLA4_COMB_Q5_1/PG4_Q5_0/G3 5.08401f
+C650 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# vdd_inv 0.185714f
+C651 CLA4_COMB_Q5_1/PG4_Q5_0/P2 B6 1.35075f
+C652 A4 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.002875f
+C653 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.019694f
+C654 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_0/a_16_66# CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 6.35e-19
+C655 S5 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.010279f
+C656 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/PG4_Q5_0/GN2 0.790866f
+C657 B6 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.009299f
+C658 gnd CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.205977f
+C659 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 vdd_inv 0.152312f
+C660 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT2 S2 0.578113f
+C661 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.023667f
+C662 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_0/CLG_Q5_0/C2 0.024458f
+C663 CLA4_COMB_Q5_1/PG4_Q5_0/P1 B7 0.009415f
+C664 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 B6 0.763967f
+C665 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 6.32115f
+C666 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_1/a_16_10# 2.72e-19
+C667 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.303954f
+C668 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.019982f
+C669 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.259553f
+C670 B4 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 0.481272f
+C671 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 A6 0.363984f
+C672 B7 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.010279f
+C673 C4 CLA4_COMB_Q5_1/CLG_Q5_0/C0B 0.662925f
+C674 S7 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.657522f
+C675 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# vdd_inv 3.63e-19
+C676 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# S4 0.021304f
+C677 B2 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 0.781261f
+C678 A5 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.023667f
+C679 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# B5 0.024458f
+C680 CLA4_COMB_Q5_1/PG4_Q5_0/P0 gnd 0.108483f
+C681 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B C4 0.493073f
+C682 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.18593f
+C683 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 B0 0.009991f
+C684 B4 A4 17.027216f
+C685 CLA4_COMB_Q5_1/CLG_Q5_0/C2B vdd_inv 0.412981f
+C686 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0.029313f
+C687 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# gnd 0.00123f
+C688 A2 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.051229f
+C689 CLA4_COMB_Q5_1/CLG_Q5_0/C0B vdd_inv 0.411286f
+C690 B2 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.009703f
+C691 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 vdd_inv 0.396963f
+C692 CLA4_COMB_Q5_1/PG4_Q5_0/P2 A4 0.009991f
+C693 A6 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.002875f
+C694 CLA4_COMB_Q5_0/PG4_Q5_0/P0 B3 0.009703f
+C695 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B vdd_inv 0.190025f
+C696 CIN CLA4_COMB_Q5_0/CLG_Q5_0/C3 0.010279f
+C697 A2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.029313f
+C698 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.366639f
+C699 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.029313f
+C700 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT3 gnd 0.01121f
+C701 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# vdd_inv 3.63e-19
+C702 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.18593f
+C703 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.019982f
+C704 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.045401f
+C705 C4 CLA4_COMB_Q5_1/CLG_Q5_0/C1 0.010279f
+C706 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# vdd_inv 3.63e-19
+C707 B2 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0.010279f
+C708 A2 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 0.303954f
+C709 A1 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 0.363984f
+C710 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 vdd_inv 0.264508f
+C711 INV_10_20_Q5_0/a_6_10# C4 0.375577f
+C712 CLA4_COMB_Q5_1/PG4_Q5_0/P3 B6 0.009703f
+C713 vdd_inv A7 0.328723f
+C714 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_2/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 2.72e-19
+C715 CLA4_COMB_Q5_0/PG4_Q5_0/G3 gnd 0.205977f
+C716 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 12.7378f
+C717 A0 gnd 0.043069f
+C718 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT0 S4 0.578113f
+C719 CLA4_COMB_Q5_1/CLG_Q5_0/C1 vdd_inv 0.354128f
+C720 B2 B0 0.038524f
+C721 CIN CLA4_COMB_Q5_0/PG4_Q5_0/P0 1.701026f
+C722 B5 B7 0.009415f
+C723 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.201267f
+C724 INV_10_20_Q5_0/a_6_10# vdd_inv 0.192915f
+C725 B0 B3 0.028821f
+C726 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_30_10# gnd 4.08e-19
+C727 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/C1 0.02152f
+C728 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT0 S0 0.578113f
+C729 C4 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.02027f
+C730 S4 gnd 0.107434f
+C731 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.621165f
+C732 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 A6 0.303954f
+C733 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# 1.81e-19
+C734 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# vdd_inv 3.63e-19
+C735 CLA4_COMB_Q5_1/CLG_Q5_0/C3 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.024458f
+C736 S6 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.657522f
+C737 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.185714f
+C738 S4 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0.100506f
+C739 CLA4_COMB_Q5_1/CLG_Q5_0/NAND2_30_30_Q5_0/a_16_10# gnd 5.44e-19
+C740 A2 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.051229f
+C741 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.00954f
+C742 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 0.621165f
+C743 CLA4_COMB_Q5_1/PG4_Q5_0/P2 S6 1.0469f
+C744 C4 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.009299f
+C745 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# vdd_inv 0.18593f
+C746 CIN CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0.020558f
+C747 CLA4_COMB_Q5_1/PG4_Q5_0/G1 A5 0.009703f
+C748 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.00123f
+C749 CLA4_COMB_Q5_0/PG4_Q5_0/P0 B1 0.009991f
+C750 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 11.512347f
+C751 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_0/CLG_Q5_0/C3 0.200737f
+C752 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.396833f
+C753 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 4.37297f
+C754 B4 CLA4_COMB_Q5_1/PG4_Q5_0/P1 0.009703f
+C755 CLA4_COMB_Q5_1/CLG_Q5_0/C2B C8 0.031578f
+C756 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# gnd 0.234317f
+C757 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# vdd_inv 3.63e-19
+C758 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 gnd 0.049542f
+C759 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.009703f
+C760 C4 CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.010567f
+C761 A4 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.009991f
+C762 A2 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 0.303954f
+C763 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# 0.465195f
+C764 B4 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.009991f
+C765 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.082929f
+C766 A6 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.029313f
+C767 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# vdd_inv 3.63e-19
+C768 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/P1 26.962812f
+C769 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 C4 0.020558f
+C770 S1 gnd 0.107434f
+C771 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.152312f
+C772 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_2/a_16_66# 6.35e-19
+C773 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/P2 0.021304f
+C774 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/C2 0.714154f
+C775 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# S3 0.255049f
+C776 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# CLA4_COMB_Q5_0/CLG_Q5_0/C1 0.200737f
+C777 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# S0 0.657522f
+C778 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.019694f
+C779 A4 B6 0.038812f
+C780 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_1/a_16_66# 6.35e-19
+C781 CLA4_COMB_Q5_0/CLG_Q5_0/C1 C4 0.010279f
+C782 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.021304f
+C783 CLA4_COMB_Q5_0/CLG_Q5_0/G23B CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.540799f
+C784 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# vdd_inv 0.18593f
+C785 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.023667f
+C786 vdd_inv CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.43692f
+C787 S6 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.100506f
+C788 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_1/a_16_10# gnd 5.44e-19
+C789 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/PC23B 2.476261f
+C790 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# 1.81e-19
+C791 CLA4_COMB_Q5_0/CLG_Q5_0/C0B CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0.890606f
+C792 B7 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.200737f
+C793 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_0/a_16_66# CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 6.35e-19
+C794 A3 vdd_inv 0.328723f
+C795 gnd A5 0.043069f
+C796 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 vdd_inv 0.216336f
+C797 B0 B1 0.028533f
+C798 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.00954f
+C799 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 B0 0.481272f
+C800 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# CLA4_COMB_Q5_1/PG4_Q5_0/P0 1.81e-19
+C801 B4 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 0.050941f
+C802 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# gnd 0.00123f
+C803 CLA4_COMB_Q5_0/CLG_Q5_0/C1 vdd_inv 0.354128f
+C804 CLA4_COMB_Q5_0/PG4_Q5_0/P1 A3 0.009703f
+C805 B2 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.009991f
+C806 CLA4_COMB_Q5_1/CLG_Q5_0/C1 C8 0.010279f
+C807 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0.201267f
+C808 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# vdd_inv 0.18593f
+C809 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 0.019982f
+C810 B3 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.010279f
+C811 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 A4 0.019982f
+C812 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_3/a_16_66# vdd_inv 6.35e-19
+C813 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.009991f
+C814 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 B0 0.481272f
+C815 B2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.024458f
+C816 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/CLG_Q5_0/C1 1.816027f
+C817 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# S0 1.81e-19
+C818 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# vdd_inv 0.020232f
+C819 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT1 gnd 0.01144f
+C820 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B 0.732198f
+C821 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.020558f
+C822 CLA4_COMB_Q5_0/CLG_Q5_0/C2 C4 0.009991f
+C823 CLA4_COMB_Q5_0/PG4_Q5_0/P3 A3 1.056603f
+C824 S6 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.010567f
+C825 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.18593f
+C826 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.021304f
+C827 CLA4_COMB_Q5_0/CLG_Q5_0/NAND2_30_30_Q5_0/a_16_10# gnd 5.44e-19
+C828 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/GN0 0.003401f
+C829 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.499039f
+C830 A7 B7 10.453395f
+C831 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 0.029569f
+C832 CLA4_COMB_Q5_0/PG4_Q5_0/G2 vdd_inv 0.396833f
+C833 B2 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 0.701327f
+C834 B4 B5 0.028533f
+C835 gnd CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.205977f
+C836 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_2/a_16_66# vdd_inv 6.35e-19
+C837 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.010584f
+C838 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# gnd 0.082929f
+C839 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# 3.63e-19
+C840 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# gnd 0.082929f
+C841 CLA4_COMB_Q5_1/PG4_Q5_0/P2 B5 0.009703f
+C842 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# gnd 0.082929f
+C843 CLA4_COMB_Q5_0/CLG_Q5_0/C2 vdd_inv 0.43692f
+C844 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_4/a_16_10# gnd 5.44e-19
+C845 CIN CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.02027f
+C846 A2 A3 0.029685f
+C847 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.009703f
+C848 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.045401f
+C849 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 vdd_inv 0.152312f
+C850 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 1.07908f
+C851 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.0026f
+C852 A1 vdd_inv 0.328723f
+C853 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.045401f
+C854 S3 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# 1.81e-19
+C855 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# gnd 0.082929f
+C856 CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.019982f
+C857 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_0/a_16_66# 6.35e-19
+C858 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/CLG_Q5_0/C2 0.009991f
+C859 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/P3 0.002875f
+C860 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# S0 1.81e-19
+C861 CLA4_COMB_Q5_1/PG4_Q5_0/P1 B6 0.009703f
+C862 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# vdd_inv 0.18593f
+C863 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT0 gnd 0.01144f
+C864 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.009703f
+C865 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 gnd 0.052544f
+C866 CLA4_COMB_Q5_0/PG4_Q5_0/P2 C4 0.009991f
+C867 C8 CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.009991f
+C868 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.002875f
+C869 B2 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.009991f
+C870 CLA4_COMB_Q5_0/PG4_Q5_0/P1 A1 1.056603f
+C871 CLA4_COMB_Q5_1/PG4_Q5_0/G2 B7 0.010279f
+C872 B6 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.009991f
+C873 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# CLA4_COMB_Q5_1/CLG_Q5_0/C1 0.009299f
+C874 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 B3 0.010279f
+C875 CLA4_COMB_Q5_0/PG4_Q5_0/P0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.657522f
+C876 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.019982f
+C877 CLA4_COMB_Q5_0/CLG_Q5_0/G23B CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# 0.049796f
+C878 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.201267f
+C879 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.18593f
+C880 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# gnd 0.0026f
+C881 CIN CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.009299f
+C882 CLA4_COMB_Q5_0/PG4_Q5_0/P2 vdd_inv 0.220683f
+C883 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.366639f
+C884 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.010279f
+C885 CLA4_COMB_Q5_0/PG4_Q5_0/P3 A1 0.009703f
+C886 B7 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.48156f
+C887 A2 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.051229f
+C888 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.02027f
+C889 C4 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.010279f
+C890 S5 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT1 0.578113f
+C891 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.002875f
+C892 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.010584f
+C893 B2 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 0.763967f
+C894 CLA4_COMB_Q5_0/PG4_Q5_0/G1 vdd_inv 0.39385f
+C895 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.00954f
+C896 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 C4 0.02027f
+C897 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_30_10# CLA4_COMB_Q5_1/CLG_Q5_0/G23B 2.72e-19
+C898 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/P2 26.962812f
+C899 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.045401f
+C900 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# S0 0.021304f
+C901 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 B6 0.853892f
+C902 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# vdd_inv 3.63e-19
+C903 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# gnd 0.082929f
+C904 A2 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 0.019694f
+C905 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT2 vdd_inv 0.193626f
+C906 vdd_inv CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.251412f
+C907 S5 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.255049f
+C908 CIN CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.020558f
+C909 A2 A1 0.009703f
+C910 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# gnd 0.234317f
+C911 gnd CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_0/a_16_10# 5.44e-19
+C912 A5 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 0.363984f
+C913 CLA4_COMB_Q5_1/PG4_Q5_0/P1 A4 0.009991f
+C914 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.366639f
+C915 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 vdd_inv 0.472794f
+C916 A0 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 0.019982f
+C917 B0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.009299f
+C918 CLA4_COMB_Q5_0/CLG_Q5_0/C1 S0 0.010279f
+C919 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/P3 27.466015f
+C920 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# gnd 0.082929f
+C921 CLA4_COMB_Q5_1/PG4_Q5_0/P3 B5 0.009703f
+C922 A4 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.009991f
+C923 vdd_inv A6 0.509619f
+C924 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.00954f
+C925 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/PG4_Q5_0/GN2 0.790866f
+C926 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# gnd 0.0026f
+C927 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.00954f
+C928 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_0/a_16_66# vdd_inv 6.35e-19
+C929 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.009991f
+C930 CIN CLA4_COMB_Q5_0/PG4_Q5_0/GN2 0.02027f
+C931 B4 A7 0.029685f
+C932 B5 B6 0.009415f
+C933 B3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.200737f
+C934 CLA4_COMB_Q5_0/CLG_Q5_0/G23B gnd 0.106147f
+C935 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# S2 0.657522f
+C936 CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_52_111# 1.81e-19
+C937 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_1/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 2.72e-19
+C938 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.020558f
+C939 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.02027f
+C940 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 B0 0.481272f
+C941 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_30_10# CLA4_COMB_Q5_1/CLG_Q5_0/C2B 2.72e-19
+C942 A2 CLA4_COMB_Q5_0/PG4_Q5_0/P2 1.056603f
+C943 CLA4_COMB_Q5_1/PG4_Q5_0/P2 A7 0.009991f
+C944 C4 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.020558f
+C945 S5 gnd 0.107434f
+C946 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT2 0.193626f
+C947 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.366639f
+C948 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 gnd 0.050436f
+C949 A2 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.009703f
+C950 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 A4 0.009991f
+C951 B4 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.009299f
+C952 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# 0.003401f
+C953 S2 gnd 0.107434f
+C954 A0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.002875f
+C955 B0 CLA4_COMB_Q5_0/PG4_Q5_0/P0 1.30899f
+C956 CLA4_COMB_Q5_0/CLG_Q5_0/C2 S0 0.009991f
+C957 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0.201267f
+C958 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.698792f
+C959 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.045401f
+C960 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# gnd 0.0026f
+C961 C4 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.02027f
+C962 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.396963f
+C963 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# gnd 0.234317f
+C964 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 gnd 0.053978f
+C965 B2 A3 6.79214f
+C966 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 CLA4_COMB_Q5_1/CLG_Q5_0/C1 0.009991f
+C967 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_4/a_16_66# vdd_inv 6.35e-19
+C968 S7 CLA4_COMB_Q5_1/CLG_Q5_0/C3 1.132769f
+C969 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.009703f
+C970 CLA4_COMB_Q5_0/CLG_Q5_0/G23B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# 0.003401f
+C971 B4 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.009991f
+C972 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.082929f
+C973 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# vdd_inv 3.63e-19
+C974 A3 B3 10.369874f
+C975 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.045401f
+C976 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_0/CLG_Q5_0/C3 0.024458f
+C977 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# gnd 0.00123f
+C978 CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.021304f
+C979 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.39385f
+C980 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 B0 0.811322f
+C981 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.002875f
+C982 A4 B5 0.029109f
+C983 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.657522f
+C984 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# vdd_inv 0.020232f
+C985 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_0/a_16_10# gnd 5.44e-19
+C986 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# gnd 0.0026f
+C987 CLA4_COMB_Q5_1/PG4_Q5_0/P0 C4 1.701026f
+C988 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.050653f
+C989 C8 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.010279f
+C990 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.045401f
+C991 B4 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.019406f
+C992 gnd CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 0.050436f
+C993 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0.201267f
+C994 CLA4_COMB_Q5_0/PG4_Q5_0/P2 S0 0.009991f
+C995 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_30_10# 2.72e-19
+C996 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.010584f
+C997 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.019694f
+C998 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.02027f
+C999 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/GN2 0.003401f
+C1000 CIN CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0.200737f
+C1001 CLA4_COMB_Q5_1/PG4_Q5_0/P0 vdd_inv 0.220683f
+C1002 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.009991f
+C1003 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.009299f
+C1004 B4 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 0.811322f
+C1005 B2 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.009991f
+C1006 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/CLG_Q5_0/C2 1.836907f
+C1007 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# S4 1.81e-19
+C1008 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.019694f
+C1009 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# vdd_inv 0.18593f
+C1010 CLA4_COMB_Q5_0/PG4_Q5_0/G2 B3 0.010279f
+C1011 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.00954f
+C1012 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/P2 0.019982f
+C1013 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/G23B 0.750397f
+C1014 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.621165f
+C1015 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# gnd 0.0026f
+C1016 CLA4_COMB_Q5_1/PG4_Q5_0/P3 A7 1.056603f
+C1017 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B 0.732198f
+C1018 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.010279f
+C1019 CIN CLA4_COMB_Q5_0/CLG_Q5_0/C1 0.010279f
+C1020 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 gnd 0.053978f
+C1021 B2 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 0.019694f
+C1022 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.009991f
+C1023 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT3 0.193395f
+C1024 B2 A1 0.009415f
+C1025 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.890606f
+C1026 A6 B7 0.029397f
+C1027 B6 A7 6.79214f
+C1028 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/PG4_Q5_0/P1 0.019982f
+C1029 B3 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 0.48156f
+C1030 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 0.009991f
+C1031 CLA4_COMB_Q5_1/PG4_Q5_0/NOR2_15_60_Q5_1/a_16_66# vdd_inv 6.35e-19
+C1032 CLA4_COMB_Q5_0/PG4_Q5_0/P0 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.02027f
+C1033 B1 A3 0.009703f
+C1034 A1 B3 0.009415f
+C1035 CLA4_COMB_Q5_0/CLG_Q5_0/C0B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# 0.011526f
+C1036 A0 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0.029313f
+C1037 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.255049f
+C1038 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 A3 0.303954f
+C1039 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.02027f
+C1040 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_52_111# 3.63e-19
+C1041 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# gnd 0.0026f
+C1042 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.045401f
+C1043 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.024458f
+C1044 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_2/a_16_10# gnd 5.44e-19
+C1045 CIN CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.02027f
+C1046 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.023667f
+C1047 C4 S4 0.975528f
+C1048 CLA4_COMB_Q5_0/PG4_Q5_0/G3 vdd_inv 0.39385f
+C1049 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0.0026f
+C1050 B5 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0.009299f
+C1051 A0 vdd_inv 0.328723f
+C1052 B1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.200737f
+C1053 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.019982f
+C1054 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 A3 0.363984f
+C1055 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/CLG_Q5_0/C0B 0.031578f
+C1056 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_30_10# gnd 4.08e-19
+C1057 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# S2 0.021304f
+C1058 CIN CLA4_COMB_Q5_0/CLG_Q5_0/C2 0.010567f
+C1059 B2 CLA4_COMB_Q5_0/PG4_Q5_0/P2 1.35075f
+C1060 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# 1.81e-19
+C1061 CLA4_COMB_Q5_1/PG4_Q5_0/P1 B5 1.32987f
+C1062 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 gnd 0.050436f
+C1063 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 A7 0.363984f
+C1064 CLA4_COMB_Q5_0/PG4_Q5_0/P2 B3 0.009703f
+C1065 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.366639f
+C1066 S4 vdd_inv 0.141482f
+C1067 CLA4_COMB_Q5_0/PG4_Q5_0/P1 A0 0.009991f
+C1068 B2 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.009703f
+C1069 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 B7 0.010279f
+C1070 B6 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.009991f
+C1071 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# B4 0.200737f
+C1072 CLA4_COMB_Q5_0/PG4_Q5_0/G1 B3 0.009991f
+C1073 B0 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.009991f
+C1074 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# gnd 0.082929f
+C1075 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# 1.81e-19
+C1076 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# S1 0.021304f
+C1077 A4 A7 0.029973f
+C1078 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.18593f
+C1079 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# gnd 0.234317f
+C1080 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.009703f
+C1081 S1 C4 0.010567f
+C1082 CLA4_COMB_Q5_1/PG4_Q5_0/P0 C8 0.010279f
+C1083 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.201267f
+C1084 S6 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.255049f
+C1085 INV_10_20_Q5_1/a_6_10# gnd 0.01121f
+C1086 CLA4_COMB_Q5_0/PG4_Q5_0/P3 A0 0.009991f
+C1087 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 1.10518f
+C1088 B7 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.010279f
+C1089 B6 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.019694f
+C1090 S7 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT3 0.578113f
+C1091 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.019982f
+C1092 A5 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.002875f
+C1093 CLA4_COMB_Q5_1/CLG_Q5_0/G23B CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.02152f
+C1094 B1 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 0.741613f
+C1095 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 vdd_inv 0.216336f
+C1096 CLA4_COMB_Q5_0/PG4_Q5_0/P0 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.02027f
+C1097 A1 B1 8.197865f
+C1098 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 CLA4_COMB_Q5_0/PG4_Q5_0/G3 5.08401f
+C1099 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# gnd 0.00123f
+C1100 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# S2 0.100506f
+C1101 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 B0 0.481272f
+C1102 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 A0 0.303954f
+C1103 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_2/a_16_66# 6.35e-19
+C1104 CIN CLA4_COMB_Q5_0/PG4_Q5_0/P2 0.009991f
+C1105 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/P0 0.100506f
+C1106 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.021304f
+C1107 CLA4_COMB_Q5_1/PG4_Q5_0/NAND2_30_30_Q5_4/a_16_10# gnd 5.44e-19
+C1108 S1 vdd_inv 0.141482f
+C1109 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 B6 0.010279f
+C1110 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# gnd 0.082929f
+C1111 A2 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.051229f
+C1112 CIN CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.020846f
+C1113 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.019982f
+C1114 A2 A0 0.039965f
+C1115 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0.045401f
+C1116 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# C4 0.200737f
+C1117 CLA4_COMB_Q5_1/PG4_Q5_0/P0 B7 0.009703f
+C1118 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.019982f
+C1119 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 CLA4_COMB_Q5_0/PG4_Q5_0/P0 6.73004f
+C1120 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_30_10# CLA4_COMB_Q5_0/CLG_Q5_0/G23B 2.72e-19
+C1121 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.201267f
+C1122 CLA4_COMB_Q5_0/PG4_Q5_0/P1 S1 1.0469f
+C1123 A4 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.009991f
+C1124 vdd_inv A5 0.328723f
+C1125 vdd_inv CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_101# 8.16e-19
+C1126 B4 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 0.009991f
+C1127 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.02027f
+C1128 CLA4_COMB_Q5_0/PG4_Q5_0/P2 B1 0.009703f
+C1129 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.366639f
+C1130 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.010279f
+C1131 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# vdd_inv 0.18593f
+C1132 B4 A6 0.039676f
+C1133 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.201267f
+C1134 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.051229f
+C1135 B0 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.009991f
+C1136 CLA4_COMB_Q5_0/PG4_Q5_0/G1 B1 0.009703f
+C1137 S1 CLA4_COMB_Q5_0/PG4_Q5_0/P3 0.010279f
+C1138 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/PG4_Q5_0/P2 0.019694f
+C1139 CLA4_COMB_Q5_0/CLG_Q5_0/C2B gnd 0.131504f
+C1140 A4 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.019982f
+C1141 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# 3.63e-19
+C1142 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 0.009991f
+C1143 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_111# CLA4_COMB_Q5_1/PG4_Q5_0/P0 1.81e-19
+C1144 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.045401f
+C1145 C4 CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.020846f
+C1146 CLA4_COMB_Q5_1/PG4_Q5_0/P2 A6 1.056603f
+C1147 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# vdd_inv 0.020232f
+C1148 C8 S4 0.010279f
+C1149 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 CLA4_COMB_Q5_1/CLG_Q5_0/C3 1.10518f
+C1150 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT1 vdd_inv 0.193626f
+C1151 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.023667f
+C1152 A2 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.373975f
+C1153 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.00954f
+C1154 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 A4 0.373975f
+C1155 S3 gnd 0.107434f
+C1156 CLA4_COMB_Q5_1/PG4_Q5_0/P1 A7 0.009703f
+C1157 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 A6 0.303954f
+C1158 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/G1 0.39385f
+C1159 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 0.890606f
+C1160 S4 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# 1.81e-19
+C1161 A7 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.009991f
+C1162 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/CLG_Q5_0/C1 1.816027f
+C1163 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# 0.011526f
+C1164 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 C4 0.02027f
+C1165 B4 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.009991f
+C1166 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.082929f
+C1167 A5 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.029313f
+C1168 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.255049f
+C1169 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/CLG_Q5_0/C3 0.009991f
+C1170 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.039802f
+C1171 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# 0.049796f
+C1172 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# gnd 0.00123f
+C1173 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.009991f
+C1174 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.185714f
+C1175 CLA4_COMB_Q5_1/CLG_Q5_0/NAND2_30_30_Q5_0/a_16_10# CLA4_COMB_Q5_1/CLG_Q5_0/PC23B 2.72e-19
+C1176 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 A0 0.009991f
+C1177 CLA4_COMB_Q5_1/PG4_Q5_0/P2 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.019982f
+C1178 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.002875f
+C1179 C4 gnd 0.11f
+C1180 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# gnd 0.0026f
+C1181 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT0 vdd_inv 0.193626f
+C1182 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.029313f
+C1183 C4 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0.024458f
+C1184 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.023667f
+C1185 B4 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.009991f
+C1186 B6 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.200737f
+C1187 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 vdd_inv 0.264738f
+C1188 CLA4_COMB_Q5_0/PG4_Q5_0/P0 A3 0.009991f
+C1189 CLA4_COMB_Q5_0/CLG_Q5_0/C2B CLA4_COMB_Q5_0/CLG_Q5_0/G23B 0.750397f
+C1190 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_0/CLG_Q5_0/C3 0.011005f
+C1191 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.010279f
+C1192 CLA4_COMB_Q5_0/CLG_Q5_0/C3 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.009991f
+C1193 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.255049f
+C1194 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# vdd_inv 3.63e-19
+C1195 CLA4_COMB_Q5_1/CLG_Q5_0/C3 CLA4_COMB_Q5_1/PG4_Q5_0/P3 1.858075f
+C1196 S6 CLA4_COMB_Q5_1/CLG_Q5_0/C2 1.111889f
+C1197 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0.185714f
+C1198 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.010279f
+C1199 CLA4_COMB_Q5_0/PG4_Q5_0/NAND2_30_30_Q5_1/a_16_10# gnd 5.44e-19
+C1200 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0.002588f
+C1201 CLA4_COMB_Q5_1/PG4_Q5_0/G2 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.02027f
+C1202 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.010584f
+C1203 B7 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.011005f
+C1204 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/CLG_Q5_0/C1 0.010279f
+C1205 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# vdd_inv 3.63e-19
+C1206 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.019982f
+C1207 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 10.3195f
+C1208 CLA4_COMB_Q5_1/PG4_Q5_0/P0 B4 1.30899f
+C1209 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/CLG_Q5_0/C3 10.756299f
+C1210 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.303954f
+C1211 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# C4 0.465195f
+C1212 CLA4_COMB_Q5_0/PG4_Q5_0/P1 gnd 0.108483f
+C1213 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.02027f
+C1214 CLA4_COMB_Q5_1/PG4_Q5_0/P3 A6 0.009703f
+C1215 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.02027f
+C1216 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# A4 0.023667f
+C1217 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 B6 0.010279f
+C1218 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/P2 0.009991f
+C1219 B2 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.009991f
+C1220 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.009991f
+C1221 B2 A0 0.038812f
+C1222 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0.493073f
+C1223 B5 A7 0.009703f
+C1224 A5 B7 0.009415f
+C1225 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.082929f
+C1226 A6 B6 16.08984f
+C1227 B3 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.010279f
+C1228 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/P1 0.019982f
+C1229 A0 B3 0.029109f
+C1230 B0 A3 0.029685f
+C1231 CLA4_COMB_Q5_0/PG4_Q5_0/P3 gnd 0.108483f
+C1232 CLA4_COMB_Q5_1/CLG_Q5_0/C2 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.009703f
+C1233 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.02027f
+C1234 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# vdd_inv 0.020232f
+C1235 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.019982f
+C1236 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 6.73004f
+C1237 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# 1.81e-19
+C1238 CLA4_COMB_Q5_0/CLG_Q5_0/G23B C4 0.53572f
+C1239 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# 3.63e-19
+C1240 S6 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0.021304f
+C1241 S4 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0.255049f
+C1242 CLA4_COMB_Q5_1/CLG_Q5_0/G23B CLA4_COMB_Q5_1/PG4_Q5_0/PC3 0.328389f
+C1243 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.009991f
+C1244 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.255049f
+C1245 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 gnd 0.052544f
+C1246 C4 S5 0.010279f
+C1247 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# vdd_inv 0.185714f
+C1248 gnd CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.0026f
+C1249 CLA4_COMB_Q5_0/PG4_Q5_0/NOR2_15_60_Q5_1/a_16_66# vdd_inv 6.35e-19
+C1250 CLA4_COMB_Q5_0/PG4_Q5_0/P0 A1 0.010279f
+C1251 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/CLG_Q5_0/C3 0.010279f
+C1252 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.019982f
+C1253 A2 gnd 0.071571f
+C1254 CLA4_COMB_Q5_1/PG4_Q5_0/P3 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 12.7378f
+C1255 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 0.621165f
+C1256 S2 C4 0.010567f
+C1257 S7 gnd 0.107434f
+C1258 CLA4_COMB_Q5_0/CLG_Q5_0/G23B vdd_inv 0.291069f
+C1259 CIN CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.02027f
+C1260 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.010279f
+C1261 S5 vdd_inv 0.141482f
+C1262 B2 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.853892f
+C1263 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0.043428f
+C1264 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 B6 0.009991f
+C1265 CLA4_COMB_Q5_1/PG4_Q5_0/G1 B7 0.009991f
+C1266 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# vdd_inv 3.63e-19
+C1267 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.366639f
+C1268 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 5.61011f
+C1269 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 A4 0.009991f
+C1270 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 vdd_inv 0.178622f
+C1271 B0 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0.009991f
+C1272 S3 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# 1.81e-19
+C1273 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_0/CLG_Q5_0/C1 0.024458f
+C1274 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# S0 0.255049f
+C1275 A4 A6 0.039965f
+C1276 C8 gnd 0.079803f
+C1277 S2 vdd_inv 0.141482f
+C1278 CLA4_COMB_Q5_0/PG4_Q5_0/P3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.100506f
+C1279 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# vdd_inv 0.185714f
+C1280 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.200737f
+C1281 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0.009991f
+C1282 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_111# 1.81e-19
+C1283 B6 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.009991f
+C1284 B5 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0.741613f
+C1285 A7 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0.023667f
+C1286 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# B7 0.024458f
+C1287 CLA4_COMB_Q5_1/PG4_Q5_0/P2 S4 0.009991f
+C1288 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 vdd_inv 0.152312f
+C1289 B0 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 0.019406f
+C1290 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0.010279f
+C1291 A0 B1 0.029109f
+C1292 B0 A1 4.82921f
+C1293 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# gnd 0.0026f
+C1294 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0.621165f
+C1295 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 A0 0.019982f
+C1296 CLA4_COMB_Q5_1/PG4_Q5_0/P0 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.009991f
+C1297 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/C1 0.02152f
+C1298 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# gnd 0.082929f
+C1299 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# vdd_inv 0.18593f
+C1300 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B gnd 0.053084f
+C1301 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/CLG_Q5_0/C0B 0.031578f
+C1302 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0.366639f
+C1303 CIN CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0.020846f
+C1304 CLA4_COMB_Q5_0/PG4_Q5_0/P2 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0.019982f
+C1305 gnd B7 0.041775f
+C1306 CLA4_COMB_Q5_1/CLG_Q5_0/G23B CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.540799f
+C1307 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# vdd_inv 0.185714f
+C1308 A3 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.009991f
+C1309 CLA4_COMB_Q5_1/PG4_Q5_0/P0 B6 0.009703f
+C1310 CLA4_COMB_Q5_0/PG4_Q5_0/P3 S2 0.010567f
+C1311 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# CLA4_COMB_Q5_1/CLG_Q5_0/G23B 0.049796f
+C1312 S0 gnd 0.107434f
+C1313 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 0.178622f
+C1314 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.020558f
+C1315 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 A0 0.019982f
+C1316 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.00954f
+C1317 A4 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0.009991f
+C1318 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_111# vdd_inv 3.63e-19
+C1319 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_52_111# vdd_inv 3.63e-19
+C1320 CLA4_COMB_Q5_0/CLG_Q5_0/C1 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.009991f
+C1321 S6 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.010567f
+C1322 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_52_111# 3.63e-19
+C1323 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.200737f
+C1324 CLA4_COMB_Q5_0/PG4_Q5_0/P2 B0 0.009703f
+C1325 CLA4_COMB_Q5_0/PG4_Q5_0/P1 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.100506f
+C1326 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 gnd 0.217886f
+C1327 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# CLA4_COMB_Q5_1/PG4_Q5_0/GN2 0.003401f
+C1328 B4 A5 4.82921f
+C1329 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/PG4_Q5_0/G2 0.009703f
+C1330 B0 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0.009703f
+C1331 A4 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0.009991f
+C1332 vdd_inv CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_111# 3.63e-19
+C1333 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0.045401f
+C1334 CLA4_COMB_Q5_1/PG4_Q5_0/P2 A5 0.009703f
+C1335 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# gnd 0.082929f
+C1336 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# vdd_inv 0.185714f
+C1337 CLA4_COMB_Q5_1/CLG_Q5_0/C2 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0.011005f
+C1338 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0.201267f
+C1339 S5 C8 0.010279f
+C1340 CLA4_COMB_Q5_1/PG4_Q5_0/P1 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.010279f
+C1341 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 vdd_inv 0.152312f
+C1342 CLA4_COMB_Q5_0/PG4_Q5_0/G2 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.02027f
+C1343 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.010584f
+C1344 B3 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0.011005f
+C1345 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/PG4_Q5_0/P1 0.019694f
+C1346 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# gnd 0.082929f
+C1347 S3 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0.657522f
+C1348 CLA4_COMB_Q5_1/CLG_Q5_0/C3 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.009991f
+C1349 CLA4_COMB_Q5_1/PG4_Q5_0/P1 A6 0.009991f
+C1350 CLA4_COMB_Q5_1/CLG_Q5_0/C2B CLA4_COMB_Q5_1/CLG_Q5_0/C2 0.714154f
+C1351 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 11.512347f
+C1352 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# gnd 0.082929f
+C1353 CLA4_COMB_Q5_1/PG4_Q5_0/P0 A4 1.056891f
+C1354 CLA4_COMB_Q5_0/CLG_Q5_0/C2 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0.009703f
+C1355 S4 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0.010279f
+C1356 S6 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT2 0.578113f
+C1357 vdd_inv CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0.185714f
+C1358 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# CLA4_COMB_Q5_1/CLG_Q5_0/C3 0.011005f
+C1359 CLA4_COMB_Q5_1/CLG_Q5_0/C1 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0.024458f
+C1360 CLA4_COMB_Q5_1/PG4_Q5_0/G2 A7 0.009991f
+C1361 A6 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0.051229f
+C1362 INV_10_20_Q5_1/a_6_10# 0 1.07038f $ **FLOATING
+C1363 INV_10_20_Q5_0/a_6_10# 0 1.07038f $ **FLOATING
+C1364 CLA4_COMB_Q5_1/PG4_Q5_0/n_G1 0 4.000845f $ **FLOATING
+C1365 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC1 0 2.205312f $ **FLOATING
+C1366 CLA4_COMB_Q5_1/PG4_Q5_0/G3 0 11.269529f $ **FLOATING
+C1367 CLA4_COMB_Q5_1/PG4_Q5_0/PC2 0 12.820435f $ **FLOATING
+C1368 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0 0.370721f $ **FLOATING
+C1369 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0 0.206086f $ **FLOATING
+C1370 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0 1.72801f $ **FLOATING
+C1371 B7 0 7.787645f $ **FLOATING
+C1372 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0 2.10553f $ **FLOATING
+C1373 A7 0 9.626897f $ **FLOATING
+C1374 CLA4_COMB_Q5_1/PG4_Q5_0/G2 0 10.766711f $ **FLOATING
+C1375 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0 0.370721f $ **FLOATING
+C1376 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0 0.206086f $ **FLOATING
+C1377 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0 1.72801f $ **FLOATING
+C1378 B6 0 9.631251f $ **FLOATING
+C1379 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0 2.10553f $ **FLOATING
+C1380 A6 0 12.871238f $ **FLOATING
+C1381 CLA4_COMB_Q5_1/PG4_Q5_0/PC1 0 14.369059f $ **FLOATING
+C1382 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0 0.370721f $ **FLOATING
+C1383 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0 0.206086f $ **FLOATING
+C1384 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0 1.72801f $ **FLOATING
+C1385 B5 0 6.280801f $ **FLOATING
+C1386 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0 2.10553f $ **FLOATING
+C1387 A5 0 8.274932f $ **FLOATING
+C1388 CLA4_COMB_Q5_1/PG4_Q5_0/G1 0 13.798288f $ **FLOATING
+C1389 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0 0.370721f $ **FLOATING
+C1390 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0 0.206086f $ **FLOATING
+C1391 CLA4_COMB_Q5_1/PG4_Q5_0/P0 0 18.872002f $ **FLOATING
+C1392 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0 1.72801f $ **FLOATING
+C1393 B4 0 8.280987f $ **FLOATING
+C1394 CLA4_COMB_Q5_1/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0 2.10553f $ **FLOATING
+C1395 A4 0 10.263372f $ **FLOATING
+C1396 vdd_inv 0 0.487966p $ **FLOATING
+C1397 CLA4_COMB_Q5_1/PG4_Q5_0/PCN2 0 15.060034f $ **FLOATING
+C1398 CLA4_COMB_Q5_1/PG4_Q5_0/GN2 0 9.416327f $ **FLOATING
+C1399 CLA4_COMB_Q5_1/PG4_Q5_0/PCN0 0 14.055729f $ **FLOATING
+C1400 CLA4_COMB_Q5_1/PG4_Q5_0/GN0 0 7.539029f $ **FLOATING
+C1401 CLA4_COMB_Q5_1/PG4_Q5_0/n_G3 0 3.163165f $ **FLOATING
+C1402 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC3 0 2.747736f $ **FLOATING
+C1403 CLA4_COMB_Q5_1/PG4_Q5_0/n_PC2 0 2.747736f $ **FLOATING
+C1404 CLA4_COMB_Q5_1/PG4_Q5_0/n_G2 0 3.157781f $ **FLOATING
+C1405 CLA4_COMB_Q5_1/CLG_Q5_0/PC23B 0 3.38705f $ **FLOATING
+C1406 CLA4_COMB_Q5_1/PG4_Q5_0/PC3 0 13.45464f $ **FLOATING
+C1407 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# 0 0.172025f $ **FLOATING
+C1408 C8 0 26.456818f $ **FLOATING
+C1409 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# 0 0.172025f $ **FLOATING
+C1410 CLA4_COMB_Q5_1/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# 0 0.172025f $ **FLOATING
+C1411 CLA4_COMB_Q5_1/CLG_Q5_0/C1 0 10.182998f $ **FLOATING
+C1412 CLA4_COMB_Q5_1/CLG_Q5_0/C0B 0 1.791412f $ **FLOATING
+C1413 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# 0 0.436522f $ **FLOATING
+C1414 CLA4_COMB_Q5_1/CLG_Q5_0/G23B 0 3.529766f $ **FLOATING
+C1415 CLA4_COMB_Q5_1/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# 0 0.436522f $ **FLOATING
+C1416 CLA4_COMB_Q5_1/CLG_Q5_0/C2B 0 5.438566f $ **FLOATING
+C1417 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT3 0 1.104687f $ **FLOATING
+C1418 S7 0 11.660044f $ **FLOATING
+C1419 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT2 0 1.104441f $ **FLOATING
+C1420 S6 0 9.688546f $ **FLOATING
+C1421 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT1 0 1.104441f $ **FLOATING
+C1422 S5 0 9.576447f $ **FLOATING
+C1423 CLA4_COMB_Q5_1/SUM4_Q5_0/LOUT0 0 1.104441f $ **FLOATING
+C1424 S4 0 9.738027f $ **FLOATING
+C1425 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0 0.370721f $ **FLOATING
+C1426 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0 0.206086f $ **FLOATING
+C1427 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0 1.72801f $ **FLOATING
+C1428 CLA4_COMB_Q5_1/CLG_Q5_0/C3 0 9.565434f $ **FLOATING
+C1429 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0 2.10553f $ **FLOATING
+C1430 CLA4_COMB_Q5_1/PG4_Q5_0/P3 0 18.665426f $ **FLOATING
+C1431 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0 0.370721f $ **FLOATING
+C1432 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0 0.206086f $ **FLOATING
+C1433 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0 1.72801f $ **FLOATING
+C1434 CLA4_COMB_Q5_1/CLG_Q5_0/C2 0 8.755754f $ **FLOATING
+C1435 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0 2.10553f $ **FLOATING
+C1436 CLA4_COMB_Q5_1/PG4_Q5_0/P2 0 17.131021f $ **FLOATING
+C1437 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0 0.370721f $ **FLOATING
+C1438 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0 0.206086f $ **FLOATING
+C1439 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0 1.72801f $ **FLOATING
+C1440 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0 2.10553f $ **FLOATING
+C1441 CLA4_COMB_Q5_1/PG4_Q5_0/P1 0 16.615496f $ **FLOATING
+C1442 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0 0.370721f $ **FLOATING
+C1443 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0 0.206086f $ **FLOATING
+C1444 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0 1.72801f $ **FLOATING
+C1445 C4 0 55.736862f $ **FLOATING
+C1446 CLA4_COMB_Q5_1/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0 2.10553f $ **FLOATING
+C1447 CLA4_COMB_Q5_0/PG4_Q5_0/n_G1 0 4.000845f $ **FLOATING
+C1448 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC1 0 2.205312f $ **FLOATING
+C1449 CLA4_COMB_Q5_0/PG4_Q5_0/G3 0 11.269529f $ **FLOATING
+C1450 CLA4_COMB_Q5_0/PG4_Q5_0/PC2 0 12.820435f $ **FLOATING
+C1451 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0 0.370721f $ **FLOATING
+C1452 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0 0.206086f $ **FLOATING
+C1453 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0 1.72801f $ **FLOATING
+C1454 B3 0 7.572575f $ **FLOATING
+C1455 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0 2.10553f $ **FLOATING
+C1456 A3 0 9.385267f $ **FLOATING
+C1457 CLA4_COMB_Q5_0/PG4_Q5_0/G2 0 10.766711f $ **FLOATING
+C1458 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0 0.370721f $ **FLOATING
+C1459 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0 0.206086f $ **FLOATING
+C1460 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0 1.72801f $ **FLOATING
+C1461 B2 0 9.389622f $ **FLOATING
+C1462 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0 2.10553f $ **FLOATING
+C1463 A2 0 12.629608f $ **FLOATING
+C1464 CLA4_COMB_Q5_0/PG4_Q5_0/PC1 0 14.369059f $ **FLOATING
+C1465 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0 0.370721f $ **FLOATING
+C1466 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0 0.206086f $ **FLOATING
+C1467 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0 1.72801f $ **FLOATING
+C1468 B1 0 6.039171f $ **FLOATING
+C1469 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0 2.10553f $ **FLOATING
+C1470 A1 0 8.033302f $ **FLOATING
+C1471 CLA4_COMB_Q5_0/PG4_Q5_0/G1 0 13.798288f $ **FLOATING
+C1472 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0 0.370721f $ **FLOATING
+C1473 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0 0.206086f $ **FLOATING
+C1474 CLA4_COMB_Q5_0/PG4_Q5_0/P0 0 18.872002f $ **FLOATING
+C1475 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0 1.72801f $ **FLOATING
+C1476 B0 0 8.039357f $ **FLOATING
+C1477 CLA4_COMB_Q5_0/PG4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0 2.10553f $ **FLOATING
+C1478 A0 0 10.021743f $ **FLOATING
+C1479 CLA4_COMB_Q5_0/PG4_Q5_0/PCN2 0 15.060034f $ **FLOATING
+C1480 CLA4_COMB_Q5_0/PG4_Q5_0/GN2 0 9.416327f $ **FLOATING
+C1481 CLA4_COMB_Q5_0/PG4_Q5_0/PCN0 0 14.055729f $ **FLOATING
+C1482 CLA4_COMB_Q5_0/PG4_Q5_0/GN0 0 7.539029f $ **FLOATING
+C1483 CLA4_COMB_Q5_0/PG4_Q5_0/n_G3 0 3.163165f $ **FLOATING
+C1484 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC3 0 2.747736f $ **FLOATING
+C1485 CLA4_COMB_Q5_0/PG4_Q5_0/n_PC2 0 2.747736f $ **FLOATING
+C1486 CLA4_COMB_Q5_0/PG4_Q5_0/n_G2 0 3.157781f $ **FLOATING
+C1487 CLA4_COMB_Q5_0/CLG_Q5_0/PC23B 0 3.38705f $ **FLOATING
+C1488 CLA4_COMB_Q5_0/PG4_Q5_0/PC3 0 13.45464f $ **FLOATING
+C1489 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_2/a_16_10# 0 0.172025f $ **FLOATING
+C1490 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_1/a_16_10# 0 0.172025f $ **FLOATING
+C1491 CLA4_COMB_Q5_0/CLG_Q5_0/OAI21_30_30_80_40_Q5_0/a_16_10# 0 0.172025f $ **FLOATING
+C1492 CLA4_COMB_Q5_0/CLG_Q5_0/C1 0 10.182998f $ **FLOATING
+C1493 CLA4_COMB_Q5_0/CLG_Q5_0/C0B 0 1.791412f $ **FLOATING
+C1494 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_1/a_16_101# 0 0.436522f $ **FLOATING
+C1495 CLA4_COMB_Q5_0/CLG_Q5_0/G23B 0 3.529766f $ **FLOATING
+C1496 CLA4_COMB_Q5_0/CLG_Q5_0/AOI21_30_15_60_Q5_0/a_16_101# 0 0.436522f $ **FLOATING
+C1497 CLA4_COMB_Q5_0/CLG_Q5_0/C2B 0 5.438566f $ **FLOATING
+C1498 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT3 0 1.104687f $ **FLOATING
+C1499 S3 0 11.216334f $ **FLOATING
+C1500 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT2 0 1.104441f $ **FLOATING
+C1501 S2 0 9.244837f $ **FLOATING
+C1502 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT1 0 1.104441f $ **FLOATING
+C1503 S1 0 9.132736f $ **FLOATING
+C1504 CLA4_COMB_Q5_0/SUM4_Q5_0/LOUT0 0 1.104441f $ **FLOATING
+C1505 S0 0 9.294317f $ **FLOATING
+C1506 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_28_10# 0 0.370721f $ **FLOATING
+C1507 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_16_10# 0 0.206086f $ **FLOATING
+C1508 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_71_88# 0 1.72801f $ **FLOATING
+C1509 CLA4_COMB_Q5_0/CLG_Q5_0/C3 0 9.565434f $ **FLOATING
+C1510 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_3/a_35_98# 0 2.10553f $ **FLOATING
+C1511 CLA4_COMB_Q5_0/PG4_Q5_0/P3 0 18.665426f $ **FLOATING
+C1512 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_28_10# 0 0.370721f $ **FLOATING
+C1513 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_16_10# 0 0.206086f $ **FLOATING
+C1514 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_71_88# 0 1.72801f $ **FLOATING
+C1515 CLA4_COMB_Q5_0/CLG_Q5_0/C2 0 8.755754f $ **FLOATING
+C1516 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_2/a_35_98# 0 2.10553f $ **FLOATING
+C1517 CLA4_COMB_Q5_0/PG4_Q5_0/P2 0 17.131021f $ **FLOATING
+C1518 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_28_10# 0 0.370721f $ **FLOATING
+C1519 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_16_10# 0 0.206086f $ **FLOATING
+C1520 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_71_88# 0 1.72801f $ **FLOATING
+C1521 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_1/a_35_98# 0 2.10553f $ **FLOATING
+C1522 CLA4_COMB_Q5_0/PG4_Q5_0/P1 0 16.615496f $ **FLOATING
+C1523 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_28_10# 0 0.370721f $ **FLOATING
+C1524 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_16_10# 0 0.206086f $ **FLOATING
+C1525 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_71_88# 0 1.72801f $ **FLOATING
+C1526 CIN 0 14.104873f $ **FLOATING
+C1527 CLA4_COMB_Q5_0/SUM4_Q5_0/XOR2_20_40_10_20_Q5_0/a_35_98# 0 2.10553f $ **FLOATING

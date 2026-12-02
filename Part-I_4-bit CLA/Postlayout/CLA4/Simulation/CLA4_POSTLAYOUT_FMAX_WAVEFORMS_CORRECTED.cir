@@ -1,0 +1,162 @@
+cp_cla4_registered_V3_POSTLAYOUT_extracted
+* ============================================================================
+* POST-LAYOUT waveform testbench using the MAGIC-extracted netlist
+* (cla4_pex_flat.spice = CLA4_TOP_V6 flat, with parasitic C).
+* The extracted netlist and node names are retained; this deck applies
+* the exhaustive critical A/B operands, toggling C0, and the updated fmax clock.
+* Run from the folder containing TSMC_180nm.txt and cla4_pex_flat.spice.
+* ============================================================================
+.include TSMC_180nm.txt
+
+VDD  vdd gnd 1.8V
+VX   vdd vdd_inv 0V
+
+* ---------------------------------------------------------------------------
+* Dedicated Part-I maximum-frequency waveform run: POSTLAYOUT
+* conservative hold = 0 ps; A=1100, B=1111; C0 toggles at each CLK rising crossing; measurement uses the second falling edge after A/B settle.
+* CLK and C0 50% crossings begin at 1.050 ns; fixed critical A/B operands are captured by the input DFFs.
+* ---------------------------------------------------------------------------
+.param TCLK=684.702p
+VCLK CLK gnd PULSE(0 1.8 1n 100p 100p {TCLK/2-100p} {TCLK})
+VC0  C0  gnd PULSE(1.8 0 1n 100p 100p {TCLK-100p} {2*TCLK})
+
+VA0 A0 gnd DC 0
+VA1 A1 gnd DC 0
+VA2 A2 gnd DC 1.8
+VA3 A3 gnd DC 1.8
+VB0 B0 gnd DC 1.8
+VB1 B1 gnd DC 1.8
+VB2 B2 gnd DC 1.8
+VB3 B3 gnd DC 1.8
+* ---------------- Extracted layout (replaces all X... instance lines) ----------------
+.include cla4_pex_flat.spice
+
+* ---------------- Functional verification ----------------
+* Each output is averaged over the stable interval after its capture edge.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* ---------------- C0 direct-path delay measurements ----------------
+
+
+
+* ---------------- B0 combinational-path measurements ----------------
+
+
+
+* ---------------- Power and glitch metrics retained from original circuit ----------------
+
+
+
+* =====================================================
+* Registered input-to-output paths.
+* Delay is measured from the 0.9 V rising clock crossing to LOUT.
+* The clock crossing occurs at x.05 ns for the selected x ns edge.
+* =====================================================
+
+* ---------------- B0 rising and falling ----------------
+
+
+
+
+
+* ---------------- A0 falling and rising ----------------
+
+
+
+* ---------------- A1 falling and rising ----------------
+
+
+
+* ---------------- B1 falling and rising ----------------
+
+
+
+* ---------------- B2 rising and falling ----------------
+
+
+
+* ---------------- B3 rising and falling ----------------
+
+
+
+* ---------------- A2 falling and rising ----------------
+* A=1100, B=0100, C0=0.
+
+
+
+* ---------------- A3 falling and rising ----------------
+* A=1111, B=0111, C0=0.
+
+
+
+* V3 timing decomposition of the B0-rising path (the V2 critical path).
+* B0 rises at 261.1 ns; the input register captures it at the 270.05 ns clock edge.
+
+* C0-rising path decomposition. This checks the other independent carry input.
+
+
+* Critical vector cross-check: first C0 falling edge initializes the registered operands;
+* measure the next C0 falling edge, with A/B already stable.
+.save v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(C0) v(CLK)
++ v(QA0) v(QA1) v(QA2) v(QA3) v(QB0) v(QB1) v(QB2) v(QB3)
++ v(P0) v(P1) v(P2) v(P3) v(G1) v(G2) v(G3) v(PC1) v(PC2) v(PC3)
++ v(PCN0) v(PCN2) v(GN0) v(GN2) v(C0B) v(C1) v(C2B) v(C2) v(C3) v(PC23B) v(G23B) v(C4)
++ v(S0) v(S1) v(S2) v(S3)
++ v(QS0) v(QS1) v(QS2) v(QS3) v(QC4) i(VX)
++ v(LOUT0) v(LOUT1) v(LOUT2) v(LOUT3) v(LOUT4)
+
+* Run one controlled transient, then measure the selected critical transition.
+* This deck is for waveform verification; power was measured separately.
+
+
+.control
+set curplottitle = Aryan_Jhawar-2025102082-PartI-Q10-PostLayout-Fmax
+set hcopydevtype = svg
+set svg_intopts = ( 1600 1000 22 0 1 2 1 )
+set svg_stropts = ( white Arial Arial )
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = magenta
+set color7 = cyan
+set color8 = brown
+set color9 = violet
+set color10 = "#006400"
+set color11 = "#8B0000"
+set color12 = "#000080"
+set color13 = "#FFD700"
+set color14 = "#800080"
+set color15 = "#008B8B"
+tran 1p 9.500n
+meas tran tpd_critical TRIG v(C0) VAL=0.9 FALL=1 TD=2n TARG v(S2) VAL=0.9 FALL=1 TD=2n
+
+* 1) Full-circuit input sequence at the updated maximum clock frequency.
+hardcopy POSTLAYOUT_FMAX_INPUTS.svg v(CLK)+18 v(C0)+16 v(A3)+14 v(A2)+12 v(A1)+10 v(A0)+8 v(B3)+6 v(B2)+4 v(B1)+2 v(B0) title 'POSTLAYOUT_FMAX | clock, C0 and fixed critical operands' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)' xlimit 1n 9.500n
+
+* 2) Registered outputs across several clock cycles.
+hardcopy POSTLAYOUT_FMAX_REGISTERED_OUTPUTS.svg v(QC4)+8 v(QS3)+6 v(QS2)+4 v(QS1)+2 v(QS0) title 'POSTLAYOUT_FMAX | registered CLA outputs at fmax' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)' xlimit 1n 9.500n
+
+* 3) Critical combinational response around the C0 falling transition.
+hardcopy POSTLAYOUT_FMAX_CRITICAL_PATH.svg v(C0)+12 v(S3)+10 v(S2)+8 v(S1)+6 v(S0)+4 v(C4)+2 title 'POSTLAYOUT_FMAX | core output response to C0 falling; worst path S2 (614.702 ps)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)' xlimit 2.32n 3.42n
+
+* 4) Internal carry-lookahead network response for the same transition.
+hardcopy POSTLAYOUT_FMAX_CARRY_CHAIN.svg v(C0)+14 v(C0B)+12 v(C1)+10 v(C2B)+8 v(C2)+6 v(C3)+4 v(C4)+2 v(S2) title 'POSTLAYOUT_FMAX | internal carry chain and slow output' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)' xlimit 2.32n 3.42n
+.endc
+
+.end

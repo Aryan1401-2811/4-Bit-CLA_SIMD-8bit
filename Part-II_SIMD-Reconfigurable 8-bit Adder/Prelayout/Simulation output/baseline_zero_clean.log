@@ -1,0 +1,482 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * ============================================================================
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdd_inv                                    1.8
+clk                                          0
+a0                                           0
+a1                                           0
+a2                                           0
+a3                                           0
+a4                                           0
+a5                                           0
+a6                                           0
+a7                                           0
+b0                                         1.8
+b1                                         1.8
+b2                                         1.8
+b3                                         1.8
+b4                                         1.8
+b5                                         1.8
+b6                                         1.8
+b7                                         1.8
+cin                                          0
+xu.xlow.xda0.clkb                          1.8
+xu.xlow.xda0.xm.x                  2.49557e-09
+xu.xlow.xda0.xm.xb                         1.8
+xu.xlow.xda0.qm                    9.56643e-09
+xu.xlow.xda0.xs.x                  1.33098e-08
+xu.xlow.xda0.xs.xb                         1.8
+xu.xlow.qa0                        1.08142e-08
+xu.xlow.xda1.clkb                          1.8
+xu.xlow.xda1.xm.x                  2.49557e-09
+xu.xlow.xda1.xm.xb                         1.8
+xu.xlow.xda1.qm                    9.56643e-09
+xu.xlow.xda1.xs.x                  1.33098e-08
+xu.xlow.xda1.xs.xb                         1.8
+xu.xlow.qa1                        1.08142e-08
+xu.xlow.xda2.clkb                          1.8
+xu.xlow.xda2.xm.x                  2.49557e-09
+xu.xlow.xda2.xm.xb                         1.8
+xu.xlow.xda2.qm                    9.56643e-09
+xu.xlow.xda2.xs.x                  1.33098e-08
+xu.xlow.xda2.xs.xb                         1.8
+xu.xlow.qa2                        1.08142e-08
+xu.xlow.xda3.clkb                          1.8
+xu.xlow.xda3.xm.x                  2.49557e-09
+xu.xlow.xda3.xm.xb                         1.8
+xu.xlow.xda3.qm                    9.56643e-09
+xu.xlow.xda3.xs.x                  1.33098e-08
+xu.xlow.xda3.xs.xb                         1.8
+xu.xlow.qa3                        1.08142e-08
+xu.xlow.xdb0.clkb                          1.8
+xu.xlow.xdb0.xm.x                          1.8
+xu.xlow.xdb0.xm.xb                 7.07085e-09
+xu.xlow.xdb0.qm                            1.8
+xu.xlow.xdb0.xs.x                  3.86417e-08
+xu.xlow.xdb0.xs.xb                         1.8
+xu.xlow.qb0                        2.34802e-08
+xu.xlow.xdb1.clkb                          1.8
+xu.xlow.xdb1.xm.x                          1.8
+xu.xlow.xdb1.xm.xb                 7.07085e-09
+xu.xlow.xdb1.qm                            1.8
+xu.xlow.xdb1.xs.x                  3.86417e-08
+xu.xlow.xdb1.xs.xb                         1.8
+xu.xlow.qb1                        2.34802e-08
+xu.xlow.xdb2.clkb                          1.8
+xu.xlow.xdb2.xm.x                          1.8
+xu.xlow.xdb2.xm.xb                 7.07085e-09
+xu.xlow.xdb2.qm                            1.8
+xu.xlow.xdb2.xs.x                  3.86417e-08
+xu.xlow.xdb2.xs.xb                         1.8
+xu.xlow.qb2                        2.34802e-08
+xu.xlow.xdb3.clkb                          1.8
+xu.xlow.xdb3.xm.x                          1.8
+xu.xlow.xdb3.xm.xb                 7.07085e-09
+xu.xlow.xdb3.qm                            1.8
+xu.xlow.xdb3.xs.x                  3.86417e-08
+xu.xlow.xdb3.xs.xb                         1.8
+xu.xlow.qb3                        2.34802e-08
+xu.xlow.xpg.xp0.abar                       1.8
+xu.xlow.xpg.xp0.bbar                       1.8
+xu.xlow.xpg.xp0.n1                         1.8
+xu.xlow.p0                         2.51546e-08
+xu.xlow.xpg.xp0.n2                    0.429185
+xu.xlow.xpg.xp0.nmid1              1.25239e-08
+xu.xlow.xpg.xp0.nmid2              1.25773e-08
+xu.xlow.xpg.xp1.abar                       1.8
+xu.xlow.xpg.xp1.bbar                       1.8
+xu.xlow.xpg.xp1.n1                         1.8
+xu.xlow.p1                         2.51546e-08
+xu.xlow.xpg.xp1.n2                    0.429185
+xu.xlow.xpg.xp1.nmid1              1.25239e-08
+xu.xlow.xpg.xp1.nmid2              1.25773e-08
+xu.xlow.xpg.xp2.abar                       1.8
+xu.xlow.xpg.xp2.bbar                       1.8
+xu.xlow.xpg.xp2.n1                         1.8
+xu.xlow.p2                         2.51546e-08
+xu.xlow.xpg.xp2.n2                    0.429185
+xu.xlow.xpg.xp2.nmid1              1.25239e-08
+xu.xlow.xpg.xp2.nmid2              1.25773e-08
+xu.xlow.xpg.xp3.abar                       1.8
+xu.xlow.xpg.xp3.bbar                       1.8
+xu.xlow.xpg.xp3.n1                         1.8
+xu.xlow.p3                         2.51546e-08
+xu.xlow.xpg.xp3.n2                    0.429185
+xu.xlow.xpg.xp3.nmid1              1.25239e-08
+xu.xlow.xpg.xp3.nmid2              1.25773e-08
+xu.xlow.xpg.xg1.n                          1.8
+xu.xlow.xpg.xg1.xn1.nmid             0.0379382
+xu.xlow.g1                          6.5387e-09
+xu.xlow.xpg.xg2.n                          1.8
+xu.xlow.xpg.xg2.xn1.nmid             0.0379382
+xu.xlow.g2                          6.5387e-09
+xu.xlow.xpg.xg3.n                          1.8
+xu.xlow.xpg.xg3.xn1.nmid             0.0379382
+xu.xlow.g3                          6.5387e-09
+xu.xlow.xpg.xpc1.xn1.nmid                  1.8
+xu.xlow.xpg.xpc1.n                         1.8
+xu.xlow.pc1                        6.53871e-09
+xu.xlow.xpg.xpc2.xn1.nmid                  1.8
+xu.xlow.xpg.xpc2.n                         1.8
+xu.xlow.pc2                        6.53871e-09
+xu.xlow.xpg.xpc3.xn1.nmid                  1.8
+xu.xlow.xpg.xpc3.n                         1.8
+xu.xlow.pc3                        6.53871e-09
+xu.xlow.xpg.xpcn0.xn.nmid                  1.8
+xu.xlow.pcn0                               1.8
+xu.xlow.xpg.xpcn2.xn.nmid                  1.8
+xu.xlow.pcn2                               1.8
+xu.xlow.gn0                                1.8
+xu.xlow.xpg.xgn0.xn.nmid             0.0379382
+xu.xlow.gn2                                1.8
+xu.xlow.xpg.xgn2.xn.nmid             0.0379382
+xu.xlow.c0b                                1.8
+xu.xlow.c1                         9.77623e-09
+xu.xlow.xclg.xc1.nmid              6.51749e-09
+xu.xlow.xclg.xc1.npu                     1.756
+xu.xlow.xclg.xc2b.nstack             0.0379382
+xu.xlow.c2b                                1.8
+xu.xlow.xclg.xc2b.npu                      1.8
+xu.xlow.c2                         7.07085e-09
+xu.xlow.c3                         9.77623e-09
+xu.xlow.xclg.xc3.nmid              6.51749e-09
+xu.xlow.xclg.xc3.npu                     1.756
+xu.xlow.pc23b                              1.8
+xu.xlow.xclg.xpc23b.xn.nmid          0.0379382
+xu.xlow.xclg.xg23b.nstack            0.0379382
+xu.xlow.g23b                               1.8
+xu.xlow.xclg.xg23b.npu                     1.8
+c4_0                               9.77623e-09
+xu.xlow.xclg.xc4.nmid              6.51749e-09
+xu.xlow.xclg.xc4.npu                     1.756
+xu.xlow.xsum.xs0.abar                      1.8
+xu.xlow.xsum.xs0.bbar                      1.8
+xu.xlow.xsum.xs0.n1                        1.8
+s0                                 2.51546e-08
+xu.xlow.xsum.xs0.n2                   0.429185
+xu.xlow.xsum.xs0.nmid1             1.25239e-08
+xu.xlow.xsum.xs0.nmid2             1.25773e-08
+xu.xlow.xsum.xs1.abar                      1.8
+xu.xlow.xsum.xs1.bbar                      1.8
+xu.xlow.xsum.xs1.n1                        1.8
+s1                                 2.51546e-08
+xu.xlow.xsum.xs1.n2                   0.429185
+xu.xlow.xsum.xs1.nmid1             1.25239e-08
+xu.xlow.xsum.xs1.nmid2             1.25773e-08
+xu.xlow.xsum.xs2.abar                      1.8
+xu.xlow.xsum.xs2.bbar                      1.8
+xu.xlow.xsum.xs2.n1                        1.8
+s2                                 2.51546e-08
+xu.xlow.xsum.xs2.n2                   0.429185
+xu.xlow.xsum.xs2.nmid1             1.25239e-08
+xu.xlow.xsum.xs2.nmid2             1.25773e-08
+xu.xlow.xsum.xs3.abar                      1.8
+xu.xlow.xsum.xs3.bbar                      1.8
+xu.xlow.xsum.xs3.n1                        1.8
+s3                                 2.51546e-08
+xu.xlow.xsum.xs3.n2                   0.429185
+xu.xlow.xsum.xs3.nmid1             1.25239e-08
+xu.xlow.xsum.xs3.nmid2             1.25773e-08
+xu.xlow.lout0                              1.8
+xu.xlow.lout1                              1.8
+xu.xlow.lout2                              1.8
+xu.xlow.lout3                              1.8
+xu.xlow.lout4                              1.8
+xu.xlow.xds0.clkb                          1.8
+xu.xlow.xds0.xm.x                          1.8
+xu.xlow.xds0.xm.xb                 7.07085e-09
+xu.xlow.xds0.qm                            1.8
+xu.xlow.xds0.xs.x                  3.86417e-08
+xu.xlow.xds0.xs.xb                         1.8
+xu.xlow.qs0n                       2.34802e-08
+xu.xlow.xds1.clkb                          1.8
+xu.xlow.xds1.xm.x                          1.8
+xu.xlow.xds1.xm.xb                 7.07085e-09
+xu.xlow.xds1.qm                            1.8
+xu.xlow.xds1.xs.x                  3.86417e-08
+xu.xlow.xds1.xs.xb                         1.8
+xu.xlow.qs1n                       2.34802e-08
+xu.xlow.xds2.clkb                          1.8
+xu.xlow.xds2.xm.x                          1.8
+xu.xlow.xds2.xm.xb                 7.07085e-09
+xu.xlow.xds2.qm                            1.8
+xu.xlow.xds2.xs.x                  3.86417e-08
+xu.xlow.xds2.xs.xb                         1.8
+xu.xlow.qs2n                       2.34802e-08
+xu.xlow.xds3.clkb                          1.8
+xu.xlow.xds3.xm.x                          1.8
+xu.xlow.xds3.xm.xb                 7.07085e-09
+xu.xlow.xds3.qm                            1.8
+xu.xlow.xds3.xs.x                  3.86417e-08
+xu.xlow.xds3.xs.xb                         1.8
+xu.xlow.qs3n                       2.34802e-08
+xu.xlow.xdc4.clkb                          1.8
+xu.xlow.xdc4.xm.x                          1.8
+xu.xlow.xdc4.xm.xb                 7.07085e-09
+xu.xlow.xdc4.qm                            1.8
+xu.xlow.xdc4.xs.x                          1.8
+xu.xlow.xdc4.xs.xb                 7.07085e-09
+xu.xlow.qc4n                               1.8
+qs0                                        1.8
+qs1                                        1.8
+qs2                                        1.8
+qs3                                        1.8
+qc4_0                              7.07085e-09
+xu.xhigh.xda0.clkb                         1.8
+xu.xhigh.xda0.xm.x                 2.49557e-09
+xu.xhigh.xda0.xm.xb                        1.8
+xu.xhigh.xda0.qm                   9.56643e-09
+xu.xhigh.xda0.xs.x                 1.33098e-08
+xu.xhigh.xda0.xs.xb                        1.8
+xu.xhigh.qa0                       1.08142e-08
+xu.xhigh.xda1.clkb                         1.8
+xu.xhigh.xda1.xm.x                 2.49557e-09
+xu.xhigh.xda1.xm.xb                        1.8
+xu.xhigh.xda1.qm                   9.56643e-09
+xu.xhigh.xda1.xs.x                 1.33098e-08
+xu.xhigh.xda1.xs.xb                        1.8
+xu.xhigh.qa1                       1.08142e-08
+xu.xhigh.xda2.clkb                         1.8
+xu.xhigh.xda2.xm.x                 2.49557e-09
+xu.xhigh.xda2.xm.xb                        1.8
+xu.xhigh.xda2.qm                   9.56643e-09
+xu.xhigh.xda2.xs.x                 1.33098e-08
+xu.xhigh.xda2.xs.xb                        1.8
+xu.xhigh.qa2                       1.08142e-08
+xu.xhigh.xda3.clkb                         1.8
+xu.xhigh.xda3.xm.x                 2.49557e-09
+xu.xhigh.xda3.xm.xb                        1.8
+xu.xhigh.xda3.qm                   9.56643e-09
+xu.xhigh.xda3.xs.x                 1.33098e-08
+xu.xhigh.xda3.xs.xb                        1.8
+xu.xhigh.qa3                       1.08142e-08
+xu.xhigh.xdb0.clkb                         1.8
+xu.xhigh.xdb0.xm.x                         1.8
+xu.xhigh.xdb0.xm.xb                7.07085e-09
+xu.xhigh.xdb0.qm                           1.8
+xu.xhigh.xdb0.xs.x                 3.86417e-08
+xu.xhigh.xdb0.xs.xb                        1.8
+xu.xhigh.qb0                       2.34802e-08
+xu.xhigh.xdb1.clkb                         1.8
+xu.xhigh.xdb1.xm.x                         1.8
+xu.xhigh.xdb1.xm.xb                7.07085e-09
+xu.xhigh.xdb1.qm                           1.8
+xu.xhigh.xdb1.xs.x                 3.86417e-08
+xu.xhigh.xdb1.xs.xb                        1.8
+xu.xhigh.qb1                       2.34802e-08
+xu.xhigh.xdb2.clkb                         1.8
+xu.xhigh.xdb2.xm.x                         1.8
+xu.xhigh.xdb2.xm.xb                7.07085e-09
+xu.xhigh.xdb2.qm                           1.8
+xu.xhigh.xdb2.xs.x                 3.86417e-08
+xu.xhigh.xdb2.xs.xb                        1.8
+xu.xhigh.qb2                       2.34802e-08
+xu.xhigh.xdb3.clkb                         1.8
+xu.xhigh.xdb3.xm.x                         1.8
+xu.xhigh.xdb3.xm.xb                7.07085e-09
+xu.xhigh.xdb3.qm                           1.8
+xu.xhigh.xdb3.xs.x                 3.86417e-08
+xu.xhigh.xdb3.xs.xb                        1.8
+xu.xhigh.qb3                       2.34802e-08
+xu.xhigh.xpg.xp0.abar                      1.8
+xu.xhigh.xpg.xp0.bbar                      1.8
+xu.xhigh.xpg.xp0.n1                        1.8
+xu.xhigh.p0                        2.51546e-08
+xu.xhigh.xpg.xp0.n2                   0.429185
+xu.xhigh.xpg.xp0.nmid1             1.25239e-08
+xu.xhigh.xpg.xp0.nmid2             1.25773e-08
+xu.xhigh.xpg.xp1.abar                      1.8
+xu.xhigh.xpg.xp1.bbar                      1.8
+xu.xhigh.xpg.xp1.n1                        1.8
+xu.xhigh.p1                        2.51546e-08
+xu.xhigh.xpg.xp1.n2                   0.429185
+xu.xhigh.xpg.xp1.nmid1             1.25239e-08
+xu.xhigh.xpg.xp1.nmid2             1.25773e-08
+xu.xhigh.xpg.xp2.abar                      1.8
+xu.xhigh.xpg.xp2.bbar                      1.8
+xu.xhigh.xpg.xp2.n1                        1.8
+xu.xhigh.p2                        2.51546e-08
+xu.xhigh.xpg.xp2.n2                   0.429185
+xu.xhigh.xpg.xp2.nmid1             1.25239e-08
+xu.xhigh.xpg.xp2.nmid2             1.25773e-08
+xu.xhigh.xpg.xp3.abar                      1.8
+xu.xhigh.xpg.xp3.bbar                      1.8
+xu.xhigh.xpg.xp3.n1                        1.8
+xu.xhigh.p3                        2.51546e-08
+xu.xhigh.xpg.xp3.n2                   0.429185
+xu.xhigh.xpg.xp3.nmid1             1.25239e-08
+xu.xhigh.xpg.xp3.nmid2             1.25773e-08
+xu.xhigh.xpg.xg1.n                         1.8
+xu.xhigh.xpg.xg1.xn1.nmid            0.0379382
+xu.xhigh.g1                         6.5387e-09
+xu.xhigh.xpg.xg2.n                         1.8
+xu.xhigh.xpg.xg2.xn1.nmid            0.0379382
+xu.xhigh.g2                         6.5387e-09
+xu.xhigh.xpg.xg3.n                         1.8
+xu.xhigh.xpg.xg3.xn1.nmid            0.0379382
+xu.xhigh.g3                         6.5387e-09
+xu.xhigh.xpg.xpc1.xn1.nmid                 1.8
+xu.xhigh.xpg.xpc1.n                        1.8
+xu.xhigh.pc1                       6.53871e-09
+xu.xhigh.xpg.xpc2.xn1.nmid                 1.8
+xu.xhigh.xpg.xpc2.n                        1.8
+xu.xhigh.pc2                       6.53871e-09
+xu.xhigh.xpg.xpc3.xn1.nmid                 1.8
+xu.xhigh.xpg.xpc3.n                        1.8
+xu.xhigh.pc3                       6.53871e-09
+xu.xhigh.xpg.xpcn0.xn.nmid                 1.8
+xu.xhigh.pcn0                              1.8
+xu.xhigh.xpg.xpcn2.xn.nmid                 1.8
+xu.xhigh.pcn2                              1.8
+xu.xhigh.gn0                               1.8
+xu.xhigh.xpg.xgn0.xn.nmid            0.0379382
+xu.xhigh.gn2                               1.8
+xu.xhigh.xpg.xgn2.xn.nmid            0.0379382
+xu.xhigh.c0b                               1.8
+xu.xhigh.c1                        9.77623e-09
+xu.xhigh.xclg.xc1.nmid             6.51749e-09
+xu.xhigh.xclg.xc1.npu                    1.756
+xu.xhigh.xclg.xc2b.nstack            0.0379382
+xu.xhigh.c2b                               1.8
+xu.xhigh.xclg.xc2b.npu                     1.8
+xu.xhigh.c2                        7.07085e-09
+xu.xhigh.c3                        9.77622e-09
+xu.xhigh.xclg.xc3.nmid             6.51748e-09
+xu.xhigh.xclg.xc3.npu                    1.756
+xu.xhigh.pc23b                             1.8
+xu.xhigh.xclg.xpc23b.xn.nmid         0.0379382
+xu.xhigh.xclg.xg23b.nstack           0.0379382
+xu.xhigh.g23b                              1.8
+xu.xhigh.xclg.xg23b.npu                    1.8
+c4_1                               9.53772e-09
+xu.xhigh.xclg.xc4.nmid             6.35848e-09
+xu.xhigh.xclg.xc4.npu                  1.75594
+xu.xhigh.xsum.xs0.abar                     1.8
+xu.xhigh.xsum.xs0.bbar                     1.8
+xu.xhigh.xsum.xs0.n1                       1.8
+s4                                 2.50544e-08
+xu.xhigh.xsum.xs0.n2                  0.429467
+xu.xhigh.xsum.xs0.nmid1            1.24704e-08
+xu.xhigh.xsum.xs0.nmid2            1.25272e-08
+xu.xhigh.xsum.xs1.abar                     1.8
+xu.xhigh.xsum.xs1.bbar                     1.8
+xu.xhigh.xsum.xs1.n1                       1.8
+s5                                 2.50544e-08
+xu.xhigh.xsum.xs1.n2                  0.429467
+xu.xhigh.xsum.xs1.nmid1            1.24704e-08
+xu.xhigh.xsum.xs1.nmid2            1.25272e-08
+xu.xhigh.xsum.xs2.abar                     1.8
+xu.xhigh.xsum.xs2.bbar                     1.8
+xu.xhigh.xsum.xs2.n1                       1.8
+s6                                 2.50544e-08
+xu.xhigh.xsum.xs2.n2                  0.429467
+xu.xhigh.xsum.xs2.nmid1            1.24704e-08
+xu.xhigh.xsum.xs2.nmid2            1.25272e-08
+xu.xhigh.xsum.xs3.abar                     1.8
+xu.xhigh.xsum.xs3.bbar                     1.8
+xu.xhigh.xsum.xs3.n1                       1.8
+s7                                 2.50544e-08
+xu.xhigh.xsum.xs3.n2                  0.429467
+xu.xhigh.xsum.xs3.nmid1            1.24704e-08
+xu.xhigh.xsum.xs3.nmid2            1.25272e-08
+xu.xhigh.lout0                             1.8
+xu.xhigh.lout1                             1.8
+xu.xhigh.lout2                             1.8
+xu.xhigh.lout3                             1.8
+xu.xhigh.lout4                             1.8
+xu.xhigh.xds0.clkb                         1.8
+xu.xhigh.xds0.xm.x                         1.8
+xu.xhigh.xds0.xm.xb                7.11605e-09
+xu.xhigh.xds0.qm                           1.8
+xu.xhigh.xds0.xs.x                         1.8
+xu.xhigh.xds0.xs.xb                7.11605e-09
+xu.xhigh.qs0n                              1.8
+xu.xhigh.xds1.clkb                         1.8
+xu.xhigh.xds1.xm.x                         1.8
+xu.xhigh.xds1.xm.xb                7.11605e-09
+xu.xhigh.xds1.qm                           1.8
+xu.xhigh.xds1.xs.x                         1.8
+xu.xhigh.xds1.xs.xb                7.11605e-09
+xu.xhigh.qs1n                              1.8
+xu.xhigh.xds2.clkb                         1.8
+xu.xhigh.xds2.xm.x                         1.8
+xu.xhigh.xds2.xm.xb                7.11605e-09
+xu.xhigh.xds2.qm                           1.8
+xu.xhigh.xds2.xs.x                         1.8
+xu.xhigh.xds2.xs.xb                7.11605e-09
+xu.xhigh.qs2n                              1.8
+xu.xhigh.xds3.clkb                         1.8
+xu.xhigh.xds3.xm.x                         1.8
+xu.xhigh.xds3.xm.xb                7.11605e-09
+xu.xhigh.xds3.qm                           1.8
+xu.xhigh.xds3.xs.x                         1.8
+xu.xhigh.xds3.xs.xb                7.11605e-09
+xu.xhigh.qs3n                              1.8
+xu.xhigh.xdc4.clkb                         1.8
+xu.xhigh.xdc4.xm.x                         1.8
+xu.xhigh.xdc4.xm.xb                7.11605e-09
+xu.xhigh.xdc4.qm                           1.8
+xu.xhigh.xdc4.xs.x                         1.8
+xu.xhigh.xdc4.xs.xb                7.11605e-09
+xu.xhigh.qc4n                              1.8
+qs4                                7.11605e-09
+qs5                                7.11605e-09
+qs6                                7.11605e-09
+qs7                                7.11605e-09
+qc4_1                              7.11605e-09
+vcin#branch                                  0
+vb7#branch                        -5.40004e-12
+vb6#branch                        -5.40004e-12
+vb5#branch                        -5.40004e-12
+vb4#branch                        -5.40004e-12
+vb3#branch                        -5.40004e-12
+vb2#branch                        -5.40004e-12
+vb1#branch                        -5.40004e-12
+vb0#branch                        -5.40004e-12
+va7#branch                         5.40024e-12
+va6#branch                         5.40024e-12
+va5#branch                         5.40024e-12
+va4#branch                         5.40024e-12
+va3#branch                         5.40024e-12
+va2#branch                         5.40024e-12
+va1#branch                         5.40024e-12
+va0#branch                         5.40024e-12
+vclk#branch                                  0
+vx#branch                          4.17236e-09
+vdd#branch                        -4.17236e-09
+
+ Reference value :  5.59900e-10 Reference value :  1.23678e-09 Reference value :  1.88670e-09 Reference value :  2.53858e-09 Reference value :  3.19250e-09 Reference value :  3.83838e-09 Reference value :  4.48820e-09 Reference value :  5.12210e-09 Reference value :  5.73798e-09 Reference value :  6.41190e-09 Reference value :  7.07778e-09 Reference value :  7.71570e-09 Reference value :  8.32158e-09 Reference value :  8.94750e-09 Reference value :  9.55130e-09 Reference value :  1.01704e-08 Reference value :  1.08211e-08 Reference value :  1.14810e-08 Reference value :  1.21169e-08 Reference value :  1.27308e-08 Reference value :  1.33807e-08 Reference value :  1.39977e-08 Reference value :  1.46044e-08 Reference value :  1.52163e-08 Reference value :  1.58322e-08 Reference value :  1.65021e-08 Reference value :  1.71140e-08 Reference value :  1.77619e-08
+No. of Data Rows : 9271
+
+  Measurements for Transient Analysis
+
+iavg                =  2.99809e-03 from=  5.59900e-09 to=  1.67972e-08
+pavg                =  5.39656e-03
+energy_10cycles     =  6.04306e-11
+edp_j_s             =  4.85594e-21
+fclk_mhz            =  8.93017e+02
+fclk_ghz            =  8.93017e-01
+
+
+Total analysis time (seconds) = 7.04465
+
+Total elapsed time (seconds) = 7.076 
+
+Total DRAM available = 16384.000 MB.
+DRAM currently available = 4921.484 MB.
+Maximum ngspice program size =   16.609 MB.
+Current ngspice program size =   16.609 MB.
+

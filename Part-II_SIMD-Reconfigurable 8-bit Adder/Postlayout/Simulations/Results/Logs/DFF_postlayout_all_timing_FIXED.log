@@ -1,0 +1,974 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * =============================================================
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 1.98e-12 is less than W.
+Warning: Ps = 3.24e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 5.04e-12 is less than W.
+Warning: Ps = 5.04e-12 is less than W.
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd_inv                                    1.8
+clk                                          0
+su_r_0000_d                                  0
+q_su_r_0000                           0.849362
+su_f_0000_d                                1.8
+q_su_f_0000                        2.41808e-08
+su_r_0005_d                                  0
+q_su_r_0005                           0.849362
+su_f_0005_d                                1.8
+q_su_f_0005                        2.41808e-08
+su_r_0010_d                                  0
+q_su_r_0010                           0.849362
+su_f_0010_d                                1.8
+q_su_f_0010                        2.41808e-08
+su_r_0015_d                                  0
+q_su_r_0015                           0.849362
+su_f_0015_d                                1.8
+q_su_f_0015                        2.41808e-08
+su_r_0020_d                                  0
+q_su_r_0020                           0.849362
+su_f_0020_d                                1.8
+q_su_f_0020                        2.41808e-08
+su_r_0025_d                                  0
+q_su_r_0025                           0.849362
+su_f_0025_d                                1.8
+q_su_f_0025                        2.41808e-08
+su_r_0030_d                                  0
+q_su_r_0030                           0.849362
+su_f_0030_d                                1.8
+q_su_f_0030                        2.41808e-08
+su_r_0035_d                                  0
+q_su_r_0035                           0.849362
+su_f_0035_d                                1.8
+q_su_f_0035                        2.41808e-08
+su_r_0040_d                                  0
+q_su_r_0040                           0.849362
+su_f_0040_d                                1.8
+q_su_f_0040                        2.41808e-08
+su_r_0045_d                                  0
+q_su_r_0045                           0.849362
+su_f_0045_d                                1.8
+q_su_f_0045                        2.41808e-08
+su_r_0050_d                                  0
+q_su_r_0050                           0.849362
+su_f_0050_d                                1.8
+q_su_f_0050                        2.41808e-08
+su_r_0055_d                                  0
+q_su_r_0055                           0.849362
+su_f_0055_d                                1.8
+q_su_f_0055                        2.41808e-08
+su_r_0060_d                                  0
+q_su_r_0060                           0.849362
+su_f_0060_d                                1.8
+q_su_f_0060                        2.41808e-08
+su_r_0065_d                                  0
+q_su_r_0065                           0.849362
+su_f_0065_d                                1.8
+q_su_f_0065                        2.41808e-08
+su_r_0070_d                                  0
+q_su_r_0070                           0.849362
+su_f_0070_d                                1.8
+q_su_f_0070                        2.41808e-08
+su_r_0075_d                                  0
+q_su_r_0075                           0.849362
+su_f_0075_d                                1.8
+q_su_f_0075                        2.41808e-08
+su_r_0080_d                                  0
+q_su_r_0080                           0.849362
+su_f_0080_d                                1.8
+q_su_f_0080                        2.41808e-08
+su_r_0085_d                                  0
+q_su_r_0085                           0.849362
+su_f_0085_d                                1.8
+q_su_f_0085                        2.41808e-08
+su_r_0090_d                                  0
+q_su_r_0090                           0.849362
+su_f_0090_d                                1.8
+q_su_f_0090                        2.41808e-08
+su_r_0095_d                                  0
+q_su_r_0095                           0.849362
+su_f_0095_d                                1.8
+q_su_f_0095                        2.41808e-08
+su_r_0100_d                                  0
+q_su_r_0100                           0.849362
+su_f_0100_d                                1.8
+q_su_f_0100                        2.41808e-08
+su_r_0105_d                                  0
+q_su_r_0105                           0.849362
+su_f_0105_d                                1.8
+q_su_f_0105                        2.41808e-08
+su_r_0110_d                                  0
+q_su_r_0110                           0.849362
+su_f_0110_d                                1.8
+q_su_f_0110                        2.41808e-08
+su_r_0115_d                                  0
+q_su_r_0115                           0.849362
+su_f_0115_d                                1.8
+q_su_f_0115                        2.41808e-08
+su_r_0120_d                                  0
+q_su_r_0120                           0.849362
+su_f_0120_d                                1.8
+q_su_f_0120                        2.41808e-08
+su_r_0125_d                                  0
+q_su_r_0125                           0.849362
+su_f_0125_d                                1.8
+q_su_f_0125                        2.41808e-08
+su_r_0130_d                                  0
+q_su_r_0130                           0.849362
+su_f_0130_d                                1.8
+q_su_f_0130                        2.41808e-08
+su_r_0135_d                                  0
+q_su_r_0135                           0.849362
+su_f_0135_d                                1.8
+q_su_f_0135                        2.41808e-08
+su_r_0140_d                                  0
+q_su_r_0140                           0.849362
+su_f_0140_d                                1.8
+q_su_f_0140                        2.41808e-08
+su_r_0145_d                                  0
+q_su_r_0145                           0.849362
+su_f_0145_d                                1.8
+q_su_f_0145                        2.41808e-08
+su_r_0150_d                                  0
+q_su_r_0150                           0.849362
+su_f_0150_d                                1.8
+q_su_f_0150                        2.41808e-08
+su_r_0175_d                                  0
+q_su_r_0175                           0.849362
+su_f_0175_d                                1.8
+q_su_f_0175                        2.41808e-08
+su_r_0200_d                                  0
+q_su_r_0200                           0.849362
+su_f_0200_d                                1.8
+q_su_f_0200                        2.41808e-08
+su_r_0250_d                                  0
+q_su_r_0250                           0.849362
+su_f_0250_d                                1.8
+q_su_f_0250                        2.41808e-08
+su_r_0300_d                                  0
+q_su_r_0300                           0.849362
+su_f_0300_d                                1.8
+q_su_f_0300                        2.41808e-08
+su_r_0400_d                                  0
+q_su_r_0400                           0.849362
+su_f_0400_d                                1.8
+q_su_f_0400                        2.41808e-08
+su_r_0500_d                                  0
+q_su_r_0500                           0.849362
+su_f_0500_d                                1.8
+q_su_f_0500                        2.41808e-08
+su_r_0700_d                                  0
+q_su_r_0700                           0.849362
+su_f_0700_d                                1.8
+q_su_f_0700                        2.41808e-08
+su_r_1000_d                                  0
+q_su_r_1000                           0.849362
+su_f_1000_d                                1.8
+q_su_f_1000                        2.41808e-08
+ho_r_m150_d                                  0
+q_ho_r_m150                           0.849362
+ho_f_m150_d                                1.8
+q_ho_f_m150                        2.41808e-08
+ho_r_m145_d                                  0
+q_ho_r_m145                           0.849362
+ho_f_m145_d                                1.8
+q_ho_f_m145                        2.41808e-08
+ho_r_m140_d                                  0
+q_ho_r_m140                           0.849362
+ho_f_m140_d                                1.8
+q_ho_f_m140                        2.41808e-08
+ho_r_m135_d                                  0
+q_ho_r_m135                           0.849362
+ho_f_m135_d                                1.8
+q_ho_f_m135                        2.41808e-08
+ho_r_m130_d                                  0
+q_ho_r_m130                           0.849362
+ho_f_m130_d                                1.8
+q_ho_f_m130                        2.41808e-08
+ho_r_m125_d                                  0
+q_ho_r_m125                           0.849362
+ho_f_m125_d                                1.8
+q_ho_f_m125                        2.41808e-08
+ho_r_m120_d                                  0
+q_ho_r_m120                           0.849362
+ho_f_m120_d                                1.8
+q_ho_f_m120                        2.41808e-08
+ho_r_m115_d                                  0
+q_ho_r_m115                           0.849362
+ho_f_m115_d                                1.8
+q_ho_f_m115                        2.41808e-08
+ho_r_m110_d                                  0
+q_ho_r_m110                           0.849362
+ho_f_m110_d                                1.8
+q_ho_f_m110                        2.41808e-08
+ho_r_m105_d                                  0
+q_ho_r_m105                           0.849362
+ho_f_m105_d                                1.8
+q_ho_f_m105                        2.41808e-08
+ho_r_m100_d                                  0
+q_ho_r_m100                           0.849362
+ho_f_m100_d                                1.8
+q_ho_f_m100                        2.41808e-08
+ho_r_m095_d                                  0
+q_ho_r_m095                           0.849362
+ho_f_m095_d                                1.8
+q_ho_f_m095                        2.41808e-08
+ho_r_m090_d                                  0
+q_ho_r_m090                           0.849362
+ho_f_m090_d                                1.8
+q_ho_f_m090                        2.41808e-08
+ho_r_m085_d                                  0
+q_ho_r_m085                           0.849362
+ho_f_m085_d                                1.8
+q_ho_f_m085                        2.41808e-08
+ho_r_m080_d                                  0
+q_ho_r_m080                           0.849362
+ho_f_m080_d                                1.8
+q_ho_f_m080                        2.41808e-08
+ho_r_m075_d                                  0
+q_ho_r_m075                           0.849362
+ho_f_m075_d                                1.8
+q_ho_f_m075                        2.41808e-08
+ho_r_m070_d                                  0
+q_ho_r_m070                           0.849362
+ho_f_m070_d                                1.8
+q_ho_f_m070                        2.41808e-08
+ho_r_m065_d                                  0
+q_ho_r_m065                           0.849362
+ho_f_m065_d                                1.8
+q_ho_f_m065                        2.41808e-08
+ho_r_m060_d                                  0
+q_ho_r_m060                           0.849362
+ho_f_m060_d                                1.8
+q_ho_f_m060                        2.41808e-08
+ho_r_m055_d                                  0
+q_ho_r_m055                           0.849362
+ho_f_m055_d                                1.8
+q_ho_f_m055                        2.41808e-08
+ho_r_m050_d                                  0
+q_ho_r_m050                           0.849362
+ho_f_m050_d                                1.8
+q_ho_f_m050                        2.41808e-08
+ho_r_m045_d                                  0
+q_ho_r_m045                           0.849362
+ho_f_m045_d                                1.8
+q_ho_f_m045                        2.41808e-08
+ho_r_m040_d                                  0
+q_ho_r_m040                           0.849362
+ho_f_m040_d                                1.8
+q_ho_f_m040                        2.41808e-08
+ho_r_m035_d                                  0
+q_ho_r_m035                           0.849362
+ho_f_m035_d                                1.8
+q_ho_f_m035                        2.41808e-08
+ho_r_m030_d                                  0
+q_ho_r_m030                           0.849362
+ho_f_m030_d                                1.8
+q_ho_f_m030                        2.41808e-08
+ho_r_m025_d                                  0
+q_ho_r_m025                           0.849362
+ho_f_m025_d                                1.8
+q_ho_f_m025                        2.41808e-08
+ho_r_m020_d                                  0
+q_ho_r_m020                           0.849362
+ho_f_m020_d                                1.8
+q_ho_f_m020                        2.41808e-08
+ho_r_m015_d                                  0
+q_ho_r_m015                           0.849362
+ho_f_m015_d                                1.8
+q_ho_f_m015                        2.41808e-08
+ho_r_m010_d                                  0
+q_ho_r_m010                           0.849362
+ho_f_m010_d                                1.8
+q_ho_f_m010                        2.41808e-08
+ho_r_m005_d                                  0
+q_ho_r_m005                           0.849362
+ho_f_m005_d                                1.8
+q_ho_f_m005                        2.41808e-08
+ho_r_p000_d                                  0
+q_ho_r_p000                           0.849362
+ho_f_p000_d                                1.8
+q_ho_f_p000                        2.41808e-08
+ho_r_p005_d                                  0
+q_ho_r_p005                           0.849362
+ho_f_p005_d                                1.8
+q_ho_f_p005                        2.41808e-08
+ho_r_p010_d                                  0
+q_ho_r_p010                           0.849362
+ho_f_p010_d                                1.8
+q_ho_f_p010                        2.41808e-08
+ho_r_p015_d                                  0
+q_ho_r_p015                           0.849362
+ho_f_p015_d                                1.8
+q_ho_f_p015                        2.41808e-08
+ho_r_p020_d                                  0
+q_ho_r_p020                           0.849362
+ho_f_p020_d                                1.8
+q_ho_f_p020                        2.41808e-08
+ho_r_p025_d                                  0
+q_ho_r_p025                           0.849362
+ho_f_p025_d                                1.8
+q_ho_f_p025                        2.41808e-08
+ho_r_p030_d                                  0
+q_ho_r_p030                           0.849362
+ho_f_p030_d                                1.8
+q_ho_f_p030                        2.41808e-08
+ho_r_p035_d                                  0
+q_ho_r_p035                           0.849362
+ho_f_p035_d                                1.8
+q_ho_f_p035                        2.41808e-08
+ho_r_p040_d                                  0
+q_ho_r_p040                           0.849362
+ho_f_p040_d                                1.8
+q_ho_f_p040                        2.41808e-08
+ho_r_p045_d                                  0
+q_ho_r_p045                           0.849362
+ho_f_p045_d                                1.8
+q_ho_f_p045                        2.41808e-08
+ho_r_p050_d                                  0
+q_ho_r_p050                           0.849362
+ho_f_p050_d                                1.8
+q_ho_f_p050                        2.41808e-08
+ho_r_p055_d                                  0
+q_ho_r_p055                           0.849362
+ho_f_p055_d                                1.8
+q_ho_f_p055                        2.41808e-08
+ho_r_p060_d                                  0
+q_ho_r_p060                           0.849362
+ho_f_p060_d                                1.8
+q_ho_f_p060                        2.41808e-08
+ho_r_p065_d                                  0
+q_ho_r_p065                           0.849362
+ho_f_p065_d                                1.8
+q_ho_f_p065                        2.41808e-08
+ho_r_p070_d                                  0
+q_ho_r_p070                           0.849362
+ho_f_p070_d                                1.8
+q_ho_f_p070                        2.41808e-08
+ho_r_p075_d                                  0
+q_ho_r_p075                           0.849362
+ho_f_p075_d                                1.8
+q_ho_f_p075                        2.41808e-08
+ho_r_p080_d                                  0
+q_ho_r_p080                           0.849362
+ho_f_p080_d                                1.8
+q_ho_f_p080                        2.41808e-08
+ho_r_p085_d                                  0
+q_ho_r_p085                           0.849362
+ho_f_p085_d                                1.8
+q_ho_f_p085                        2.41808e-08
+ho_r_p090_d                                  0
+q_ho_r_p090                           0.849362
+ho_f_p090_d                                1.8
+q_ho_f_p090                        2.41808e-08
+ho_r_p095_d                                  0
+q_ho_r_p095                           0.849362
+ho_f_p095_d                                1.8
+q_ho_f_p095                        2.41808e-08
+ho_r_p100_d                                  0
+q_ho_r_p100                           0.849362
+ho_f_p100_d                                1.8
+q_ho_f_p100                        2.41808e-08
+cq_r_d                                       0
+q_cq_r                                0.849362
+cq_f_d                                     1.8
+q_cq_f                             2.41808e-08
+vcq_f#branch                      -5.40004e-12
+vcq_r#branch                           5.4e-12
+vho_f_p100#branch                 -5.40004e-12
+vho_r_p100#branch                      5.4e-12
+vho_f_p095#branch                 -5.40004e-12
+vho_r_p095#branch                      5.4e-12
+vho_f_p090#branch                  -5.4001e-12
+vho_r_p090#branch                      5.4e-12
+vho_f_p085#branch                 -5.40016e-12
+vho_r_p085#branch                      5.4e-12
+vho_f_p080#branch                  -5.4001e-12
+vho_r_p080#branch                      5.4e-12
+vho_f_p075#branch                  -5.4001e-12
+vho_r_p075#branch                      5.4e-12
+vho_f_p070#branch                 -5.40004e-12
+vho_r_p070#branch                      5.4e-12
+vho_f_p065#branch                 -5.40004e-12
+vho_r_p065#branch                      5.4e-12
+vho_f_p060#branch                 -5.40004e-12
+vho_r_p060#branch                      5.4e-12
+vho_f_p055#branch                 -5.40004e-12
+vho_r_p055#branch                      5.4e-12
+vho_f_p050#branch                 -5.40016e-12
+vho_r_p050#branch                      5.4e-12
+vho_f_p045#branch                 -5.40004e-12
+vho_r_p045#branch                      5.4e-12
+vho_f_p040#branch                 -5.39999e-12
+vho_r_p040#branch                      5.4e-12
+vho_f_p035#branch                 -5.39999e-12
+vho_r_p035#branch                      5.4e-12
+vho_f_p030#branch                 -5.39999e-12
+vho_r_p030#branch                      5.4e-12
+vho_f_p025#branch                 -5.40004e-12
+vho_r_p025#branch                      5.4e-12
+vho_f_p020#branch                  -5.4001e-12
+vho_r_p020#branch                      5.4e-12
+vho_f_p015#branch                 -5.40016e-12
+vho_r_p015#branch                      5.4e-12
+vho_f_p010#branch                 -5.40004e-12
+vho_r_p010#branch                      5.4e-12
+vho_f_p005#branch                  -5.4001e-12
+vho_r_p005#branch                      5.4e-12
+vho_f_p000#branch                  -5.4001e-12
+vho_r_p000#branch                      5.4e-12
+vho_f_m005#branch                 -5.40004e-12
+vho_r_m005#branch                      5.4e-12
+vho_f_m010#branch                 -5.40004e-12
+vho_r_m010#branch                      5.4e-12
+vho_f_m015#branch                  -5.4001e-12
+vho_r_m015#branch                      5.4e-12
+vho_f_m020#branch                  -5.4001e-12
+vho_r_m020#branch                      5.4e-12
+vho_f_m025#branch                  -5.4001e-12
+vho_r_m025#branch                      5.4e-12
+vho_f_m030#branch                 -5.40004e-12
+vho_r_m030#branch                      5.4e-12
+vho_f_m035#branch                 -5.40004e-12
+vho_r_m035#branch                      5.4e-12
+vho_f_m040#branch                 -5.40004e-12
+vho_r_m040#branch                      5.4e-12
+vho_f_m045#branch                  -5.4001e-12
+vho_r_m045#branch                      5.4e-12
+vho_f_m050#branch                 -5.40004e-12
+vho_r_m050#branch                      5.4e-12
+vho_f_m055#branch                 -5.39999e-12
+vho_r_m055#branch                      5.4e-12
+vho_f_m060#branch                 -5.40004e-12
+vho_r_m060#branch                      5.4e-12
+vho_f_m065#branch                 -5.39999e-12
+vho_r_m065#branch                      5.4e-12
+vho_f_m070#branch                 -5.40004e-12
+vho_r_m070#branch                      5.4e-12
+vho_f_m075#branch                 -5.40004e-12
+vho_r_m075#branch                      5.4e-12
+vho_f_m080#branch                 -5.40004e-12
+vho_r_m080#branch                      5.4e-12
+vho_f_m085#branch                 -5.40004e-12
+vho_r_m085#branch                      5.4e-12
+vho_f_m090#branch                 -5.40004e-12
+vho_r_m090#branch                      5.4e-12
+vho_f_m095#branch                 -5.40004e-12
+vho_r_m095#branch                      5.4e-12
+vho_f_m100#branch                 -5.40004e-12
+vho_r_m100#branch                      5.4e-12
+vho_f_m105#branch                 -5.40004e-12
+vho_r_m105#branch                      5.4e-12
+vho_f_m110#branch                 -5.39999e-12
+vho_r_m110#branch                      5.4e-12
+vho_f_m115#branch                 -5.40004e-12
+vho_r_m115#branch                      5.4e-12
+vho_f_m120#branch                 -5.40004e-12
+vho_r_m120#branch                      5.4e-12
+vho_f_m125#branch                 -5.40004e-12
+vho_r_m125#branch                      5.4e-12
+vho_f_m130#branch                 -5.39999e-12
+vho_r_m130#branch                      5.4e-12
+vho_f_m135#branch                 -5.40004e-12
+vho_r_m135#branch                      5.4e-12
+vho_f_m140#branch                 -5.40004e-12
+vho_r_m140#branch                      5.4e-12
+vho_f_m145#branch                 -5.39999e-12
+vho_r_m145#branch                      5.4e-12
+vho_f_m150#branch                 -5.40004e-12
+vho_r_m150#branch                      5.4e-12
+vsu_f_1000#branch                 -5.40004e-12
+vsu_r_1000#branch                      5.4e-12
+vsu_f_0700#branch                 -5.40004e-12
+vsu_r_0700#branch                      5.4e-12
+vsu_f_0500#branch                 -5.39999e-12
+vsu_r_0500#branch                      5.4e-12
+vsu_f_0400#branch                 -5.39999e-12
+vsu_r_0400#branch                      5.4e-12
+vsu_f_0300#branch                 -5.40004e-12
+vsu_r_0300#branch                      5.4e-12
+vsu_f_0250#branch                 -5.40004e-12
+vsu_r_0250#branch                      5.4e-12
+vsu_f_0200#branch                 -5.40004e-12
+vsu_r_0200#branch                      5.4e-12
+vsu_f_0175#branch                 -5.40004e-12
+vsu_r_0175#branch                      5.4e-12
+vsu_f_0150#branch                 -5.40004e-12
+vsu_r_0150#branch                      5.4e-12
+vsu_f_0145#branch                 -5.39999e-12
+vsu_r_0145#branch                      5.4e-12
+vsu_f_0140#branch                 -5.40004e-12
+vsu_r_0140#branch                      5.4e-12
+vsu_f_0135#branch                 -5.40004e-12
+vsu_r_0135#branch                      5.4e-12
+vsu_f_0130#branch                 -5.40004e-12
+vsu_r_0130#branch                      5.4e-12
+vsu_f_0125#branch                 -5.40004e-12
+vsu_r_0125#branch                      5.4e-12
+vsu_f_0120#branch                  -5.4001e-12
+vsu_r_0120#branch                      5.4e-12
+vsu_f_0115#branch                 -5.40004e-12
+vsu_r_0115#branch                      5.4e-12
+vsu_f_0110#branch                  -5.4001e-12
+vsu_r_0110#branch                      5.4e-12
+vsu_f_0105#branch                  -5.4001e-12
+vsu_r_0105#branch                      5.4e-12
+vsu_f_0100#branch                  -5.4001e-12
+vsu_r_0100#branch                      5.4e-12
+vsu_f_0095#branch                 -5.39999e-12
+vsu_r_0095#branch                      5.4e-12
+vsu_f_0090#branch                  -5.4001e-12
+vsu_r_0090#branch                      5.4e-12
+vsu_f_0085#branch                  -5.4001e-12
+vsu_r_0085#branch                      5.4e-12
+vsu_f_0080#branch                  -5.4001e-12
+vsu_r_0080#branch                      5.4e-12
+vsu_f_0075#branch                  -5.4001e-12
+vsu_r_0075#branch                      5.4e-12
+vsu_f_0070#branch                 -5.40004e-12
+vsu_r_0070#branch                      5.4e-12
+vsu_f_0065#branch                 -5.40004e-12
+vsu_r_0065#branch                      5.4e-12
+vsu_f_0060#branch                 -5.40004e-12
+vsu_r_0060#branch                      5.4e-12
+vsu_f_0055#branch                 -5.40004e-12
+vsu_r_0055#branch                      5.4e-12
+vsu_f_0050#branch                 -5.40004e-12
+vsu_r_0050#branch                      5.4e-12
+vsu_f_0045#branch                 -5.40004e-12
+vsu_r_0045#branch                      5.4e-12
+vsu_f_0040#branch                 -5.40004e-12
+vsu_r_0040#branch                      5.4e-12
+vsu_f_0035#branch                 -5.40004e-12
+vsu_r_0035#branch                      5.4e-12
+vsu_f_0030#branch                 -5.40004e-12
+vsu_r_0030#branch                      5.4e-12
+vsu_f_0025#branch                 -5.40004e-12
+vsu_r_0025#branch                      5.4e-12
+vsu_f_0020#branch                 -5.40004e-12
+vsu_r_0020#branch                      5.4e-12
+vsu_f_0015#branch                 -5.40004e-12
+vsu_r_0015#branch                      5.4e-12
+vsu_f_0010#branch                 -5.40004e-12
+vsu_r_0010#branch                      5.4e-12
+vsu_f_0005#branch                  -5.4001e-12
+vsu_r_0005#branch                      5.4e-12
+vsu_f_0000#branch                 -5.40004e-12
+vsu_r_0000#branch                      5.4e-12
+vclk#branch                                  0
+vdd#branch                          -0.0152995
+
+
+No. of Data Rows : 26269
+
+  Measurements for Transient Analysis
+
+q_su_r_0000         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0000         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0005         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0005         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0010         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0010         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0015         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0015         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0020         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0020         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0025         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0025         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0030         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0030         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0035         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0035         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0040         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0040         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0045         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0045         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0050         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0050         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0055         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0055         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0060         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0060         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0065         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0065         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0070         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0070         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0075         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0075         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0080         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0080         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0085         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0085         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0090         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0090         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0095         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0095         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0100         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0100         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0105         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0105         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0110         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0110         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0115         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0115         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0120         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0120         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0125         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0125         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0130         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0130         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0135         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0135         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0140         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0140         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0145         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0145         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0150         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0150         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0175         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0175         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0200         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0200         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0250         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0250         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0300         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0300         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0400         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0400         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0500         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0500         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0700         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0700         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_1000         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_1000         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m150         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m150         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m145         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m145         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m140         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m140         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m135         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m135         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m130         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m130         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m125         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m125         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m120         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m120         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m115         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m115         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m110         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m110         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m105         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m105         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m100         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m100         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m095         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m095         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m090         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m090         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m085         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m085         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m080         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m080         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m075         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m075         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m070         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m070         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m065         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m065         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m060         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m060         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m055         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m055         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m050         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m050         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m045         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m045         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m040         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m040         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m035         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m035         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m030         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m030         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m025         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m025         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m020         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m020         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m015         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m015         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m010         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m010         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m005         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m005         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p000         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p000         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p005         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p005         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p010         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p010         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p015         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p015         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p020         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p020         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p025         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p025         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p030         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p030         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p035         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p035         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p040         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p040         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p045         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p045         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p050         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p050         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p055         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p055         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p060         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p060         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p065         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p065         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p070         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p070         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p075         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p075         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p080         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p080         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p085         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p085         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p090         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p090         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p095         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p095         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p100         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p100         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+tcq_r               =  2.20045e-10 targ=  2.22700e-08 trig=  2.20500e-08
+tcq_f               =  1.78642e-10 targ=  2.22286e-08 trig=  2.20500e-08
+
+===== ALL POST-LAYOUT DFF TIMING SWEEPS COMPLETE =====
+Setup: inspect q_su_r_* and q_su_f_* averages
+Hold: inspect q_ho_r_* and q_ho_f_* averages
+Clock-to-Q values are tcq_r and tcq_f (10 fF output load).
+Logic interpretation: Q <= 0.54 V is LOW
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 1.98e-12 is less than W.
+Warning: Ps = 3.24e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 5.04e-12 is less than W.
+Warning: Ps = 5.04e-12 is less than W.
+
+  Measurements for Transient Analysis
+
+q_su_r_0000         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0000         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0005         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0005         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0010         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0010         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0015         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0015         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0020         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0020         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0025         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0025         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0030         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0030         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0035         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0035         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0040         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0040         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0045         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0045         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0050         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0050         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0055         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0055         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0060         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0060         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0065         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0065         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0070         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0070         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0075         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0075         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0080         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0080         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0085         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0085         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0090         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0090         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0095         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0095         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0100         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0100         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0105         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0105         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0110         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0110         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0115         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0115         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0120         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0120         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0125         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0125         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0130         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0130         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0135         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0135         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0140         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0140         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0145         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0145         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0150         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0150         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0175         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0175         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0200         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0200         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0250         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0250         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0300         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0300         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0400         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0400         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0500         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0500         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_0700         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_0700         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_su_r_1000         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_su_f_1000         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m150         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m150         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m145         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m145         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m140         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m140         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m135         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m135         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m130         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m130         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m125         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m125         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m120         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m120         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m115         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m115         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m110         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m110         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m105         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m105         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m100         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m100         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m095         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m095         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m090         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m090         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m085         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m085         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m080         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m080         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m075         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m075         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m070         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m070         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m065         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m065         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m060         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m060         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m055         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m055         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m050         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m050         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m045         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m045         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m040         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m040         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m035         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m035         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m030         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m030         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m025         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m025         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m020         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m020         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m015         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m015         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m010         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m010         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_m005         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_m005         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p000         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p000         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p005         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p005         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p010         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p010         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p015         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p015         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p020         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p020         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p025         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p025         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p030         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p030         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p035         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p035         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p040         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p040         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p045         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p045         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p050         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p050         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p055         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p055         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p060         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p060         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p065         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p065         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p070         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p070         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p075         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p075         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p080         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p080         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p085         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p085         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p090         =  8.31245e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p090         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p095         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p095         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+q_ho_r_p100         =  8.31246e-09 from=  2.40000e-08 to=  2.49005e-08
+q_ho_f_p100         =  1.80000e+00 from=  2.40000e-08 to=  2.49005e-08
+tcq_r               =  2.20045e-10 targ=  2.22700e-08 trig=  2.20500e-08
+tcq_f               =  1.78642e-10 targ=  2.22286e-08 trig=  2.20500e-08
+
+
+Total analysis time (seconds) = 76.3627
+
+Total elapsed time (seconds) = 76.510 
+
+Total DRAM available = 16384.000 MB.
+DRAM currently available = 5860.531 MB.
+Maximum ngspice program size =  116.406 MB.
+Current ngspice program size =  116.406 MB.
+

@@ -1,0 +1,400 @@
+cp_cla4_registered_V3_AltPolarity_BlockLookahead
+.include TSMC_180nm.txt
+
+.param LAMBDA=0.09u
+.param width_N_inv={10*LAMBDA}
+.param width_P_inv={20*LAMBDA}
+.param width_N_xor={20*LAMBDA}
+.param width_P_xor={40*LAMBDA}
+.param width_N_nand={20*LAMBDA}
+.param width_P_nand={20*LAMBDA}
+
+.global gnd vdd vdd_inv
+
+VDD vdd gnd 1.8V
+VX vdd vdd_inv 0V
+
+* ---------------------------------------------------------------------------
+* Dedicated Part-I power run: PRELAYOUT_SIGNED_HOLD
+* signed hold = -28 ps; A=1111, B=0000; C0 toggles at each CLK rising crossing.
+* CLK and C0 50% crossings begin at 1.050 ns.
+* ---------------------------------------------------------------------------
+.param TCLK=570.670p
+VCLK CLK gnd PULSE(0 1.8 1n 100p 100p {TCLK/2-100p} {TCLK})
+VC0  C0  gnd PULSE(0 1.8 1n 100p 100p {TCLK-100p} {2*TCLK})
+
+VA0 A0 gnd DC 1.8
+VA1 A1 gnd DC 1.8
+VA2 A2 gnd DC 1.8
+VA3 A3 gnd DC 1.8
+VB0 B0 gnd DC 0
+VB1 B1 gnd DC 0
+VB2 B2 gnd DC 0
+VB3 B3 gnd DC 0
+
+* V3: alternating-polarity AOI/OAI carry network with 2+2 block lookahead.
+* Carry propagate uses (A OR B); SUM still uses (A XOR B).
+* Original pre-layout transistor-level adder, device sizing, and output-load stages are retained.
+* Functional/delay stimuli are replaced by the constant-operand power stimulus.
+
+* ---------------- Gate library ----------------
+
+.subckt INV A Y params: LAMBDA=0.09u width_N=0.9u width_P=1.8u
+MP1 Y A vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+MN1 Y A gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+.ends INV
+
+.subckt NAND2 A B Y params: LAMBDA=0.09u width_N=1.8u width_P=1.8u
+MP1 Y A vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+MP2 Y B vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+MN1 Y A nmid gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+MN2 nmid B gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+.ends NAND2
+
+.subckt NOR2 A B Y params: LAMBDA=0.09u width_N=0.9u width_P=3.6u
+MP1 nmid A vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+MP2 Y B nmid vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+MN1 Y A gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+MN2 Y B gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+.ends NOR2
+
+.subckt AND2 A B Y params: LAMBDA=0.09u width_N_inv=0.9u width_P_inv=1.8u width_N_nand=1.8u width_P_nand=1.8u
+XN1 A B N NAND2 LAMBDA={LAMBDA} width_N={width_N_nand} width_P={width_P_nand}
+XI1 N Y INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+.ends AND2
+
+.subckt OR2 A B Y params: LAMBDA=0.09u width_N_inv=0.9u width_P_inv=1.8u width_N_nor=0.9u width_P_nor=3.6u
+XN1 A B N NOR2 LAMBDA={LAMBDA} width_N={width_N_nor} width_P={width_P_nor}
+XI1 N Y INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+.ends OR2
+
+.subckt XOR2 A B Y params: LAMBDA=0.09u width_N=1.8u width_P=3.6u width_N_inv=0.9u width_P_inv=1.8u
+XIA A Abar INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XIB B Bbar INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+MP1 n1 A vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+MP2 Y Bbar n1 vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+MP3 n2 Abar vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+MP4 Y B n2 vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+MN1 Y A nmid1 gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+MN2 nmid1 B gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+MN3 Y Abar nmid2 gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+MN4 nmid2 Bbar gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+.ends XOR2
+
+* ---------------- Adder blocks ----------------
+
+.subckt PG4 A0 A1 A2 A3 B0 B1 B2 B3 P0 P1 P2 P3 G1 G2 G3 PC1 PC2 PC3 PCN0 PCN2 GN0 GN2
++ params: LAMBDA=0.09u width_N_inv=0.9u width_P_inv=1.8u width_N_xor=1.8u width_P_xor=3.6u
+* P0..P3 are XOR propagate signals used only by the SUM network.
+XP0 A0 B0 P0 XOR2 LAMBDA={LAMBDA} width_N={width_N_xor} width_P={width_P_xor} width_N_inv={width_N_inv} width_P_inv={width_P_inv}
+XP1 A1 B1 P1 XOR2 LAMBDA={LAMBDA} width_N={width_N_xor} width_P={width_P_xor} width_N_inv={width_N_inv} width_P_inv={width_P_inv}
+XP2 A2 B2 P2 XOR2 LAMBDA={LAMBDA} width_N={width_N_xor} width_P={width_P_xor} width_N_inv={width_N_inv} width_P_inv={width_P_inv}
+XP3 A3 B3 P3 XOR2 LAMBDA={LAMBDA} width_N={width_N_xor} width_P={width_P_xor} width_N_inv={width_N_inv} width_P_inv={width_P_inv}
+* Carry uses OR-propagate Pc=A OR B. This is valid with G=A AND B:
+* Cnext = G OR (Pc AND Cprev), since G=1 already forces carry=1.
+XG1 A1 B1 G1 AND2_FAST LAMBDA={LAMBDA}
+XG2 A2 B2 G2 AND2_FAST LAMBDA={LAMBDA}
+XG3 A3 B3 G3 AND2_FAST LAMBDA={LAMBDA}
+XPC1 A1 B1 PC1 OR2_FAST LAMBDA={LAMBDA}
+XPC2 A2 B2 PC2 OR2_FAST LAMBDA={LAMBDA}
+XPC3 A3 B3 PC3 OR2_FAST LAMBDA={LAMBDA}
+* Complemented bit-0 and bit-2 terms feed OAI21 carry stages directly.
+XPCN0 A0 B0 PCN0 NOR2_FAST LAMBDA={LAMBDA}
+XPCN2 A2 B2 PCN2 NOR2_FAST LAMBDA={LAMBDA}
+XGN0 A0 B0 GN0 NAND2_FAST LAMBDA={LAMBDA}
+XGN2 A2 B2 GN2 NAND2_FAST LAMBDA={LAMBDA}
+.ends PG4
+
+* AOI21 implements Z = NOT((A AND B) OR C); AO21 adds an inverter.
+* The series devices are upsized to compensate for the two-device stack.
+* Diffusion area/perimeter terms follow the same convention as the original gate library.
+.subckt AOI21 A B C Z params: LAMBDA=0.09u WN_STACK=1.8u WN_SINGLE=0.9u WP_STACK=3.6u
+MN1 nstack A gnd gnd CMOSN W={WN_STACK} L={2*LAMBDA}
++ AS={5*WN_STACK*LAMBDA} PS={10*LAMBDA+2*WN_STACK}
++ AD={5*WN_STACK*LAMBDA} PD={10*LAMBDA+2*WN_STACK}
+MN2 Z B nstack gnd CMOSN W={WN_STACK} L={2*LAMBDA}
++ AS={5*WN_STACK*LAMBDA} PS={10*LAMBDA+2*WN_STACK}
++ AD={5*WN_STACK*LAMBDA} PD={10*LAMBDA+2*WN_STACK}
+MN3 Z C gnd gnd CMOSN W={WN_SINGLE} L={2*LAMBDA}
++ AS={5*WN_SINGLE*LAMBDA} PS={10*LAMBDA+2*WN_SINGLE}
++ AD={5*WN_SINGLE*LAMBDA} PD={10*LAMBDA+2*WN_SINGLE}
+MP1 npu A vdd_inv vdd_inv CMOSP W={WP_STACK} L={2*LAMBDA}
++ AS={5*WP_STACK*LAMBDA} PS={10*LAMBDA+2*WP_STACK}
++ AD={5*WP_STACK*LAMBDA} PD={10*LAMBDA+2*WP_STACK}
+MP2 npu B vdd_inv vdd_inv CMOSP W={WP_STACK} L={2*LAMBDA}
++ AS={5*WP_STACK*LAMBDA} PS={10*LAMBDA+2*WP_STACK}
++ AD={5*WP_STACK*LAMBDA} PD={10*LAMBDA+2*WP_STACK}
+MP3 Z C npu vdd_inv CMOSP W={WP_STACK} L={2*LAMBDA}
++ AS={5*WP_STACK*LAMBDA} PS={10*LAMBDA+2*WP_STACK}
++ AD={5*WP_STACK*LAMBDA} PD={10*LAMBDA+2*WP_STACK}
+.ends AOI21
+
+
+* OAI21 implements Z = NOT((A OR B) AND C).
+* Its pull-down is C in series with (A parallel B); pull-up is the dual.
+* Wider series PMOS devices compensate the two-device pull-up stack.
+.subckt OAI21_FAST A B C Z params: LAMBDA=0.09u WN_PAR=2.7u WN_SER=2.7u WP_SER=7.2u WP_SINGLE=3.6u
+MN1 Z A nmid gnd CMOSN W={WN_PAR} L={2*LAMBDA}
++ AS={5*WN_PAR*LAMBDA} PS={10*LAMBDA+2*WN_PAR}
++ AD={5*WN_PAR*LAMBDA} PD={10*LAMBDA+2*WN_PAR}
+MN2 Z B nmid gnd CMOSN W={WN_PAR} L={2*LAMBDA}
++ AS={5*WN_PAR*LAMBDA} PS={10*LAMBDA+2*WN_PAR}
++ AD={5*WN_PAR*LAMBDA} PD={10*LAMBDA+2*WN_PAR}
+MN3 nmid C gnd gnd CMOSN W={WN_SER} L={2*LAMBDA}
++ AS={5*WN_SER*LAMBDA} PS={10*LAMBDA+2*WN_SER}
++ AD={5*WN_SER*LAMBDA} PD={10*LAMBDA+2*WN_SER}
+MP1 Z C vdd_inv vdd_inv CMOSP W={WP_SINGLE} L={2*LAMBDA}
++ AS={5*WP_SINGLE*LAMBDA} PS={10*LAMBDA+2*WP_SINGLE}
++ AD={5*WP_SINGLE*LAMBDA} PD={10*LAMBDA+2*WP_SINGLE}
+MP2 npu A vdd_inv vdd_inv CMOSP W={WP_SER} L={2*LAMBDA}
++ AS={5*WP_SER*LAMBDA} PS={10*LAMBDA+2*WP_SER}
++ AD={5*WP_SER*LAMBDA} PD={10*LAMBDA+2*WP_SER}
+MP3 Z B npu vdd_inv CMOSP W={WP_SER} L={2*LAMBDA}
++ AS={5*WP_SER*LAMBDA} PS={10*LAMBDA+2*WP_SER}
++ AD={5*WP_SER*LAMBDA} PD={10*LAMBDA+2*WP_SER}
+.ends OAI21_FAST
+
+.subckt NAND2_FAST A B Y params: LAMBDA=0.09u
+XN A B Y NAND2 LAMBDA={LAMBDA} width_N=2.7u width_P=2.7u
+.ends NAND2_FAST
+
+.subckt NOR2_FAST A B Y params: LAMBDA=0.09u
+XN A B Y NOR2 LAMBDA={LAMBDA} width_N=1.35u width_P=5.4u
+.ends NOR2_FAST
+
+
+
+* Stronger 2-input AND and OR cells used only on the carry network.
+.subckt AND2_FAST A B Y params: LAMBDA=0.09u
+XN1 A B N NAND2 LAMBDA={LAMBDA} width_N=2.7u width_P=2.7u
+XI1 N Y INV LAMBDA={LAMBDA} width_N=1.8u width_P=3.6u
+.ends AND2_FAST
+
+.subckt OR2_FAST A B Y params: LAMBDA=0.09u
+XN1 A B N NOR2 LAMBDA={LAMBDA} width_N=1.35u width_P=5.4u
+XI1 N Y INV LAMBDA={LAMBDA} width_N=1.8u width_P=3.6u
+.ends OR2_FAST
+
+.subckt CLG PC1 PC2 PC3 PCN0 PCN2 GN0 GN2 G1 G2 G3 C0 C1 C2B C2 C3 C4 C0B PC23B G23B params: LAMBDA=0.09u
+* C1 = G0 + Pc0*C0, implemented as OAI21 with complemented G0/Pc0/C0.
+XC0B C0 C0B INV LAMBDA={LAMBDA} width_N=1.8u width_P=3.6u
+XC1 PCN0 C0B GN0 C1 OAI21_FAST LAMBDA={LAMBDA}
+* C2B = NOT(G1 + Pc1*C1); keep complemented carry for the next stages.
+XC2B PC1 C1 G1 C2B AOI21 LAMBDA={LAMBDA} WN_STACK=2.7u WN_SINGLE=1.35u WP_STACK=5.4u
+XC2 C2B C2 INV LAMBDA={LAMBDA}
+* C3 = G2 + Pc2*C2, using complemented signals in OAI21.
+XC3 PCN2 C2B GN2 C3 OAI21_FAST LAMBDA={LAMBDA}
+* Two-bit upper block: G23 = G3 + Pc3*G2; P23 = Pc3*Pc2.
+* C4 = G23 + P23*C2, implemented as OAI21 using G23B/P23B/C2B.
+XPC23B PC2 PC3 PC23B NAND2_FAST LAMBDA={LAMBDA}
+XG23B PC3 G2 G3 G23B AOI21 LAMBDA={LAMBDA} WN_STACK=2.7u WN_SINGLE=1.35u WP_STACK=5.4u
+XC4 PC23B C2B G23B C4 OAI21_FAST LAMBDA={LAMBDA}
+.ends CLG
+
+.subckt SUM4 P0 P1 P2 P3 C0 C1 C2 C3 S0 S1 S2 S3
++ params: LAMBDA=0.09u width_N_xor=1.8u width_P_xor=3.6u width_N_inv=0.9u width_P_inv=1.8u
+XS0 P0 C0 S0 XOR2 LAMBDA={LAMBDA} width_N={width_N_xor} width_P={width_P_xor} width_N_inv={width_N_inv} width_P_inv={width_P_inv}
+XS1 P1 C1 S1 XOR2 LAMBDA={LAMBDA} width_N={width_N_xor} width_P={width_P_xor} width_N_inv={width_N_inv} width_P_inv={width_P_inv}
+XS2 P2 C2 S2 XOR2 LAMBDA={LAMBDA} width_N={width_N_xor} width_P={width_P_xor} width_N_inv={width_N_inv} width_P_inv={width_P_inv}
+XS3 P3 C3 S3 XOR2 LAMBDA={LAMBDA} width_N={width_N_xor} width_P={width_P_xor} width_N_inv={width_N_inv} width_P_inv={width_P_inv}
+.ends SUM4
+
+* ---------------- Flip-flop ----------------
+
+.subckt TG_LATCH D Q E EB params: LAMBDA=0.09u width_N_inv=0.9u width_P_inv=1.8u width_N_tg=0.9u width_P_tg=1.8u
+MNIN X E D gnd CMOSN W={width_N_tg} L={2*LAMBDA}
++ AS={5*width_N_tg*LAMBDA} PS={10*LAMBDA+2*width_N_tg}
++ AD={5*width_N_tg*LAMBDA} PD={10*LAMBDA+2*width_N_tg}
+MPIN X EB D vdd_inv CMOSP W={width_P_tg} L={2*LAMBDA}
++ AS={5*width_P_tg*LAMBDA} PS={10*LAMBDA+2*width_P_tg}
++ AD={5*width_P_tg*LAMBDA} PD={10*LAMBDA+2*width_P_tg}
+XI1 X XB INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XI2 XB Q INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+MNFB X EB Q gnd CMOSN W={width_N_tg} L={2*LAMBDA}
++ AS={5*width_N_tg*LAMBDA} PS={10*LAMBDA+2*width_N_tg}
++ AD={5*width_N_tg*LAMBDA} PD={10*LAMBDA+2*width_N_tg}
+MPFB X E Q vdd_inv CMOSP W={width_P_tg} L={2*LAMBDA}
++ AS={5*width_P_tg*LAMBDA} PS={10*LAMBDA+2*width_P_tg}
++ AD={5*width_P_tg*LAMBDA} PD={10*LAMBDA+2*width_P_tg}
+.ends TG_LATCH
+
+.subckt DFF D CLK Q params: LAMBDA=0.09u width_N_inv=0.9u width_P_inv=1.8u width_N_tg=0.9u width_P_tg=1.8u
+XCB CLK CLKB INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XM D QM CLKB CLK TG_LATCH LAMBDA={LAMBDA} width_N_inv={width_N_inv} width_P_inv={width_P_inv} width_N_tg={width_N_tg} width_P_tg={width_P_tg}
+XS QM Q CLK CLKB TG_LATCH LAMBDA={LAMBDA} width_N_inv={width_N_inv} width_P_inv={width_P_inv} width_N_tg={width_N_tg} width_P_tg={width_P_tg}
+.ends DFF
+
+* ---------------- Full circuit (Fig. 1(i)) ----------------
+
+* Input registers on A and B. C0 drives the adder directly.
+XDA0 A0 CLK QA0 DFF
+XDA1 A1 CLK QA1 DFF
+XDA2 A2 CLK QA2 DFF
+XDA3 A3 CLK QA3 DFF
+
+XDB0 B0 CLK QB0 DFF
+XDB1 B1 CLK QB1 DFF
+XDB2 B2 CLK QB2 DFF
+XDB3 B3 CLK QB3 DFF
+
+* Adder core: propagate/generate, carry-lookahead, sum
+XPG QA0 QA1 QA2 QA3 QB0 QB1 QB2 QB3 P0 P1 P2 P3 G1 G2 G3 PC1 PC2 PC3 PCN0 PCN2 GN0 GN2 PG4
++ LAMBDA={LAMBDA} width_N_inv={width_N_inv} width_P_inv={width_P_inv}
++ width_N_xor={width_N_xor} width_P_xor={width_P_xor}
+
+XCLG PC1 PC2 PC3 PCN0 PCN2 GN0 GN2 G1 G2 G3 C0 C1 C2B C2 C3 C4 C0B PC23B G23B CLG
++ LAMBDA={LAMBDA}
+
+XSUM P0 P1 P2 P3 C0 C1 C2 C3 S0 S1 S2 S3 SUM4
++ LAMBDA={LAMBDA} width_N_xor={width_N_xor} width_P_xor={width_P_xor}
++ width_N_inv={width_N_inv} width_P_inv={width_P_inv}
+
+* Output load inverter stages: specified Wp/Wn = 20lambda/10lambda.
+XL0 S0 LOUT0 INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XL1 S1 LOUT1 INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XL2 S2 LOUT2 INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XL3 S3 LOUT3 INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XL4 C4 LOUT4 INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+
+* Output DFFs capture the inverted signals.
+XDS0 LOUT0 CLK QS0N DFF
+XDS1 LOUT1 CLK QS1N DFF
+XDS2 LOUT2 CLK QS2N DFF
+XDS3 LOUT3 CLK QS3N DFF
+XDC4 LOUT4 CLK QC4N DFF
+
+* Restore true output polarity: QS = S, QC4 = C4.
+XQ0 QS0N QS0 INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XQ1 QS1N QS1 INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XQ2 QS2N QS2 INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XQ3 QS3N QS3 INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+XQ4 QC4N QC4 INV LAMBDA={LAMBDA} width_N={width_N_inv} width_P={width_P_inv}
+
+* ---------------- Functional verification ----------------
+* Each output is averaged over the stable interval after its capture edge.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* ---------------- C0 direct-path delay measurements ----------------
+
+
+
+* ---------------- B0 combinational-path measurements ----------------
+
+
+
+* ---------------- Power and glitch metrics retained from original circuit ----------------
+
+.meas tran iavg AVG i(VX) FROM=2.191340n TO=7.898040n
+
+
+* =====================================================
+* Registered input-to-output paths.
+* Delay is measured from the 0.9 V rising clock crossing to LOUT.
+* The clock crossing occurs at x.05 ns for the selected x ns edge.
+* =====================================================
+
+* ---------------- B0 rising and falling ----------------
+
+
+
+
+
+* ---------------- A0 falling and rising ----------------
+
+
+
+* ---------------- A1 falling and rising ----------------
+
+
+
+* ---------------- B1 falling and rising ----------------
+
+
+
+* ---------------- B2 rising and falling ----------------
+
+
+
+* ---------------- B3 rising and falling ----------------
+
+
+
+* ---------------- A2 falling and rising ----------------
+* A=1100, B=0100, C0=0.
+
+
+
+* ---------------- A3 falling and rising ----------------
+* A=1111, B=0111, C0=0.
+
+
+
+* V3 timing decomposition of the B0-rising path (the V2 critical path).
+* B0 rises at 261.1 ns; the input register captures it at the 270.05 ns clock edge.
+
+* C0-rising path decomposition. This checks the other independent carry input.
+
+.tran 1p 8.100n
+
+.save v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(C0) v(CLK)
++ v(QA0) v(QA1) v(QA2) v(QA3) v(QB0) v(QB1) v(QB2) v(QB3)
++ v(P0) v(P1) v(P2) v(P3) v(G1) v(G2) v(G3) v(PC1) v(PC2) v(PC3)
++ v(PCN0) v(PCN2) v(GN0) v(GN2) v(C0B) v(C1) v(C2B) v(C2) v(C3) v(PC23B) v(G23B) v(C4)
++ v(S0) v(S1) v(S2) v(S3)
++ v(QS0) v(QS1) v(QS2) v(QS3) v(QC4) i(VX)
++ v(LOUT0) v(LOUT1) v(LOUT2) v(LOUT3) v(LOUT4)
+
+* Batch mode executes the .tran and .meas statements once.
+* Average power is calculated from measured iavg: Pavg = 1.8 * abs(iavg).
+
+.end

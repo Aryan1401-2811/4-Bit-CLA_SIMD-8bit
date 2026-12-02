@@ -1,0 +1,573 @@
+* ============================================================================
+* PART-II PRE-LAYOUT: FINAL PART-I TRANSISTOR-LEVEL CLA + SIMD verification
+* This deck performs: 10 registered functional vectors, carry-isolation tests,
+* Mode-0 baseline/SIMD delay in both directions and all outputs, Mode-1 upper
+* and lower lane delay, Q4(a) Cin0-to-S7 penalty, and fmax estimates.
+*
+* Include files must be in this directory:
+*   TSMC_180nm.txt, part2_cla_cells.inc, part2_adders.inc, part2_registered.inc
+*
+* Circuit logic/sizing is reused from final Part-I. No transistor widths changed.
+* Supply=1.8V, lambda=0.09um, channel length=0.18um.
+* ============================================================================
+.global gnd vdd vdd_inv
+.include "TSMC_180nm.txt"
+.include "part2_cla_cells.inc"
+.include "part2_adders.inc"
+.include "part2_registered.inc"
+
+.param LAMBDA=0.09u
+.param TCLK_FUNC=10n
+.param TSETUP=75p
+.param THOLD_SIGNED=-25p
+.param THOLD_ZERO=0p
+VDD vdd gnd 1.8
+VX vdd vdd_inv 0
+
+* ---------------------------------------------------------------------------
+* A. REGISTERED FUNCTIONAL VERIFICATION (10 vectors from earlier report)
+* Operand A/B changes just after a clock edge. Cin and SIMD_MODE are delayed
+* by one cycle so each external carry/control value aligns with registered A/B
+* at the output-register capture edge. Sample outputs 0.3*T after capture.
+* ---------------------------------------------------------------------------
+VCLK_FUNC CLK_FUNC gnd PULSE(0 1.8 5n 100p 100p 4.9n 10n)
+VFA0 FA0 gnd PWL(0.000n 1.8 16.050n 1.8 16.150n 0.0 26.050n 0.0
++ 26.150n 1.8 66.050n 1.8 66.150n 0.0 86.050n 0.0
++ 86.150n 1.8 140.000n 1.8)
+VFA1 FA1 gnd PWL(0.000n 1.8 6.050n 1.8 6.150n 0.0 16.050n 0.0
++ 16.150n 1.8 66.050n 1.8 66.150n 0.0 76.050n 0.0
++ 76.150n 1.8 140.000n 1.8)
+VFA2 FA2 gnd PWL(0.000n 1.8 16.050n 1.8 16.150n 0.0 26.050n 0.0
++ 26.150n 1.8 66.050n 1.8 66.150n 0.0 86.050n 0.0
++ 86.150n 1.8 140.000n 1.8)
+VFA3 FA3 gnd PWL(0.000n 1.8 6.050n 1.8 6.150n 0.0 16.050n 0.0
++ 16.150n 1.8 140.000n 1.8)
+VFA4 FA4 gnd PWL(0.000n 1.8 6.050n 1.8 6.150n 0.0 26.050n 0.0
++ 26.150n 1.8 36.050n 1.8 36.150n 0.0 66.050n 0.0
++ 66.150n 1.8 86.050n 1.8 86.150n 0.0 140.000n 0.0)
+VFA5 FA5 gnd PWL(0.000n 1.8 36.050n 1.8 36.150n 0.0 56.050n 0.0
++ 56.150n 1.8 76.050n 1.8 76.150n 0.0 86.050n 0.0
++ 86.150n 1.8 140.000n 1.8)
+VFA6 FA6 gnd PWL(0.000n 1.8 16.050n 1.8 16.150n 0.0 26.050n 0.0
++ 26.150n 1.8 36.050n 1.8 36.150n 0.0 56.050n 0.0
++ 56.150n 1.8 140.000n 1.8)
+VFA7 FA7 gnd PWL(0.000n 1.8 6.050n 1.8 6.150n 0.0 16.050n 0.0
++ 16.150n 1.8 36.050n 1.8 36.150n 0.0 66.050n 0.0
++ 66.150n 1.8 76.050n 1.8 76.150n 0.0 140.000n 0.0)
+VFB0 FB0 gnd PWL(0.000n 1.8 66.050n 1.8 66.150n 0.0 76.050n 0.0
++ 76.150n 1.8 140.000n 1.8)
+VFB1 FB1 gnd PWL(0.000n 0.0 26.050n 0.0 26.150n 1.8 36.050n 1.8
++ 36.150n 0.0 140.000n 0.0)
+VFB2 FB2 gnd PWL(0.000n 0.0 6.050n 0.0 6.150n 1.8 36.050n 1.8
++ 36.150n 0.0 76.050n 0.0 76.150n 1.8 86.050n 1.8
++ 86.150n 0.0 140.000n 0.0)
+VFB3 FB3 gnd PWL(0.000n 0.0 26.050n 0.0 26.150n 1.8 36.050n 1.8
++ 36.150n 0.0 66.050n 0.0 66.150n 1.8 76.050n 1.8
++ 76.150n 0.0 140.000n 0.0)
+VFB4 FB4 gnd PWL(0.000n 0.0 6.050n 0.0 6.150n 1.8 36.050n 1.8
++ 36.150n 0.0 56.050n 0.0 56.150n 1.8 76.050n 1.8
++ 76.150n 0.0 86.050n 0.0 86.150n 1.8 140.000n 1.8)
+VFB5 FB5 gnd PWL(0.000n 0.0 26.050n 0.0 26.150n 1.8 36.050n 1.8
++ 36.150n 0.0 56.050n 0.0 56.150n 1.8 140.000n 1.8)
+VFB6 FB6 gnd PWL(0.000n 0.0 16.050n 0.0 16.150n 1.8 36.050n 1.8
++ 36.150n 0.0 66.050n 0.0 66.150n 1.8 76.050n 1.8
++ 76.150n 0.0 140.000n 0.0)
+VFB7 FB7 gnd PWL(0.000n 0.0 26.050n 0.0 26.150n 1.8 36.050n 1.8
++ 36.150n 0.0 66.050n 0.0 66.150n 1.8 86.050n 1.8
++ 86.150n 0.0 140.000n 0.0)
+VFCIN FCIN gnd PWL(0.000n 0.0 16.050n 0.0 16.150n 1.8 26.050n 1.8
++ 26.150n 0.0 36.050n 0.0 36.150n 1.8 46.050n 1.8
++ 46.150n 0.0 76.050n 0.0 76.150n 1.8 96.050n 1.8
++ 96.150n 0.0 140.000n 0.0)
+VFMODE FMODE gnd PWL(0.000n 0.0 56.050n 0.0 56.150n 1.8 96.050n 1.8
++ 96.150n 0.0 140.000n 0.0)
+
+* Baseline direct 8-bit registered adder (inter-block carry is ungated).
+XFB FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN CLK_FUNC
++ BCS0 BCS1 BCS2 BCS3 BCS4 BCS5 BCS6 BCS7 BC4_0 BC4_1
++ BQS0 BQS1 BQS2 BQS3 BQS4 BQS5 BQS6 BQS7 BQC4_0 BQC4_1 ADD8_PIPE_BASE LAMBDA={LAMBDA}
+
+* SIMD registered adder: upper CIN = C4_0 AND NOT(SIMD_MODE).
+XFS FA0 FA1 FA2 FA3 FA4 FA5 FA6 FA7 FB0 FB1 FB2 FB3 FB4 FB5 FB6 FB7 FCIN FMODE CLK_FUNC
++ SCS0 SCS1 SCS2 SCS3 SCS4 SCS5 SCS6 SCS7 SC4_0 SC4_1
++ SQS0 SQS1 SQS2 SQS3 SQS4 SQS5 SQS6 SQS7 SQC4_0 SQC4_1 FCIN_HI ADD8_PIPE_SIMD LAMBDA={LAMBDA}
+
+* Ten test vectors and expected results:
+* T1: A=0xFF, B=0x01, Cin=0, mode=0; baseline=0x00, SIMD=0x00, sample=18.0ns
+.meas tran b_t1_s0 FIND v(BQS0) AT=18.0n
+.meas tran b_t1_s1 FIND v(BQS1) AT=18.0n
+.meas tran b_t1_s2 FIND v(BQS2) AT=18.0n
+.meas tran b_t1_s3 FIND v(BQS3) AT=18.0n
+.meas tran b_t1_s4 FIND v(BQS4) AT=18.0n
+.meas tran b_t1_s5 FIND v(BQS5) AT=18.0n
+.meas tran b_t1_s6 FIND v(BQS6) AT=18.0n
+.meas tran b_t1_s7 FIND v(BQS7) AT=18.0n
+.meas tran b_t1_c40 FIND v(BQC4_0) AT=18.0n
+.meas tran b_t1_c41 FIND v(BQC4_1) AT=18.0n
+.meas tran b_t1_err PARAM='abs(b_t1_s0-0.0)+abs(b_t1_s1-0.0)+abs(b_t1_s2-0.0)+abs(b_t1_s3-0.0)+abs(b_t1_s4-0.0)+abs(b_t1_s5-0.0)+abs(b_t1_s6-0.0)+abs(b_t1_s7-0.0)+abs(b_t1_c40-1.8)+abs(b_t1_c41-1.8)'
+.meas tran s_t1_s0 FIND v(SQS0) AT=18.0n
+.meas tran s_t1_s1 FIND v(SQS1) AT=18.0n
+.meas tran s_t1_s2 FIND v(SQS2) AT=18.0n
+.meas tran s_t1_s3 FIND v(SQS3) AT=18.0n
+.meas tran s_t1_s4 FIND v(SQS4) AT=18.0n
+.meas tran s_t1_s5 FIND v(SQS5) AT=18.0n
+.meas tran s_t1_s6 FIND v(SQS6) AT=18.0n
+.meas tran s_t1_s7 FIND v(SQS7) AT=18.0n
+.meas tran s_t1_c40 FIND v(SQC4_0) AT=18.0n
+.meas tran s_t1_c41 FIND v(SQC4_1) AT=18.0n
+.meas tran s_t1_err PARAM='abs(s_t1_s0-0.0)+abs(s_t1_s1-0.0)+abs(s_t1_s2-0.0)+abs(s_t1_s3-0.0)+abs(s_t1_s4-0.0)+abs(s_t1_s5-0.0)+abs(s_t1_s6-0.0)+abs(s_t1_s7-0.0)+abs(s_t1_c40-1.8)+abs(s_t1_c41-1.8)'
+
+* T2: A=0x65, B=0x15, Cin=1, mode=0; baseline=0x7B, SIMD=0x7B, sample=28.0ns
+.meas tran b_t2_s0 FIND v(BQS0) AT=28.0n
+.meas tran b_t2_s1 FIND v(BQS1) AT=28.0n
+.meas tran b_t2_s2 FIND v(BQS2) AT=28.0n
+.meas tran b_t2_s3 FIND v(BQS3) AT=28.0n
+.meas tran b_t2_s4 FIND v(BQS4) AT=28.0n
+.meas tran b_t2_s5 FIND v(BQS5) AT=28.0n
+.meas tran b_t2_s6 FIND v(BQS6) AT=28.0n
+.meas tran b_t2_s7 FIND v(BQS7) AT=28.0n
+.meas tran b_t2_c40 FIND v(BQC4_0) AT=28.0n
+.meas tran b_t2_c41 FIND v(BQC4_1) AT=28.0n
+.meas tran b_t2_err PARAM='abs(b_t2_s0-1.8)+abs(b_t2_s1-1.8)+abs(b_t2_s2-0.0)+abs(b_t2_s3-1.8)+abs(b_t2_s4-1.8)+abs(b_t2_s5-1.8)+abs(b_t2_s6-1.8)+abs(b_t2_s7-0.0)+abs(b_t2_c40-0.0)+abs(b_t2_c41-0.0)'
+.meas tran s_t2_s0 FIND v(SQS0) AT=28.0n
+.meas tran s_t2_s1 FIND v(SQS1) AT=28.0n
+.meas tran s_t2_s2 FIND v(SQS2) AT=28.0n
+.meas tran s_t2_s3 FIND v(SQS3) AT=28.0n
+.meas tran s_t2_s4 FIND v(SQS4) AT=28.0n
+.meas tran s_t2_s5 FIND v(SQS5) AT=28.0n
+.meas tran s_t2_s6 FIND v(SQS6) AT=28.0n
+.meas tran s_t2_s7 FIND v(SQS7) AT=28.0n
+.meas tran s_t2_c40 FIND v(SQC4_0) AT=28.0n
+.meas tran s_t2_c41 FIND v(SQC4_1) AT=28.0n
+.meas tran s_t2_err PARAM='abs(s_t2_s0-1.8)+abs(s_t2_s1-1.8)+abs(s_t2_s2-0.0)+abs(s_t2_s3-1.8)+abs(s_t2_s4-1.8)+abs(s_t2_s5-1.8)+abs(s_t2_s6-1.8)+abs(s_t2_s7-0.0)+abs(s_t2_c40-0.0)+abs(s_t2_c41-0.0)'
+
+* T3: A=0xAA, B=0x55, Cin=0, mode=0; baseline=0xFF, SIMD=0xFF, sample=38.0ns
+.meas tran b_t3_s0 FIND v(BQS0) AT=38.0n
+.meas tran b_t3_s1 FIND v(BQS1) AT=38.0n
+.meas tran b_t3_s2 FIND v(BQS2) AT=38.0n
+.meas tran b_t3_s3 FIND v(BQS3) AT=38.0n
+.meas tran b_t3_s4 FIND v(BQS4) AT=38.0n
+.meas tran b_t3_s5 FIND v(BQS5) AT=38.0n
+.meas tran b_t3_s6 FIND v(BQS6) AT=38.0n
+.meas tran b_t3_s7 FIND v(BQS7) AT=38.0n
+.meas tran b_t3_c40 FIND v(BQC4_0) AT=38.0n
+.meas tran b_t3_c41 FIND v(BQC4_1) AT=38.0n
+.meas tran b_t3_err PARAM='abs(b_t3_s0-1.8)+abs(b_t3_s1-1.8)+abs(b_t3_s2-1.8)+abs(b_t3_s3-1.8)+abs(b_t3_s4-1.8)+abs(b_t3_s5-1.8)+abs(b_t3_s6-1.8)+abs(b_t3_s7-1.8)+abs(b_t3_c40-0.0)+abs(b_t3_c41-0.0)'
+.meas tran s_t3_s0 FIND v(SQS0) AT=38.0n
+.meas tran s_t3_s1 FIND v(SQS1) AT=38.0n
+.meas tran s_t3_s2 FIND v(SQS2) AT=38.0n
+.meas tran s_t3_s3 FIND v(SQS3) AT=38.0n
+.meas tran s_t3_s4 FIND v(SQS4) AT=38.0n
+.meas tran s_t3_s5 FIND v(SQS5) AT=38.0n
+.meas tran s_t3_s6 FIND v(SQS6) AT=38.0n
+.meas tran s_t3_s7 FIND v(SQS7) AT=38.0n
+.meas tran s_t3_c40 FIND v(SQC4_0) AT=38.0n
+.meas tran s_t3_c41 FIND v(SQC4_1) AT=38.0n
+.meas tran s_t3_err PARAM='abs(s_t3_s0-1.8)+abs(s_t3_s1-1.8)+abs(s_t3_s2-1.8)+abs(s_t3_s3-1.8)+abs(s_t3_s4-1.8)+abs(s_t3_s5-1.8)+abs(s_t3_s6-1.8)+abs(s_t3_s7-1.8)+abs(s_t3_c40-0.0)+abs(s_t3_c41-0.0)'
+
+* T4: A=0xFF, B=0xFF, Cin=1, mode=0; baseline=0xFF, SIMD=0xFF, sample=48.0ns
+.meas tran b_t4_s0 FIND v(BQS0) AT=48.0n
+.meas tran b_t4_s1 FIND v(BQS1) AT=48.0n
+.meas tran b_t4_s2 FIND v(BQS2) AT=48.0n
+.meas tran b_t4_s3 FIND v(BQS3) AT=48.0n
+.meas tran b_t4_s4 FIND v(BQS4) AT=48.0n
+.meas tran b_t4_s5 FIND v(BQS5) AT=48.0n
+.meas tran b_t4_s6 FIND v(BQS6) AT=48.0n
+.meas tran b_t4_s7 FIND v(BQS7) AT=48.0n
+.meas tran b_t4_c40 FIND v(BQC4_0) AT=48.0n
+.meas tran b_t4_c41 FIND v(BQC4_1) AT=48.0n
+.meas tran b_t4_err PARAM='abs(b_t4_s0-1.8)+abs(b_t4_s1-1.8)+abs(b_t4_s2-1.8)+abs(b_t4_s3-1.8)+abs(b_t4_s4-1.8)+abs(b_t4_s5-1.8)+abs(b_t4_s6-1.8)+abs(b_t4_s7-1.8)+abs(b_t4_c40-1.8)+abs(b_t4_c41-1.8)'
+.meas tran s_t4_s0 FIND v(SQS0) AT=48.0n
+.meas tran s_t4_s1 FIND v(SQS1) AT=48.0n
+.meas tran s_t4_s2 FIND v(SQS2) AT=48.0n
+.meas tran s_t4_s3 FIND v(SQS3) AT=48.0n
+.meas tran s_t4_s4 FIND v(SQS4) AT=48.0n
+.meas tran s_t4_s5 FIND v(SQS5) AT=48.0n
+.meas tran s_t4_s6 FIND v(SQS6) AT=48.0n
+.meas tran s_t4_s7 FIND v(SQS7) AT=48.0n
+.meas tran s_t4_c40 FIND v(SQC4_0) AT=48.0n
+.meas tran s_t4_c41 FIND v(SQC4_1) AT=48.0n
+.meas tran s_t4_err PARAM='abs(s_t4_s0-1.8)+abs(s_t4_s1-1.8)+abs(s_t4_s2-1.8)+abs(s_t4_s3-1.8)+abs(s_t4_s4-1.8)+abs(s_t4_s5-1.8)+abs(s_t4_s6-1.8)+abs(s_t4_s7-1.8)+abs(s_t4_c40-1.8)+abs(s_t4_c41-1.8)'
+
+* T5: A=0x0F, B=0x01, Cin=0, mode=0; baseline=0x10, SIMD=0x10, sample=58.0ns
+.meas tran b_t5_s0 FIND v(BQS0) AT=58.0n
+.meas tran b_t5_s1 FIND v(BQS1) AT=58.0n
+.meas tran b_t5_s2 FIND v(BQS2) AT=58.0n
+.meas tran b_t5_s3 FIND v(BQS3) AT=58.0n
+.meas tran b_t5_s4 FIND v(BQS4) AT=58.0n
+.meas tran b_t5_s5 FIND v(BQS5) AT=58.0n
+.meas tran b_t5_s6 FIND v(BQS6) AT=58.0n
+.meas tran b_t5_s7 FIND v(BQS7) AT=58.0n
+.meas tran b_t5_c40 FIND v(BQC4_0) AT=58.0n
+.meas tran b_t5_c41 FIND v(BQC4_1) AT=58.0n
+.meas tran b_t5_err PARAM='abs(b_t5_s0-0.0)+abs(b_t5_s1-0.0)+abs(b_t5_s2-0.0)+abs(b_t5_s3-0.0)+abs(b_t5_s4-1.8)+abs(b_t5_s5-0.0)+abs(b_t5_s6-0.0)+abs(b_t5_s7-0.0)+abs(b_t5_c40-1.8)+abs(b_t5_c41-0.0)'
+.meas tran s_t5_s0 FIND v(SQS0) AT=58.0n
+.meas tran s_t5_s1 FIND v(SQS1) AT=58.0n
+.meas tran s_t5_s2 FIND v(SQS2) AT=58.0n
+.meas tran s_t5_s3 FIND v(SQS3) AT=58.0n
+.meas tran s_t5_s4 FIND v(SQS4) AT=58.0n
+.meas tran s_t5_s5 FIND v(SQS5) AT=58.0n
+.meas tran s_t5_s6 FIND v(SQS6) AT=58.0n
+.meas tran s_t5_s7 FIND v(SQS7) AT=58.0n
+.meas tran s_t5_c40 FIND v(SQC4_0) AT=58.0n
+.meas tran s_t5_c41 FIND v(SQC4_1) AT=58.0n
+.meas tran s_t5_err PARAM='abs(s_t5_s0-0.0)+abs(s_t5_s1-0.0)+abs(s_t5_s2-0.0)+abs(s_t5_s3-0.0)+abs(s_t5_s4-1.8)+abs(s_t5_s5-0.0)+abs(s_t5_s6-0.0)+abs(s_t5_s7-0.0)+abs(s_t5_c40-1.8)+abs(s_t5_c41-0.0)'
+
+* T6: A=0x0F, B=0x01, Cin=0, mode=1; baseline=0x10, SIMD=0x00, sample=68.0ns
+.meas tran b_t6_s0 FIND v(BQS0) AT=68.0n
+.meas tran b_t6_s1 FIND v(BQS1) AT=68.0n
+.meas tran b_t6_s2 FIND v(BQS2) AT=68.0n
+.meas tran b_t6_s3 FIND v(BQS3) AT=68.0n
+.meas tran b_t6_s4 FIND v(BQS4) AT=68.0n
+.meas tran b_t6_s5 FIND v(BQS5) AT=68.0n
+.meas tran b_t6_s6 FIND v(BQS6) AT=68.0n
+.meas tran b_t6_s7 FIND v(BQS7) AT=68.0n
+.meas tran b_t6_c40 FIND v(BQC4_0) AT=68.0n
+.meas tran b_t6_c41 FIND v(BQC4_1) AT=68.0n
+.meas tran b_t6_err PARAM='abs(b_t6_s0-0.0)+abs(b_t6_s1-0.0)+abs(b_t6_s2-0.0)+abs(b_t6_s3-0.0)+abs(b_t6_s4-1.8)+abs(b_t6_s5-0.0)+abs(b_t6_s6-0.0)+abs(b_t6_s7-0.0)+abs(b_t6_c40-1.8)+abs(b_t6_c41-0.0)'
+.meas tran s_t6_s0 FIND v(SQS0) AT=68.0n
+.meas tran s_t6_s1 FIND v(SQS1) AT=68.0n
+.meas tran s_t6_s2 FIND v(SQS2) AT=68.0n
+.meas tran s_t6_s3 FIND v(SQS3) AT=68.0n
+.meas tran s_t6_s4 FIND v(SQS4) AT=68.0n
+.meas tran s_t6_s5 FIND v(SQS5) AT=68.0n
+.meas tran s_t6_s6 FIND v(SQS6) AT=68.0n
+.meas tran s_t6_s7 FIND v(SQS7) AT=68.0n
+.meas tran s_t6_c40 FIND v(SQC4_0) AT=68.0n
+.meas tran s_t6_c41 FIND v(SQC4_1) AT=68.0n
+.meas tran s_t6_err PARAM='abs(s_t6_s0-0.0)+abs(s_t6_s1-0.0)+abs(s_t6_s2-0.0)+abs(s_t6_s3-0.0)+abs(s_t6_s4-0.0)+abs(s_t6_s5-0.0)+abs(s_t6_s6-0.0)+abs(s_t6_s7-0.0)+abs(s_t6_c40-1.8)+abs(s_t6_c41-0.0)'
+
+* T7: A=0x6F, B=0x31, Cin=0, mode=1; baseline=0xA0, SIMD=0x90, sample=78.0ns
+.meas tran b_t7_s0 FIND v(BQS0) AT=78.0n
+.meas tran b_t7_s1 FIND v(BQS1) AT=78.0n
+.meas tran b_t7_s2 FIND v(BQS2) AT=78.0n
+.meas tran b_t7_s3 FIND v(BQS3) AT=78.0n
+.meas tran b_t7_s4 FIND v(BQS4) AT=78.0n
+.meas tran b_t7_s5 FIND v(BQS5) AT=78.0n
+.meas tran b_t7_s6 FIND v(BQS6) AT=78.0n
+.meas tran b_t7_s7 FIND v(BQS7) AT=78.0n
+.meas tran b_t7_c40 FIND v(BQC4_0) AT=78.0n
+.meas tran b_t7_c41 FIND v(BQC4_1) AT=78.0n
+.meas tran b_t7_err PARAM='abs(b_t7_s0-0.0)+abs(b_t7_s1-0.0)+abs(b_t7_s2-0.0)+abs(b_t7_s3-0.0)+abs(b_t7_s4-0.0)+abs(b_t7_s5-1.8)+abs(b_t7_s6-0.0)+abs(b_t7_s7-1.8)+abs(b_t7_c40-1.8)+abs(b_t7_c41-0.0)'
+.meas tran s_t7_s0 FIND v(SQS0) AT=78.0n
+.meas tran s_t7_s1 FIND v(SQS1) AT=78.0n
+.meas tran s_t7_s2 FIND v(SQS2) AT=78.0n
+.meas tran s_t7_s3 FIND v(SQS3) AT=78.0n
+.meas tran s_t7_s4 FIND v(SQS4) AT=78.0n
+.meas tran s_t7_s5 FIND v(SQS5) AT=78.0n
+.meas tran s_t7_s6 FIND v(SQS6) AT=78.0n
+.meas tran s_t7_s7 FIND v(SQS7) AT=78.0n
+.meas tran s_t7_c40 FIND v(SQC4_0) AT=78.0n
+.meas tran s_t7_c41 FIND v(SQC4_1) AT=78.0n
+.meas tran s_t7_err PARAM='abs(s_t7_s0-0.0)+abs(s_t7_s1-0.0)+abs(s_t7_s2-0.0)+abs(s_t7_s3-0.0)+abs(s_t7_s4-1.8)+abs(s_t7_s5-0.0)+abs(s_t7_s6-0.0)+abs(s_t7_s7-1.8)+abs(s_t7_c40-1.8)+abs(s_t7_c41-0.0)'
+
+* T8: A=0xF8, B=0xF8, Cin=1, mode=1; baseline=0xF1, SIMD=0xE1, sample=88.0ns
+.meas tran b_t8_s0 FIND v(BQS0) AT=88.0n
+.meas tran b_t8_s1 FIND v(BQS1) AT=88.0n
+.meas tran b_t8_s2 FIND v(BQS2) AT=88.0n
+.meas tran b_t8_s3 FIND v(BQS3) AT=88.0n
+.meas tran b_t8_s4 FIND v(BQS4) AT=88.0n
+.meas tran b_t8_s5 FIND v(BQS5) AT=88.0n
+.meas tran b_t8_s6 FIND v(BQS6) AT=88.0n
+.meas tran b_t8_s7 FIND v(BQS7) AT=88.0n
+.meas tran b_t8_c40 FIND v(BQC4_0) AT=88.0n
+.meas tran b_t8_c41 FIND v(BQC4_1) AT=88.0n
+.meas tran b_t8_err PARAM='abs(b_t8_s0-1.8)+abs(b_t8_s1-0.0)+abs(b_t8_s2-0.0)+abs(b_t8_s3-0.0)+abs(b_t8_s4-1.8)+abs(b_t8_s5-1.8)+abs(b_t8_s6-1.8)+abs(b_t8_s7-1.8)+abs(b_t8_c40-1.8)+abs(b_t8_c41-1.8)'
+.meas tran s_t8_s0 FIND v(SQS0) AT=88.0n
+.meas tran s_t8_s1 FIND v(SQS1) AT=88.0n
+.meas tran s_t8_s2 FIND v(SQS2) AT=88.0n
+.meas tran s_t8_s3 FIND v(SQS3) AT=88.0n
+.meas tran s_t8_s4 FIND v(SQS4) AT=88.0n
+.meas tran s_t8_s5 FIND v(SQS5) AT=88.0n
+.meas tran s_t8_s6 FIND v(SQS6) AT=88.0n
+.meas tran s_t8_s7 FIND v(SQS7) AT=88.0n
+.meas tran s_t8_c40 FIND v(SQC4_0) AT=88.0n
+.meas tran s_t8_c41 FIND v(SQC4_1) AT=88.0n
+.meas tran s_t8_err PARAM='abs(s_t8_s0-1.8)+abs(s_t8_s1-0.0)+abs(s_t8_s2-0.0)+abs(s_t8_s3-0.0)+abs(s_t8_s4-0.0)+abs(s_t8_s5-1.8)+abs(s_t8_s6-1.8)+abs(s_t8_s7-1.8)+abs(s_t8_c40-1.8)+abs(s_t8_c41-1.8)'
+
+* T9: A=0x5A, B=0xA5, Cin=1, mode=1; baseline=0x00, SIMD=0xF0, sample=98.0ns
+.meas tran b_t9_s0 FIND v(BQS0) AT=98.0n
+.meas tran b_t9_s1 FIND v(BQS1) AT=98.0n
+.meas tran b_t9_s2 FIND v(BQS2) AT=98.0n
+.meas tran b_t9_s3 FIND v(BQS3) AT=98.0n
+.meas tran b_t9_s4 FIND v(BQS4) AT=98.0n
+.meas tran b_t9_s5 FIND v(BQS5) AT=98.0n
+.meas tran b_t9_s6 FIND v(BQS6) AT=98.0n
+.meas tran b_t9_s7 FIND v(BQS7) AT=98.0n
+.meas tran b_t9_c40 FIND v(BQC4_0) AT=98.0n
+.meas tran b_t9_c41 FIND v(BQC4_1) AT=98.0n
+.meas tran b_t9_err PARAM='abs(b_t9_s0-0.0)+abs(b_t9_s1-0.0)+abs(b_t9_s2-0.0)+abs(b_t9_s3-0.0)+abs(b_t9_s4-0.0)+abs(b_t9_s5-0.0)+abs(b_t9_s6-0.0)+abs(b_t9_s7-0.0)+abs(b_t9_c40-1.8)+abs(b_t9_c41-1.8)'
+.meas tran s_t9_s0 FIND v(SQS0) AT=98.0n
+.meas tran s_t9_s1 FIND v(SQS1) AT=98.0n
+.meas tran s_t9_s2 FIND v(SQS2) AT=98.0n
+.meas tran s_t9_s3 FIND v(SQS3) AT=98.0n
+.meas tran s_t9_s4 FIND v(SQS4) AT=98.0n
+.meas tran s_t9_s5 FIND v(SQS5) AT=98.0n
+.meas tran s_t9_s6 FIND v(SQS6) AT=98.0n
+.meas tran s_t9_s7 FIND v(SQS7) AT=98.0n
+.meas tran s_t9_c40 FIND v(SQC4_0) AT=98.0n
+.meas tran s_t9_c41 FIND v(SQC4_1) AT=98.0n
+.meas tran s_t9_err PARAM='abs(s_t9_s0-0.0)+abs(s_t9_s1-0.0)+abs(s_t9_s2-0.0)+abs(s_t9_s3-0.0)+abs(s_t9_s4-1.8)+abs(s_t9_s5-1.8)+abs(s_t9_s6-1.8)+abs(s_t9_s7-1.8)+abs(s_t9_c40-1.8)+abs(s_t9_c41-0.0)'
+
+* T10: A=0x6F, B=0x31, Cin=0, mode=0; baseline=0xA0, SIMD=0xA0, sample=108.0ns
+.meas tran b_t10_s0 FIND v(BQS0) AT=108.0n
+.meas tran b_t10_s1 FIND v(BQS1) AT=108.0n
+.meas tran b_t10_s2 FIND v(BQS2) AT=108.0n
+.meas tran b_t10_s3 FIND v(BQS3) AT=108.0n
+.meas tran b_t10_s4 FIND v(BQS4) AT=108.0n
+.meas tran b_t10_s5 FIND v(BQS5) AT=108.0n
+.meas tran b_t10_s6 FIND v(BQS6) AT=108.0n
+.meas tran b_t10_s7 FIND v(BQS7) AT=108.0n
+.meas tran b_t10_c40 FIND v(BQC4_0) AT=108.0n
+.meas tran b_t10_c41 FIND v(BQC4_1) AT=108.0n
+.meas tran b_t10_err PARAM='abs(b_t10_s0-0.0)+abs(b_t10_s1-0.0)+abs(b_t10_s2-0.0)+abs(b_t10_s3-0.0)+abs(b_t10_s4-0.0)+abs(b_t10_s5-1.8)+abs(b_t10_s6-0.0)+abs(b_t10_s7-1.8)+abs(b_t10_c40-1.8)+abs(b_t10_c41-0.0)'
+.meas tran s_t10_s0 FIND v(SQS0) AT=108.0n
+.meas tran s_t10_s1 FIND v(SQS1) AT=108.0n
+.meas tran s_t10_s2 FIND v(SQS2) AT=108.0n
+.meas tran s_t10_s3 FIND v(SQS3) AT=108.0n
+.meas tran s_t10_s4 FIND v(SQS4) AT=108.0n
+.meas tran s_t10_s5 FIND v(SQS5) AT=108.0n
+.meas tran s_t10_s6 FIND v(SQS6) AT=108.0n
+.meas tran s_t10_s7 FIND v(SQS7) AT=108.0n
+.meas tran s_t10_c40 FIND v(SQC4_0) AT=108.0n
+.meas tran s_t10_c41 FIND v(SQC4_1) AT=108.0n
+.meas tran s_t10_err PARAM='abs(s_t10_s0-0.0)+abs(s_t10_s1-0.0)+abs(s_t10_s2-0.0)+abs(s_t10_s3-0.0)+abs(s_t10_s4-0.0)+abs(s_t10_s5-1.8)+abs(s_t10_s6-0.0)+abs(s_t10_s7-1.8)+abs(s_t10_c40-1.8)+abs(s_t10_c41-0.0)'
+
+.meas tran baseline_func_err_total PARAM='b_t1_err+b_t2_err+b_t3_err+b_t4_err+b_t5_err+b_t6_err+b_t7_err+b_t8_err+b_t9_err+b_t10_err'
+.meas tran simd_func_err_total PARAM='s_t1_err+s_t2_err+s_t3_err+s_t4_err+s_t5_err+s_t6_err+s_t7_err+s_t8_err+s_t9_err+s_t10_err'
+.meas tran func_err_total PARAM='baseline_func_err_total+simd_func_err_total'
+
+* Carry-control and registered functional waveforms are exported below.
+
+* ---------------------------------------------------------------------------
+* B. COMBINATIONAL PROPAGATION DELAY TESTS WITH SPECIFIED INVERTER LOADS
+* Delay measurement: 0.9V (50% VDD) trigger-to-target. Mode 0 uses A=FF,B=00.
+* Mode 1 separately tests the upper and lower 4-bit independent lanes.
+* ---------------------------------------------------------------------------
+VDA0 DA0 gnd 1.8
+VDA1 DA1 gnd 1.8
+VDA2 DA2 gnd 1.8
+VDA3 DA3 gnd 1.8
+VDA4 DA4 gnd 1.8
+VDA5 DA5 gnd 1.8
+VDA6 DA6 gnd 1.8
+VDA7 DA7 gnd 1.8
+VDB0 DB0 gnd 0
+VDB1 DB1 gnd 0
+VDB2 DB2 gnd 0
+VDB3 DB3 gnd 0
+VDB4 DB4 gnd PWL(0n 0 60.0n 0 60.2n 1.8 80.0n 1.8 80.2n 0 140n 0)
+VDB5 DB5 gnd 0
+VDB6 DB6 gnd 0
+VDB7 DB7 gnd 0
+VDCIN DCIN gnd PWL(0n 0 10.0n 0 10.2n 1.8 30.0n 1.8 30.2n 0 100.0n 0 100.2n 1.8 120.0n 1.8 120.2n 0 140n 0)
+VDMODE DMODE gnd PWL(0n 0 40.0n 0 40.2n 1.8 140n 1.8)
+
+XDBASE DA0 DA1 DA2 DA3 DA4 DA5 DA6 DA7 DB0 DB1 DB2 DB3 DB4 DB5 DB6 DB7 DCIN DBS0 DBS1 DBS2 DBS3 DBS4 DBS5 DBS6 DBS7 DBC4 DBC8 ADD8_BASE LAMBDA={LAMBDA}
+XDSIMD DA0 DA1 DA2 DA3 DA4 DA5 DA6 DA7 DB0 DB1 DB2 DB3 DB4 DB5 DB6 DB7 DCIN DMODE DSS0 DSS1 DSS2 DSS3 DSS4 DSS5 DSS6 DSS7 DSC4 DSC8 DCIN_HI ADD8_SIMD_MON LAMBDA={LAMBDA}
+
+* Output inverter loads, Wp/Wn=20lambda/10lambda, L=2lambda (Part-I size).
+XLDB0 DBS0 DBLOAD0 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDB1 DBS1 DBLOAD1 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDB2 DBS2 DBLOAD2 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDB3 DBS3 DBLOAD3 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDB4 DBS4 DBLOAD4 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDB5 DBS5 DBLOAD5 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDB6 DBS6 DBLOAD6 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDB7 DBS7 DBLOAD7 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDBC4 DBC4 DBLOADC4 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDBC8 DBC8 DBLOADC8 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDS0 DSS0 DSLOAD0 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDS1 DSS1 DSLOAD1 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDS2 DSS2 DSLOAD2 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDS3 DSS3 DSLOAD3 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDS4 DSS4 DSLOAD4 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDS5 DSS5 DSLOAD5 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDS6 DSS6 DSLOAD6 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDS7 DSS7 DSLOAD7 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDSC4 DSC4 DSLOADC4 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+XLDSC8 DSC8 DSLOADC8 INV LAMBDA={LAMBDA} width_N=0.9u width_P=1.8u
+
+* Q4(a): specified Cin0 rising 0->1, S7 falling, with A=FF and B=00.
+.meas tran td_base_cin_s7_rise TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS7) VAL=0.9 FALL=1 TD=9n
+.meas tran td_simd0_cin_s7_rise TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSS7) VAL=0.9 FALL=1 TD=9n
+.meas tran delay_penalty_ps PARAM='(td_simd0_cin_s7_rise-td_base_cin_s7_rise)*1e12'
+.meas tran delay_penalty_pct PARAM='100*(td_simd0_cin_s7_rise-td_base_cin_s7_rise)/td_base_cin_s7_rise'
+
+* Mode-0 rising C0: S0..S7 fall; C4 and C8 rise. Measure every output.
+.meas tran base_r_s0 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS0) VAL=0.9 FALL=1 TD=9n
+.meas tran base_r_s1 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS1) VAL=0.9 FALL=1 TD=9n
+.meas tran base_r_s2 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS2) VAL=0.9 FALL=1 TD=9n
+.meas tran base_r_s3 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS3) VAL=0.9 FALL=1 TD=9n
+.meas tran base_r_s4 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS4) VAL=0.9 FALL=1 TD=9n
+.meas tran base_r_s5 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS5) VAL=0.9 FALL=1 TD=9n
+.meas tran base_r_s6 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS6) VAL=0.9 FALL=1 TD=9n
+.meas tran base_r_s7 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBS7) VAL=0.9 FALL=1 TD=9n
+.meas tran base_r_c4 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBC4) VAL=0.9 RISE=1 TD=9n
+.meas tran base_r_c8 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DBC8) VAL=0.9 RISE=1 TD=9n
+
+.meas tran simd0_r_s0 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSS0) VAL=0.9 FALL=1 TD=9n
+.meas tran simd0_r_s1 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSS1) VAL=0.9 FALL=1 TD=9n
+.meas tran simd0_r_s2 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSS2) VAL=0.9 FALL=1 TD=9n
+.meas tran simd0_r_s3 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSS3) VAL=0.9 FALL=1 TD=9n
+.meas tran simd0_r_s4 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSS4) VAL=0.9 FALL=1 TD=9n
+.meas tran simd0_r_s5 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSS5) VAL=0.9 FALL=1 TD=9n
+.meas tran simd0_r_s6 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSS6) VAL=0.9 FALL=1 TD=9n
+.meas tran simd0_r_s7 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSS7) VAL=0.9 FALL=1 TD=9n
+.meas tran simd0_r_c4 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSC4) VAL=0.9 RISE=1 TD=9n
+.meas tran simd0_r_c8 TRIG v(DCIN) VAL=0.9 RISE=1 TD=9n TARG v(DSC8) VAL=0.9 RISE=1 TD=9n
+
+.meas tran base_f_s0 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DBS0) VAL=0.9 RISE=1 TD=29n
+.meas tran base_f_s1 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DBS1) VAL=0.9 RISE=1 TD=29n
+.meas tran base_f_s2 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DBS2) VAL=0.9 RISE=1 TD=29n
+.meas tran base_f_s3 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DBS3) VAL=0.9 RISE=1 TD=29n
+.meas tran base_f_s4 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DBS4) VAL=0.9 RISE=1 TD=29n
+.meas tran base_f_s5 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DBS5) VAL=0.9 RISE=1 TD=29n
+.meas tran base_f_s6 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DBS6) VAL=0.9 RISE=1 TD=29n
+.meas tran base_f_s7 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DBS7) VAL=0.9 RISE=1 TD=29n
+.meas tran base_f_c4 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DBC4) VAL=0.9 FALL=1 TD=29n
+.meas tran base_f_c8 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DBC8) VAL=0.9 FALL=1 TD=29n
+
+.meas tran simd0_f_s0 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DSS0) VAL=0.9 RISE=1 TD=29n
+.meas tran simd0_f_s1 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DSS1) VAL=0.9 RISE=1 TD=29n
+.meas tran simd0_f_s2 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DSS2) VAL=0.9 RISE=1 TD=29n
+.meas tran simd0_f_s3 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DSS3) VAL=0.9 RISE=1 TD=29n
+.meas tran simd0_f_s4 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DSS4) VAL=0.9 RISE=1 TD=29n
+.meas tran simd0_f_s5 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DSS5) VAL=0.9 RISE=1 TD=29n
+.meas tran simd0_f_s6 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DSS6) VAL=0.9 RISE=1 TD=29n
+.meas tran simd0_f_s7 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DSS7) VAL=0.9 RISE=1 TD=29n
+.meas tran simd0_f_c4 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DSC4) VAL=0.9 FALL=1 TD=29n
+.meas tran simd0_f_c8 TRIG v(DCIN) VAL=0.9 FALL=1 TD=29n TARG v(DSC8) VAL=0.9 FALL=1 TD=29n
+
+.meas tran base_r_mx00 PARAM='(base_r_s0+base_r_s1+abs(base_r_s0-base_r_s1))/2'
+.meas tran base_r_mx01 PARAM='(base_r_s2+base_r_s3+abs(base_r_s2-base_r_s3))/2'
+.meas tran base_r_mx02 PARAM='(base_r_s4+base_r_s5+abs(base_r_s4-base_r_s5))/2'
+.meas tran base_r_mx03 PARAM='(base_r_s6+base_r_s7+abs(base_r_s6-base_r_s7))/2'
+.meas tran base_r_mx04 PARAM='(base_r_c4+base_r_c8+abs(base_r_c4-base_r_c8))/2'
+.meas tran base_r_mx05 PARAM='(base_r_mx00+base_r_mx01+abs(base_r_mx00-base_r_mx01))/2'
+.meas tran base_r_mx06 PARAM='(base_r_mx02+base_r_mx03+abs(base_r_mx02-base_r_mx03))/2'
+.meas tran base_r_mx07 PARAM='(base_r_mx05+base_r_mx06+abs(base_r_mx05-base_r_mx06))/2'
+.meas tran base_r_mx08 PARAM='(base_r_mx07+base_r_mx04+abs(base_r_mx07-base_r_mx04))/2'
+.meas tran base_r_max PARAM='base_r_mx08'
+.meas tran base_f_mx00 PARAM='(base_f_s0+base_f_s1+abs(base_f_s0-base_f_s1))/2'
+.meas tran base_f_mx01 PARAM='(base_f_s2+base_f_s3+abs(base_f_s2-base_f_s3))/2'
+.meas tran base_f_mx02 PARAM='(base_f_s4+base_f_s5+abs(base_f_s4-base_f_s5))/2'
+.meas tran base_f_mx03 PARAM='(base_f_s6+base_f_s7+abs(base_f_s6-base_f_s7))/2'
+.meas tran base_f_mx04 PARAM='(base_f_c4+base_f_c8+abs(base_f_c4-base_f_c8))/2'
+.meas tran base_f_mx05 PARAM='(base_f_mx00+base_f_mx01+abs(base_f_mx00-base_f_mx01))/2'
+.meas tran base_f_mx06 PARAM='(base_f_mx02+base_f_mx03+abs(base_f_mx02-base_f_mx03))/2'
+.meas tran base_f_mx07 PARAM='(base_f_mx05+base_f_mx06+abs(base_f_mx05-base_f_mx06))/2'
+.meas tran base_f_mx08 PARAM='(base_f_mx07+base_f_mx04+abs(base_f_mx07-base_f_mx04))/2'
+.meas tran base_f_max PARAM='base_f_mx08'
+.meas tran simd0_r_mx00 PARAM='(simd0_r_s0+simd0_r_s1+abs(simd0_r_s0-simd0_r_s1))/2'
+.meas tran simd0_r_mx01 PARAM='(simd0_r_s2+simd0_r_s3+abs(simd0_r_s2-simd0_r_s3))/2'
+.meas tran simd0_r_mx02 PARAM='(simd0_r_s4+simd0_r_s5+abs(simd0_r_s4-simd0_r_s5))/2'
+.meas tran simd0_r_mx03 PARAM='(simd0_r_s6+simd0_r_s7+abs(simd0_r_s6-simd0_r_s7))/2'
+.meas tran simd0_r_mx04 PARAM='(simd0_r_c4+simd0_r_c8+abs(simd0_r_c4-simd0_r_c8))/2'
+.meas tran simd0_r_mx05 PARAM='(simd0_r_mx00+simd0_r_mx01+abs(simd0_r_mx00-simd0_r_mx01))/2'
+.meas tran simd0_r_mx06 PARAM='(simd0_r_mx02+simd0_r_mx03+abs(simd0_r_mx02-simd0_r_mx03))/2'
+.meas tran simd0_r_mx07 PARAM='(simd0_r_mx05+simd0_r_mx06+abs(simd0_r_mx05-simd0_r_mx06))/2'
+.meas tran simd0_r_mx08 PARAM='(simd0_r_mx07+simd0_r_mx04+abs(simd0_r_mx07-simd0_r_mx04))/2'
+.meas tran simd0_r_max PARAM='simd0_r_mx08'
+.meas tran simd0_f_mx00 PARAM='(simd0_f_s0+simd0_f_s1+abs(simd0_f_s0-simd0_f_s1))/2'
+.meas tran simd0_f_mx01 PARAM='(simd0_f_s2+simd0_f_s3+abs(simd0_f_s2-simd0_f_s3))/2'
+.meas tran simd0_f_mx02 PARAM='(simd0_f_s4+simd0_f_s5+abs(simd0_f_s4-simd0_f_s5))/2'
+.meas tran simd0_f_mx03 PARAM='(simd0_f_s6+simd0_f_s7+abs(simd0_f_s6-simd0_f_s7))/2'
+.meas tran simd0_f_mx04 PARAM='(simd0_f_c4+simd0_f_c8+abs(simd0_f_c4-simd0_f_c8))/2'
+.meas tran simd0_f_mx05 PARAM='(simd0_f_mx00+simd0_f_mx01+abs(simd0_f_mx00-simd0_f_mx01))/2'
+.meas tran simd0_f_mx06 PARAM='(simd0_f_mx02+simd0_f_mx03+abs(simd0_f_mx02-simd0_f_mx03))/2'
+.meas tran simd0_f_mx07 PARAM='(simd0_f_mx05+simd0_f_mx06+abs(simd0_f_mx05-simd0_f_mx06))/2'
+.meas tran simd0_f_mx08 PARAM='(simd0_f_mx07+simd0_f_mx04+abs(simd0_f_mx07-simd0_f_mx04))/2'
+.meas tran simd0_f_max PARAM='simd0_f_mx08'
+.meas tran simd1_hi_r_mx00 PARAM='(simd1_hi_r_s4+simd1_hi_r_s5+abs(simd1_hi_r_s4-simd1_hi_r_s5))/2'
+.meas tran simd1_hi_r_mx01 PARAM='(simd1_hi_r_s6+simd1_hi_r_s7+abs(simd1_hi_r_s6-simd1_hi_r_s7))/2'
+.meas tran simd1_hi_r_mx02 PARAM='(simd1_hi_r_mx00+simd1_hi_r_mx01+abs(simd1_hi_r_mx00-simd1_hi_r_mx01))/2'
+.meas tran simd1_hi_r_mx03 PARAM='(simd1_hi_r_mx02+simd1_hi_r_c8+abs(simd1_hi_r_mx02-simd1_hi_r_c8))/2'
+.meas tran simd1_hi_r_max PARAM='simd1_hi_r_mx03'
+.meas tran simd1_hi_f_mx00 PARAM='(simd1_hi_f_s4+simd1_hi_f_s5+abs(simd1_hi_f_s4-simd1_hi_f_s5))/2'
+.meas tran simd1_hi_f_mx01 PARAM='(simd1_hi_f_s6+simd1_hi_f_s7+abs(simd1_hi_f_s6-simd1_hi_f_s7))/2'
+.meas tran simd1_hi_f_mx02 PARAM='(simd1_hi_f_mx00+simd1_hi_f_mx01+abs(simd1_hi_f_mx00-simd1_hi_f_mx01))/2'
+.meas tran simd1_hi_f_mx03 PARAM='(simd1_hi_f_mx02+simd1_hi_f_c8+abs(simd1_hi_f_mx02-simd1_hi_f_c8))/2'
+.meas tran simd1_hi_f_max PARAM='simd1_hi_f_mx03'
+.meas tran simd1_lo_r_mx00 PARAM='(simd1_lo_r_s0+simd1_lo_r_s1+abs(simd1_lo_r_s0-simd1_lo_r_s1))/2'
+.meas tran simd1_lo_r_mx01 PARAM='(simd1_lo_r_s2+simd1_lo_r_s3+abs(simd1_lo_r_s2-simd1_lo_r_s3))/2'
+.meas tran simd1_lo_r_mx02 PARAM='(simd1_lo_r_mx00+simd1_lo_r_mx01+abs(simd1_lo_r_mx00-simd1_lo_r_mx01))/2'
+.meas tran simd1_lo_r_mx03 PARAM='(simd1_lo_r_mx02+simd1_lo_r_c4+abs(simd1_lo_r_mx02-simd1_lo_r_c4))/2'
+.meas tran simd1_lo_r_max PARAM='simd1_lo_r_mx03'
+.meas tran simd1_lo_f_mx00 PARAM='(simd1_lo_f_s0+simd1_lo_f_s1+abs(simd1_lo_f_s0-simd1_lo_f_s1))/2'
+.meas tran simd1_lo_f_mx01 PARAM='(simd1_lo_f_s2+simd1_lo_f_s3+abs(simd1_lo_f_s2-simd1_lo_f_s3))/2'
+.meas tran simd1_lo_f_mx02 PARAM='(simd1_lo_f_mx00+simd1_lo_f_mx01+abs(simd1_lo_f_mx00-simd1_lo_f_mx01))/2'
+.meas tran simd1_lo_f_mx03 PARAM='(simd1_lo_f_mx02+simd1_lo_f_c4+abs(simd1_lo_f_mx02-simd1_lo_f_c4))/2'
+.meas tran simd1_lo_f_max PARAM='simd1_lo_f_mx03'
+.meas tran tpd_baseline_mode0_wc PARAM='(base_r_max+base_f_max+abs(base_r_max-base_f_max))/2'
+.meas tran tpd_simd0_mode0_wc PARAM='(simd0_r_max+simd0_f_max+abs(simd0_r_max-simd0_f_max))/2'
+
+* Mode-1 upper lane: A[7:4]=F, B5..7=0; B4 toggles. Cin_hi is forced low.
+.meas tran simd1_hi_r_s4 TRIG v(DB4) VAL=0.9 RISE=1 TD=59n TARG v(DSS4) VAL=0.9 FALL=1 TD=59n
+.meas tran simd1_hi_r_s5 TRIG v(DB4) VAL=0.9 RISE=1 TD=59n TARG v(DSS5) VAL=0.9 FALL=1 TD=59n
+.meas tran simd1_hi_r_s6 TRIG v(DB4) VAL=0.9 RISE=1 TD=59n TARG v(DSS6) VAL=0.9 FALL=1 TD=59n
+.meas tran simd1_hi_r_s7 TRIG v(DB4) VAL=0.9 RISE=1 TD=59n TARG v(DSS7) VAL=0.9 FALL=1 TD=59n
+.meas tran simd1_hi_r_c8 TRIG v(DB4) VAL=0.9 RISE=1 TD=59n TARG v(DSC8) VAL=0.9 RISE=1 TD=59n
+
+.meas tran simd1_hi_f_s4 TRIG v(DB4) VAL=0.9 FALL=1 TD=79n TARG v(DSS4) VAL=0.9 RISE=1 TD=79n
+.meas tran simd1_hi_f_s5 TRIG v(DB4) VAL=0.9 FALL=1 TD=79n TARG v(DSS5) VAL=0.9 RISE=1 TD=79n
+.meas tran simd1_hi_f_s6 TRIG v(DB4) VAL=0.9 FALL=1 TD=79n TARG v(DSS6) VAL=0.9 RISE=1 TD=79n
+.meas tran simd1_hi_f_s7 TRIG v(DB4) VAL=0.9 FALL=1 TD=79n TARG v(DSS7) VAL=0.9 RISE=1 TD=79n
+.meas tran simd1_hi_f_c8 TRIG v(DB4) VAL=0.9 FALL=1 TD=79n TARG v(DSC8) VAL=0.9 FALL=1 TD=79n
+
+* Mode-1 lower lane: C0 toggles while upper lane stays isolated.
+.meas tran simd1_lo_r_s0 TRIG v(DCIN) VAL=0.9 RISE=1 TD=99n TARG v(DSS0) VAL=0.9 FALL=1 TD=99n
+.meas tran simd1_lo_r_s1 TRIG v(DCIN) VAL=0.9 RISE=1 TD=99n TARG v(DSS1) VAL=0.9 FALL=1 TD=99n
+.meas tran simd1_lo_r_s2 TRIG v(DCIN) VAL=0.9 RISE=1 TD=99n TARG v(DSS2) VAL=0.9 FALL=1 TD=99n
+.meas tran simd1_lo_r_s3 TRIG v(DCIN) VAL=0.9 RISE=1 TD=99n TARG v(DSS3) VAL=0.9 FALL=1 TD=99n
+.meas tran simd1_lo_r_c4 TRIG v(DCIN) VAL=0.9 RISE=1 TD=99n TARG v(DSC4) VAL=0.9 RISE=1 TD=99n
+
+.meas tran simd1_lo_f_s0 TRIG v(DCIN) VAL=0.9 FALL=1 TD=119n TARG v(DSS0) VAL=0.9 RISE=1 TD=119n
+.meas tran simd1_lo_f_s1 TRIG v(DCIN) VAL=0.9 FALL=1 TD=119n TARG v(DSS1) VAL=0.9 RISE=1 TD=119n
+.meas tran simd1_lo_f_s2 TRIG v(DCIN) VAL=0.9 FALL=1 TD=119n TARG v(DSS2) VAL=0.9 RISE=1 TD=119n
+.meas tran simd1_lo_f_s3 TRIG v(DCIN) VAL=0.9 FALL=1 TD=119n TARG v(DSS3) VAL=0.9 RISE=1 TD=119n
+.meas tran simd1_lo_f_c4 TRIG v(DCIN) VAL=0.9 FALL=1 TD=119n TARG v(DSC4) VAL=0.9 FALL=1 TD=119n
+
+.meas tran tpd_simd1_wc PARAM='(simd1_hi_r_max+simd1_hi_f_max+abs(simd1_hi_r_max-simd1_hi_f_max))/2'
+.meas tran tpd_simd1_wc2 PARAM='(simd1_lo_r_max+simd1_lo_f_max+abs(simd1_lo_r_max-simd1_lo_f_max))/2'
+.meas tran tpd_simd1_mode1_wc PARAM='(tpd_simd1_wc+tpd_simd1_wc2+abs(tpd_simd1_wc-tpd_simd1_wc2))/2'
+
+* Carry-gating verification: Mode 0 must pass lower carry; Mode 1 must block it.
+.meas tran mode0_upper_cin_max MAX v(DCIN_HI) FROM=10n TO=20n
+.meas tran mode1_upper_cin_max MAX v(DCIN_HI) FROM=100n TO=125n
+.meas tran mode1_upper_carry_max MAX v(DSC8) FROM=100n TO=125n
+.meas tran mode1_upper_s7_min MIN v(DSS7) FROM=100n TO=125n
+.meas tran mode1_lower_carry_max MAX v(DSC4) FROM=100n TO=125n
+
+* Common fmax from the slowest SIMD 8-bit mode (Mode 0), using handout formula.
+.meas tran TCLK_SIGNED PARAM='tpd_simd0_mode0_wc+TSETUP+THOLD_SIGNED'
+.meas tran TCLK_ZERO PARAM='tpd_simd0_mode0_wc+TSETUP+THOLD_ZERO'
+.meas tran FMAX_SIGNED_MHz PARAM='1e-6/TCLK_SIGNED'
+.meas tran FMAX_ZERO_MHz PARAM='1e-6/TCLK_ZERO'
+
+.tran 1p 140n
+.save v(CLK_FUNC) v(FCIN) v(FMODE) v(BQS0) v(BQS1) v(BQS2) v(BQS3) v(BQS4) v(BQS5) v(BQS6) v(BQS7) v(BQC4_0) v(BQC4_1)
++ v(SQS0) v(SQS1) v(SQS2) v(SQS3) v(SQS4) v(SQS5) v(SQS6) v(SQS7) v(SQC4_0) v(SQC4_1) v(FCIN_HI)
++ v(DCIN) v(DMODE) v(DB4) v(DBS0) v(DBS1) v(DBS2) v(DBS3) v(DBS4) v(DBS5) v(DBS6) v(DBS7) v(DBC4) v(DBC8)
++ v(DSS0) v(DSS1) v(DSS2) v(DSS3) v(DSS4) v(DSS5) v(DSS6) v(DSS7) v(DSC4) v(DSC8) v(DCIN_HI)
+
+.control
+set noaskquit
+run
+set wr_singlescale
+set wr_vecnames
+set numdgt=8
+wrdata part2_pre_layout_verify_waveforms.txt v(CLK_FUNC) v(FCIN) v(FMODE) v(BQS0) v(BQS1) v(BQS2) v(BQS3) v(BQS4) v(BQS5) v(BQS6) v(BQS7) v(BQC4_0) v(BQC4_1) v(SQS0) v(SQS1) v(SQS2) v(SQS3) v(SQS4) v(SQS5) v(SQS6) v(SQS7) v(SQC4_0) v(SQC4_1)
+wrdata part2_delay_waveforms.txt v(DCIN) v(DMODE) v(DB4) v(DBS0) v(DBS1) v(DBS2) v(DBS3) v(DBS4) v(DBS5) v(DBS6) v(DBS7) v(DBC4) v(DBC8) v(DSS0) v(DSS1) v(DSS2) v(DSS3) v(DSS4) v(DSS5) v(DSS6) v(DSS7) v(DSC4) v(DSC8) v(DCIN_HI)
+set curplottitle=PartII-Prelayout-Functional-Registered-Sum-Outputs
+plot v(SQS0) v(SQS1)+2.5 v(SQS2)+5 v(SQS3)+7.5 v(SQS4)+10 v(SQS5)+12.5 v(SQS6)+15 v(SQS7)+17.5
+set curplottitle=PartII-Prelayout-Carry-Gating-Modes
+plot v(DMODE)+5 v(DCIN)+2.5 v(DCIN_HI) v(DSC4)+7.5 v(DSC8)+10
+set curplottitle=PartII-Prelayout-Delay-Mode0-Cin-to-S7
+plot v(DCIN) v(DBS7)+2.5 v(DSS7)+5 v(DBC8)+7.5 v(DSC8)+10
+set curplottitle=PartII-Prelayout-Delay-Mode1-Upper-Lane
+plot v(DB4) v(DSS4) v(DSS7)+2.5 v(DSC8)+5
+set curplottitle=PartII-Prelayout-Delay-Mode1-Lower-Lane
+plot v(DCIN) v(DSS0)+2.5 v(DSS3)+5 v(DSC4)+7.5
+.endc
+.end

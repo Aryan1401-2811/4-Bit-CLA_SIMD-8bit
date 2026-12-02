@@ -1,0 +1,304 @@
+* TG MASTER-SLAVE DFF TIMING CHARACTERIZATION
+.include TSMC_180nm.txt
+
+.param LAMBDA=0.09u
+.param width_N_inv={10*LAMBDA}
+.param width_P_inv={20*LAMBDA}
+.param width_N_tg={10*LAMBDA}
+.param width_P_tg={20*LAMBDA}
+
+.global gnd vdd vdd_inv
+
+VDD vdd gnd 1.8V
+VX vdd vdd_inv 0V
+
+VCLK CLK gnd PULSE(0 1.8 10n 100p 100p 10n 20n)
+
+.subckt INV A Y params: LAMBDA=0.09u width_N=0.9u width_P=1.8u
+
+MP1 Y A vdd_inv vdd_inv CMOSP W={width_P} L={2*LAMBDA}
++ AS={5*width_P*LAMBDA} PS={10*LAMBDA+2*width_P}
++ AD={5*width_P*LAMBDA} PD={10*LAMBDA+2*width_P}
+
+MN1 Y A gnd gnd CMOSN W={width_N} L={2*LAMBDA}
++ AS={5*width_N*LAMBDA} PS={10*LAMBDA+2*width_N}
++ AD={5*width_N*LAMBDA} PD={10*LAMBDA+2*width_N}
+.ends INV
+
+.subckt TG_LATCH D Q E EB params: LAMBDA=0.09u width_N_inv=0.9u width_P_inv=1.8u width_N_tg=0.9u width_P_tg=1.8u
+MNIN X E D gnd CMOSN W={width_N_tg} L={2*LAMBDA}
++ AS={5*width_N_tg*LAMBDA} PS={10*LAMBDA+2*width_N_tg}
++ AD={5*width_N_tg*LAMBDA} PD={10*LAMBDA+2*width_N_tg}
+
+MPIN X EB D vdd_inv CMOSP W={width_P_tg} L={2*LAMBDA}
++ AS={5*width_P_tg*LAMBDA} PS={10*LAMBDA+2*width_P_tg}
++ AD={5*width_P_tg*LAMBDA} PD={10*LAMBDA+2*width_P_tg}
+
+XI1 X XB INV LAMBDA={LAMBDA}
++ width_N={width_N_inv} width_P={width_P_inv}
+
+XI2 XB Q INV LAMBDA={LAMBDA}
++ width_N={width_N_inv} width_P={width_P_inv}
+
+MNFB X EB Q gnd CMOSN W={width_N_tg} L={2*LAMBDA}
++ AS={5*width_N_tg*LAMBDA} PS={10*LAMBDA+2*width_N_tg}
++ AD={5*width_N_tg*LAMBDA} PD={10*LAMBDA+2*width_N_tg}
+
+MPFB X E Q vdd_inv CMOSP W={width_P_tg} L={2*LAMBDA}
++ AS={5*width_P_tg*LAMBDA} PS={10*LAMBDA+2*width_P_tg}
++ AD={5*width_P_tg*LAMBDA} PD={10*LAMBDA+2*width_P_tg}
+
+.ends TG_LATCH
+
+
+.subckt DFF D CLK Q params: LAMBDA=0.09u width_N_inv=0.9u width_P_inv=1.8u width_N_tg=0.9u width_P_tg=1.8u
+
+XCB CLK CLKB INV LAMBDA={LAMBDA}
++ width_N={width_N_inv} width_P={width_P_inv}
+
+XM D QM CLKB CLK TG_LATCH
++ LAMBDA={LAMBDA}
++ width_N_inv={width_N_inv}
++ width_P_inv={width_P_inv}
++ width_N_tg={width_N_tg}
++ width_P_tg={width_P_tg}
+
+XS QM Q CLK CLKB TG_LATCH
++ LAMBDA={LAMBDA}
++ width_N_inv={width_N_inv}
++ width_P_inv={width_P_inv}
++ width_N_tg={width_N_tg}
++ width_P_tg={width_P_tg}
+
+.ends DFF
+
+.subckt DFF_LOAD D CLK Q
+
+XDUT D CLK Q DFF
++ LAMBDA={LAMBDA}
++ width_N_inv={width_N_inv}
++ width_P_inv={width_P_inv}
++ width_N_tg={width_N_tg}
++ width_P_tg={width_P_tg}
+
+CLOAD Q gnd 10f
+
+.ends DFF_LOAD
+
+VDSR50 DSR50 gnd PWL(0n 0 9.950n 0 10.050n 1.8 40n 1.8)
+VDSR55 DSR55 gnd PWL(0n 0 9.945n 0 10.045n 1.8 40n 1.8)
+VDSR60 DSR60 gnd PWL(0n 0 9.940n 0 10.040n 1.8 40n 1.8)
+VDSR65 DSR65 gnd PWL(0n 0 9.935n 0 10.035n 1.8 40n 1.8)
+VDSR70 DSR70 gnd PWL(0n 0 9.930n 0 10.030n 1.8 40n 1.8)
+VDSR75 DSR75 gnd PWL(0n 0 9.925n 0 10.025n 1.8 40n 1.8)
+VDSR80 DSR80 gnd PWL(0n 0 9.920n 0 10.020n 1.8 40n 1.8)
+VDSR85 DSR85 gnd PWL(0n 0 9.915n 0 10.015n 1.8 40n 1.8)
+VDSR90 DSR90 gnd PWL(0n 0 9.910n 0 10.010n 1.8 40n 1.8)
+VDSR95 DSR95 gnd PWL(0n 0 9.905n 0 10.005n 1.8 40n 1.8)
+VDSR100 DSR100 gnd PWL(0n 0 9.900n 0 10.000n 1.8 40n 1.8)
+
+
+VDSF10 DSF10 gnd PWL(0n 1.8 9.990n 1.8 10.090n 0 40n 0)
+VDSF15 DSF15 gnd PWL(0n 1.8 9.985n 1.8 10.085n 0 40n 0)
+VDSF20 DSF20 gnd PWL(0n 1.8 9.980n 1.8 10.080n 0 40n 0)
+VDSF25 DSF25 gnd PWL(0n 1.8 9.975n 1.8 10.075n 0 40n 0)
+VDSF30 DSF30 gnd PWL(0n 1.8 9.970n 1.8 10.070n 0 40n 0)
+VDSF35 DSF35 gnd PWL(0n 1.8 9.965n 1.8 10.065n 0 40n 0)
+VDSF40 DSF40 gnd PWL(0n 1.8 9.960n 1.8 10.060n 0 40n 0)
+VDSF45 DSF45 gnd PWL(0n 1.8 9.955n 1.8 10.055n 0 40n 0)
+VDSF50 DSF50 gnd PWL(0n 1.8 9.950n 1.8 10.050n 0 40n 0)
+
+XSR50 DSR50 CLK QSR50 DFF_LOAD
+XSR55 DSR55 CLK QSR55 DFF_LOAD
+XSR60 DSR60 CLK QSR60 DFF_LOAD
+XSR65 DSR65 CLK QSR65 DFF_LOAD
+XSR70 DSR70 CLK QSR70 DFF_LOAD
+XSR75 DSR75 CLK QSR75 DFF_LOAD
+XSR80 DSR80 CLK QSR80 DFF_LOAD
+XSR85 DSR85 CLK QSR85 DFF_LOAD
+XSR90 DSR90 CLK QSR90 DFF_LOAD
+XSR95 DSR95 CLK QSR95 DFF_LOAD
+XSR100 DSR100 CLK QSR100 DFF_LOAD
+
+XSF10 DSF10 CLK QSF10 DFF_LOAD
+XSF15 DSF15 CLK QSF15 DFF_LOAD
+XSF20 DSF20 CLK QSF20 DFF_LOAD
+XSF25 DSF25 CLK QSF25 DFF_LOAD
+XSF30 DSF30 CLK QSF30 DFF_LOAD
+XSF35 DSF35 CLK QSF35 DFF_LOAD
+XSF40 DSF40 CLK QSF40 DFF_LOAD
+XSF45 DSF45 CLK QSF45 DFF_LOAD
+XSF50 DSF50 CLK QSF50 DFF_LOAD
+
+.meas tran setup_r_50 AVG v(QSR50) FROM=12n TO=18n
+.meas tran setup_r_55 AVG v(QSR55) FROM=12n TO=18n
+.meas tran setup_r_60 AVG v(QSR60) FROM=12n TO=18n
+.meas tran setup_r_65 AVG v(QSR65) FROM=12n TO=18n
+.meas tran setup_r_70 AVG v(QSR70) FROM=12n TO=18n
+.meas tran setup_r_75 AVG v(QSR75) FROM=12n TO=18n
+.meas tran setup_r_80 AVG v(QSR80) FROM=12n TO=18n
+.meas tran setup_r_85 AVG v(QSR85) FROM=12n TO=18n
+.meas tran setup_r_90 AVG v(QSR90) FROM=12n TO=18n
+.meas tran setup_r_95 AVG v(QSR95) FROM=12n TO=18n
+.meas tran setup_r_100 AVG v(QSR100) FROM=12n TO=18n
+
+.meas tran setup_f_10 AVG v(QSF10) FROM=12n TO=18n
+.meas tran setup_f_15 AVG v(QSF15) FROM=12n TO=18n
+.meas tran setup_f_20 AVG v(QSF20) FROM=12n TO=18n
+.meas tran setup_f_25 AVG v(QSF25) FROM=12n TO=18n
+.meas tran setup_f_30 AVG v(QSF30) FROM=12n TO=18n
+.meas tran setup_f_35 AVG v(QSF35) FROM=12n TO=18n
+.meas tran setup_f_40 AVG v(QSF40) FROM=12n TO=18n
+.meas tran setup_f_45 AVG v(QSF45) FROM=12n TO=18n
+.meas tran setup_f_50 AVG v(QSF50) FROM=12n TO=18n
+
+VDHF0 DHF0 gnd PWL(0n 1.8 10.000n 1.8 10.100n 0 40n 0)
+VDHF1 DHF1 gnd PWL(0n 1.8 10.001n 1.8 10.101n 0 40n 0)
+VDHF2 DHF2 gnd PWL(0n 1.8 10.002n 1.8 10.102n 0 40n 0)
+VDHF5 DHF5 gnd PWL(0n 1.8 10.005n 1.8 10.105n 0 40n 0)
+VDHF10 DHF10 gnd PWL(0n 1.8 10.010n 1.8 10.110n 0 40n 0)
+VDHF20 DHF20 gnd PWL(0n 1.8 10.020n 1.8 10.120n 0 40n 0)
+VDHF50 DHF50 gnd PWL(0n 1.8 10.050n 1.8 10.150n 0 40n 0)
+VDHF100 DHF100 gnd PWL(0n 1.8 10.100n 1.8 10.200n 0 40n 0)
+
+VDHR0 DHR0 gnd PWL(0n 0 10.000n 0 10.100n 1.8 40n 1.8)
+VDHR1 DHR1 gnd PWL(0n 0 10.001n 0 10.101n 1.8 40n 1.8)
+VDHR2 DHR2 gnd PWL(0n 0 10.002n 0 10.102n 1.8 40n 1.8)
+VDHR5 DHR5 gnd PWL(0n 0 10.005n 0 10.105n 1.8 40n 1.8)
+VDHR10 DHR10 gnd PWL(0n 0 10.010n 0 10.110n 1.8 40n 1.8)
+VDHR20 DHR20 gnd PWL(0n 0 10.020n 0 10.120n 1.8 40n 1.8)
+VDHR50 DHR50 gnd PWL(0n 0 10.050n 0 10.150n 1.8 40n 1.8)
+VDHR100 DHR100 gnd PWL(0n 0 10.100n 0 10.200n 1.8 40n 1.8)
+
+XHF0 DHF0 CLK QHF0 DFF_LOAD
+XHF1 DHF1 CLK QHF1 DFF_LOAD
+XHF2 DHF2 CLK QHF2 DFF_LOAD
+XHF5 DHF5 CLK QHF5 DFF_LOAD
+XHF10 DHF10 CLK QHF10 DFF_LOAD
+XHF20 DHF20 CLK QHF20 DFF_LOAD
+XHF50 DHF50 CLK QHF50 DFF_LOAD
+XHF100 DHF100 CLK QHF100 DFF_LOAD
+
+XHR0 DHR0 CLK QHR0 DFF_LOAD
+XHR1 DHR1 CLK QHR1 DFF_LOAD
+XHR2 DHR2 CLK QHR2 DFF_LOAD
+XHR5 DHR5 CLK QHR5 DFF_LOAD
+XHR10 DHR10 CLK QHR10 DFF_LOAD
+XHR20 DHR20 CLK QHR20 DFF_LOAD
+XHR50 DHR50 CLK QHR50 DFF_LOAD
+XHR100 DHR100 CLK QHR100 DFF_LOAD
+
+
+.meas tran hold_f_0 AVG v(QHF0) FROM=12n TO=18n
+.meas tran hold_f_1 AVG v(QHF1) FROM=12n TO=18n
+.meas tran hold_f_2 AVG v(QHF2) FROM=12n TO=18n
+.meas tran hold_f_5 AVG v(QHF5) FROM=12n TO=18n
+.meas tran hold_f_10 AVG v(QHF10) FROM=12n TO=18n
+.meas tran hold_f_20 AVG v(QHF20) FROM=12n TO=18n
+.meas tran hold_f_50 AVG v(QHF50) FROM=12n TO=18n
+.meas tran hold_f_100 AVG v(QHF100) FROM=12n TO=18n
+
+.meas tran hold_r_0 AVG v(QHR0) FROM=12n TO=18n
+.meas tran hold_r_1 AVG v(QHR1) FROM=12n TO=18n
+.meas tran hold_r_2 AVG v(QHR2) FROM=12n TO=18n
+.meas tran hold_r_5 AVG v(QHR5) FROM=12n TO=18n
+.meas tran hold_r_10 AVG v(QHR10) FROM=12n TO=18n
+.meas tran hold_r_20 AVG v(QHR20) FROM=12n TO=18n
+.meas tran hold_r_50 AVG v(QHR50) FROM=12n TO=18n
+.meas tran hold_r_100 AVG v(QHR100) FROM=12n TO=18n
+
+VNEG_R50 DNEG_R50 gnd PWL(0n 0 9.950n 0 10.050n 1.8 40n 1.8)
+
+VNEG_R25 DNEG_R25 gnd PWL(0n 0 9.975n 0 10.075n 1.8 40n 1.8)
+
+VNEG_R10 DNEG_R10 gnd PWL(0n 0 9.990n 0 10.090n 1.8 40n 1.8)
+
+VNEG_R5 DNEG_R5 gnd PWL(0n 0 9.995n 0 10.095n 1.8 40n 1.8)
+
+VNEG_R1 DNEG_R1 gnd PWL(0n 0 9.999n 0 10.099n 1.8 40n 1.8)
+
+VNEG_F50 DNEG_F50 gnd PWL(0n 1.8 9.950n 1.8 10.050n 0 40n 0)
+
+VNEG_F25 DNEG_F25 gnd PWL(0n 1.8 9.975n 1.8 10.075n 0 40n 0)
+
+VNEG_F10 DNEG_F10 gnd PWL(0n 1.8 9.990n 1.8 10.090n 0 40n 0)
+
+VNEG_F5 DNEG_F5 gnd PWL(0n 1.8 9.995n 1.8 10.095n 0 40n 0)
+
+VNEG_F1 DNEG_F1 gnd PWL(0n 1.8 9.999n 1.8 10.099n 0 40n 0)
+
+XNEG_R50 DNEG_R50 CLK QNEG_R50 DFF_LOAD
+XNEG_R25 DNEG_R25 CLK QNEG_R25 DFF_LOAD
+XNEG_R10 DNEG_R10 CLK QNEG_R10 DFF_LOAD
+XNEG_R5 DNEG_R5 CLK QNEG_R5 DFF_LOAD
+XNEG_R1 DNEG_R1 CLK QNEG_R1 DFF_LOAD
+
+XNEG_F50 DNEG_F50 CLK QNEG_F50 DFF_LOAD
+XNEG_F25 DNEG_F25 CLK QNEG_F25 DFF_LOAD
+XNEG_F10 DNEG_F10 CLK QNEG_F10 DFF_LOAD
+XNEG_F5 DNEG_F5 CLK QNEG_F5 DFF_LOAD
+XNEG_F1 DNEG_F1 CLK QNEG_F1 DFF_LOAD
+
+.meas tran neg_r_50 AVG v(QNEG_R50) FROM=12n TO=18n
+.meas tran neg_r_25 AVG v(QNEG_R25) FROM=12n TO=18n
+.meas tran neg_r_10 AVG v(QNEG_R10) FROM=12n TO=18n
+.meas tran neg_r_5 AVG v(QNEG_R5) FROM=12n TO=18n
+.meas tran neg_r_1 AVG v(QNEG_R1) FROM=12n TO=18n
+
+.meas tran neg_f_50 AVG v(QNEG_F50) FROM=12n TO=18n
+.meas tran neg_f_25 AVG v(QNEG_F25) FROM=12n TO=18n
+.meas tran neg_f_10 AVG v(QNEG_F10) FROM=12n TO=18n
+.meas tran neg_f_5 AVG v(QNEG_F5) FROM=12n TO=18n
+.meas tran neg_f_1 AVG v(QNEG_F1) FROM=12n TO=18n
+* =========================================================
+* EXACT SIGNED HOLD BOUNDARY TESTS
+* Clock 50% crossing = 10.050 ns
+* =========================================================
+
+* Rising data: -70 ps should PASS; -75 ps should FAIL
+VNEG_R70 DNEG_R70 gnd PWL(0n 0 9.930n 0 10.030n 1.8 40n 1.8)
+VNEG_R75 DNEG_R75 gnd PWL(0n 0 9.925n 0 10.025n 1.8 40n 1.8)
+
+* Falling data: -28 ps should PASS; -29 ps should FAIL
+VNEG_F28 DNEG_F28 gnd PWL(0n 1.8 9.972n 1.8 10.072n 0 40n 0)
+VNEG_F29 DNEG_F29 gnd PWL(0n 1.8 9.971n 1.8 10.071n 0 40n 0)
+
+XNEG_R70 DNEG_R70 CLK QNEG_R70 DFF_LOAD
+XNEG_R75 DNEG_R75 CLK QNEG_R75 DFF_LOAD
+
+XNEG_F28 DNEG_F28 CLK QNEG_F28 DFF_LOAD
+XNEG_F29 DNEG_F29 CLK QNEG_F29 DFF_LOAD
+
+.meas tran neg_r_70 AVG v(QNEG_R70) FROM=12n TO=18n
+.meas tran neg_r_75 AVG v(QNEG_R75) FROM=12n TO=18n
+
+.meas tran neg_f_28 AVG v(QNEG_F28) FROM=12n TO=18n
+.meas tran neg_f_29 AVG v(QNEG_F29) FROM=12n TO=18n
+*tCQ
+VDCR DCR gnd PWL(0n 0 20n 0 20.1n 1.8 40n 1.8)
+VDCF DCF gnd PWL(0n 1.8 20n 1.8 20.1n 0 40n 0)
+XCR DCR CLK QCR DFF_LOAD
+XCF DCF CLK QCF DFF_LOAD
+.meas tran tcq_rise TRIG v(CLK) VAL=0.9 RISE=2
++ TARG v(QCR) VAL=0.9 RISE=1 TD=20n
+.meas tran tcq_fall TRIG v(CLK) VAL=0.9 RISE=2
++ TARG v(QCF) VAL=0.9 FALL=1 TD=20n
+
+.tran 1p 40n
+
+.save all
+.control
+run
+
+set wr_singlescale
+set wr_vecnames
+set numdgt=8
+set curplottitle= DFF_Timing_Characterization
+wrdata dff_setup_rising.txt v(CLK) v(DSR50) v(QSR50) v(DSR55) v(QSR55) v(DSR60) v(QSR60) v(DSR65) v(QSR65) v(DSR70) v(QSR70) v(DSR75) v(QSR75) v(DSR80) v(QSR80) v(DSR85) v(QSR85) v(DSR90) v(QSR90) v(DSR95) v(QSR95) v(DSR100) v(QSR100)
+wrdata dff_setup_falling.txt v(CLK) v(DSF10) v(QSF10) v(DSF15) v(QSF15) v(DSF20) v(QSF20) v(DSF25) v(QSF25) v(DSF30) v(QSF30) v(DSF35) v(QSF35) v(DSF40) v(QSF40) v(DSF45) v(QSF45) v(DSF50) v(QSF50)
+wrdata dff_hold_falling.txt v(CLK) v(DHF0) v(QHF0) v(DHF1) v(QHF1) v(DHF2) v(QHF2) v(DHF5) v(QHF5) v(DHF10) v(QHF10) v(DHF20) v(QHF20) v(DHF50) v(QHF50) v(DHF100) v(QHF100)
+wrdata dff_hold_rising.txt v(CLK) v(DHR0) v(QHR0) v(DHR1) v(QHR1) v(DHR2) v(QHR2) v(DHR5) v(QHR5) v(DHR10) v(QHR10) v(DHR20) v(QHR20) v(DHR50) v(QHR50) v(DHR100) v(QHR100)
+wrdata dff_clock_to_q.txt v(CLK) v(DCR) v(QCR) v(DCF) v(QCF)
+wrdata dff_signed_hold.txt v(CLK) v(DNEG_R70) v(QNEG_R70) v(DNEG_R75) v(QNEG_R75) v(DNEG_F28) v(QNEG_F28) v(DNEG_F29) v(QNEG_F29)
+.endc
+.end

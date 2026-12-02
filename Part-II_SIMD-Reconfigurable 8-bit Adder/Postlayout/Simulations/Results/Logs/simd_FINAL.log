@@ -1,0 +1,194 @@
+Warning: locale not supported by Xlib, locale set to C
+Warning: X locale modifiers not supported, using default
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 3.24e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 5.04e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 5.04e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 1.224e-11 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 8.64e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+******
+** ngspice-47 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2026, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: * ============================================================================
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  2.17280e-10 Reference value :  5.19280e-10 Reference value :  8.24280e-10 Reference value :  1.11928e-09 Reference value :  1.42928e-09 Reference value :  1.74328e-09 Reference value :  2.05428e-09 Reference value :  2.32728e-09 Reference value :  2.63228e-09 Reference value :  2.94328e-09 Reference value :  3.24428e-09 Reference value :  3.55628e-09 Reference value :  3.85328e-09 Reference value :  4.16028e-09 Reference value :  4.47228e-09 Reference value :  4.78428e-09 Reference value :  5.07650e-09 Reference value :  5.36550e-09 Reference value :  5.66650e-09 Reference value :  5.97250e-09 Reference value :  6.26050e-09 Reference value :  6.55750e-09 Reference value :  6.85150e-09 Reference value :  7.15850e-09 Reference value :  7.45750e-09 Reference value :  7.76150e-09 Reference value :  8.06150e-09 Reference value :  8.36250e-09 Reference value :  8.67350e-09 Reference value :  8.97350e-09 Reference value :  9.27850e-09 Reference value :  9.57950e-09 Reference value :  9.88050e-09 Reference value :  1.01765e-08 Reference value :  1.04825e-08 Reference value :  1.07805e-08 Reference value :  1.10755e-08 Reference value :  1.13705e-08 Reference value :  1.16815e-08 Reference value :  1.19915e-08 Reference value :  1.22855e-08 Reference value :  1.25965e-08 Reference value :  1.28935e-08 Reference value :  1.31965e-08 Reference value :  1.34915e-08 Reference value :  1.37915e-08 Reference value :  1.41025e-08 Reference value :  1.44125e-08 Reference value :  1.47145e-08 Reference value :  1.50135e-08 Reference value :  1.53135e-08 Reference value :  1.56125e-08 Reference value :  1.59115e-08 Reference value :  1.61925e-08 Reference value :  1.64845e-08 Reference value :  1.67885e-08 Reference value :  1.70935e-08 Reference value :  1.73865e-08 Reference value :  1.76855e-08 Reference value :  1.79945e-08 Reference value :  1.83025e-08 Reference value :  1.86055e-08 Reference value :  1.88985e-08 Reference value :  1.92065e-08 Reference value :  1.95055e-08 Reference value :  1.98155e-08 Reference value :  2.01007e-08 Reference value :  2.04075e-08 Reference value :  2.07085e-08 Reference value :  2.10185e-08 Reference value :  2.13145e-08 Reference value :  2.16225e-08 Reference value :  2.19355e-08 Reference value :  2.22415e-08 Reference value :  2.25375e-08 Reference value :  2.28365e-08 Reference value :  2.31475e-08 Reference value :  2.34585e-08 Reference value :  2.37615e-08 Reference value :  2.40565e-08 Reference value :  2.43525e-08 Reference value :  2.46465e-08 Reference value :  2.49515e-08 Reference value :  2.52495e-08 Reference value :  2.55565e-08 Reference value :  2.58485e-08 Reference value :  2.61405e-08 Reference value :  2.64365e-08 Reference value :  2.67445e-08 Reference value :  2.70455e-08 Reference value :  2.73455e-08 Reference value :  2.76395e-08 Reference value :  2.79365e-08 Reference value :  2.82405e-08 Reference value :  2.85475e-08 Reference value :  2.88575e-08 Reference value :  2.91645e-08 Reference value :  2.94635e-08 Reference value :  2.97645e-08 Reference value :  3.00525e-08 Reference value :  3.03335e-08 Reference value :  3.06385e-08 Reference value :  3.09355e-08 Reference value :  3.12485e-08 Reference value :  3.15605e-08 Reference value :  3.18685e-08 Reference value :  3.21715e-08 Reference value :  3.24715e-08 Reference value :  3.27665e-08 Reference value :  3.30685e-08 Reference value :  3.33795e-08 Reference value :  3.36905e-08 Reference value :  3.39875e-08 Reference value :  3.42865e-08 Reference value :  3.45915e-08 Reference value :  3.48855e-08 Reference value :  3.51855e-08 Reference value :  3.54925e-08 Reference value :  3.57845e-08 Reference value :  3.60725e-08 Reference value :  3.63725e-08 Reference value :  3.66695e-08 Reference value :  3.69735e-08 Reference value :  3.72785e-08 Reference value :  3.75775e-08 Reference value :  3.78885e-08 Reference value :  3.81825e-08 Reference value :  3.84885e-08 Reference value :  3.87865e-08 Reference value :  3.90975e-08 Reference value :  3.94015e-08 Reference value :  3.97065e-08 Reference value :  4.00025e-08 Reference value :  4.02895e-08 Reference value :  4.05915e-08 Reference value :  4.08765e-08 Reference value :  4.11775e-08 Reference value :  4.14895e-08 Reference value :  4.17965e-08 Reference value :  4.20925e-08 Reference value :  4.24025e-08 Reference value :  4.27025e-08 Reference value :  4.30095e-08 Reference value :  4.33205e-08 Reference value :  4.36205e-08 Reference value :  4.39195e-08 Reference value :  4.42155e-08 Reference value :  4.45175e-08 Reference value :  4.48245e-08 Reference value :  4.51245e-08 Reference value :  4.54185e-08 Reference value :  4.57165e-08 Reference value :  4.60225e-08 Reference value :  4.63045e-08 Reference value :  4.66105e-08 Reference value :  4.69135e-08 Reference value :  4.72195e-08 Reference value :  4.75225e-08 Reference value :  4.78215e-08 Reference value :  4.81225e-08 Reference value :  4.84275e-08 Reference value :  4.87115e-08 Reference value :  4.90185e-08 Reference value :  4.93195e-08 Reference value :  4.96175e-08 Reference value :  4.99155e-08 Reference value :  5.02165e-08 Reference value :  5.05265e-08 Reference value :  5.08295e-08 Reference value :  5.11385e-08 Reference value :  5.14295e-08 Reference value :  5.17385e-08 Reference value :  5.20395e-08 Reference value :  5.23345e-08 Reference value :  5.26335e-08 Reference value :  5.29365e-08 Reference value :  5.32415e-08 Reference value :  5.35395e-08 Reference value :  5.38455e-08 Reference value :  5.41395e-08 Reference value :  5.44325e-08 Reference value :  5.47295e-08 Reference value :  5.50315e-08 Reference value :  5.53145e-08 Reference value :  5.56095e-08 Reference value :  5.59085e-08 Reference value :  5.61925e-08 Reference value :  5.64885e-08 Reference value :  5.67915e-08 Reference value :  5.70875e-08 Reference value :  5.73835e-08 Reference value :  5.76895e-08 Reference value :  5.79885e-08 Reference value :  5.82805e-08 Reference value :  5.85865e-08 Reference value :  5.88865e-08 Reference value :  5.91935e-08 Reference value :  5.94905e-08 Reference value :  5.97825e-08 Reference value :  6.00865e-08 Reference value :  6.03685e-08 Reference value :  6.06665e-08 Reference value :  6.09765e-08 Reference value :  6.12855e-08 Reference value :  6.15835e-08 Reference value :  6.18815e-08 Reference value :  6.21855e-08 Reference value :  6.24935e-08 Reference value :  6.27935e-08 Reference value :  6.30895e-08 Reference value :  6.33875e-08 Reference value :  6.36905e-08 Reference value :  6.40005e-08 Reference value :  6.43095e-08 Reference value :  6.46075e-08 Reference value :  6.49115e-08 Reference value :  6.51945e-08 Reference value :  6.54965e-08 Reference value :  6.57995e-08 Reference value :  6.60905e-08 Reference value :  6.63755e-08 Reference value :  6.66685e-08 Reference value :  6.69645e-08 Reference value :  6.72675e-08 Reference value :  6.75715e-08 Reference value :  6.78805e-08 Reference value :  6.81805e-08 Reference value :  6.84825e-08 Reference value :  6.87845e-08 Reference value :  6.90905e-08 Reference value :  6.93845e-08 Reference value :  6.96835e-08 Reference value :  6.99835e-08 Reference value :  7.02675e-08 Reference value :  7.05785e-08 Reference value :  7.08855e-08 Reference value :  7.11875e-08 Reference value :  7.14855e-08 Reference value :  7.17815e-08 Reference value :  7.20795e-08 Reference value :  7.23775e-08 Reference value :  7.26855e-08 Reference value :  7.29795e-08 Reference value :  7.32785e-08 Reference value :  7.35795e-08 Reference value :  7.38855e-08 Reference value :  7.41925e-08 Reference value :  7.44905e-08 Reference value :  7.47825e-08 Reference value :  7.50845e-08 Reference value :  7.53735e-08 Reference value :  7.56725e-08 Reference value :  7.59775e-08 Reference value :  7.62625e-08 Reference value :  7.65565e-08 Reference value :  7.68485e-08 Reference value :  7.71495e-08 Reference value :  7.74565e-08 Reference value :  7.77535e-08 Reference value :  7.80605e-08 Reference value :  7.83665e-08 Reference value :  7.86625e-08 Reference value :  7.89545e-08 Reference value :  7.92415e-08 Reference value :  7.95405e-08 Reference value :  7.98395e-08 Reference value :  8.01315e-08 Reference value :  8.04325e-08 Reference value :  8.07295e-08 Reference value :  8.10345e-08 Reference value :  8.13345e-08 Reference value :  8.16425e-08 Reference value :  8.19515e-08 Reference value :  8.22605e-08 Reference value :  8.25595e-08 Reference value :  8.28555e-08 Reference value :  8.31505e-08 Reference value :  8.34545e-08 Reference value :  8.37505e-08 Reference value :  8.40445e-08 Reference value :  8.43515e-08 Reference value :  8.46515e-08 Reference value :  8.49575e-08 Reference value :  8.52495e-08 Reference value :  8.55375e-08 Reference value :  8.58265e-08 Reference value :  8.61215e-08 Reference value :  8.64195e-08 Reference value :  8.67205e-08 Reference value :  8.70285e-08 Reference value :  8.73105e-08 Reference value :  8.76185e-08 Reference value :  8.79195e-08 Reference value :  8.82175e-08 Reference value :  8.85085e-08 Reference value :  8.88045e-08 Reference value :  8.90995e-08 Reference value :  8.93975e-08 Reference value :  8.96935e-08 Reference value :  8.99955e-08 Reference value :  9.02875e-08 Reference value :  9.05935e-08 Reference value :  9.08915e-08 Reference value :  9.12005e-08 Reference value :  9.14985e-08 Reference value :  9.18015e-08 Reference value :  9.21105e-08 Reference value :  9.24055e-08 Reference value :  9.27065e-08 Reference value :  9.30135e-08 Reference value :  9.33215e-08 Reference value :  9.36165e-08 Reference value :  9.39125e-08 Reference value :  9.42055e-08 Reference value :  9.45095e-08 Reference value :  9.48125e-08 Reference value :  9.51045e-08 Reference value :  9.54065e-08 Reference value :  9.57085e-08 Reference value :  9.59895e-08 Reference value :  9.62565e-08 Reference value :  9.65545e-08 Reference value :  9.68385e-08 Reference value :  9.71385e-08 Reference value :  9.74395e-08 Reference value :  9.77325e-08 Reference value :  9.80285e-08 Reference value :  9.83245e-08 Reference value :  9.86285e-08 Reference value :  9.89305e-08 Reference value :  9.92285e-08 Reference value :  9.95325e-08 Reference value :  9.98245e-08 Reference value :  1.00117e-07 Reference value :  1.00420e-07 Reference value :  1.00729e-07 Reference value :  1.01025e-07 Reference value :  1.01328e-07 Reference value :  1.01634e-07 Reference value :  1.01942e-07 Reference value :  1.02246e-07 Reference value :  1.02549e-07 Reference value :  1.02847e-07 Reference value :  1.03155e-07 Reference value :  1.03458e-07 Reference value :  1.03768e-07 Reference value :  1.04065e-07 Reference value :  1.04360e-07 Reference value :  1.04670e-07 Reference value :  1.04974e-07 Reference value :  1.05268e-07 Reference value :  1.05566e-07 Reference value :  1.05872e-07 Reference value :  1.06172e-07 Reference value :  1.06471e-07 Reference value :  1.06770e-07 Reference value :  1.07072e-07 Reference value :  1.07378e-07 Reference value :  1.07655e-07 Reference value :  1.07948e-07 Reference value :  1.08243e-07 Reference value :  1.08551e-07 Reference value :  1.08850e-07 Reference value :  1.09143e-07 Reference value :  1.09445e-07 Reference value :  1.09752e-07 Reference value :  1.10051e-07 Reference value :  1.10340e-07 Reference value :  1.10649e-07 Reference value :  1.10945e-07 Reference value :  1.11248e-07 Reference value :  1.11554e-07 Reference value :  1.11861e-07 Reference value :  1.12162e-07 Reference value :  1.12455e-07 Reference value :  1.12732e-07 Reference value :  1.13029e-07 Reference value :  1.13332e-07 Reference value :  1.13635e-07 Reference value :  1.13945e-07 Reference value :  1.14248e-07 Reference value :  1.14543e-07 Reference value :  1.14847e-07 Reference value :  1.15141e-07 Reference value :  1.15439e-07 Reference value :  1.15742e-07 Reference value :  1.16041e-07 Reference value :  1.16333e-07 Reference value :  1.16640e-07 Reference value :  1.16947e-07 Reference value :  1.17238e-07 Reference value :  1.17529e-07 Reference value :  1.17836e-07 Reference value :  1.18130e-07 Reference value :  1.18425e-07 Reference value :  1.18731e-07 Reference value :  1.19036e-07 Reference value :  1.19316e-07 Reference value :  1.19611e-07 Reference value :  1.19906e-07 Reference value :  1.20199e-07 Reference value :  1.20499e-07 Reference value :  1.20803e-07 Reference value :  1.21107e-07 Reference value :  1.21416e-07 Reference value :  1.21715e-07 Reference value :  1.22025e-07 Reference value :  1.22324e-07 Reference value :  1.22629e-07 Reference value :  1.22929e-07 Reference value :  1.23232e-07 Reference value :  1.23526e-07 Reference value :  1.23829e-07 Reference value :  1.24136e-07 Reference value :  1.24446e-07 Reference value :  1.24754e-07 Reference value :  1.25044e-07 Reference value :  1.25336e-07 Reference value :  1.25640e-07 Reference value :  1.25937e-07 Reference value :  1.26245e-07 Reference value :  1.26543e-07 Reference value :  1.26844e-07 Reference value :  1.27140e-07 Reference value :  1.27436e-07 Reference value :  1.27744e-07 Reference value :  1.28045e-07 Reference value :  1.28338e-07 Reference value :  1.28636e-07 Reference value :  1.28942e-07 Reference value :  1.29249e-07 Reference value :  1.29554e-07 Reference value :  1.29847e-07 Reference value :  1.30144e-07 Reference value :  1.30446e-07 Reference value :  1.30753e-07 Reference value :  1.31052e-07 Reference value :  1.31350e-07 Reference value :  1.31653e-07 Reference value :  1.31948e-07 Reference value :  1.32243e-07 Reference value :  1.32552e-07 Reference value :  1.32856e-07 Reference value :  1.33160e-07 Reference value :  1.33462e-07 Reference value :  1.33757e-07 Reference value :  1.34063e-07 Reference value :  1.34363e-07 Reference value :  1.34669e-07 Reference value :  1.34977e-07 Reference value :  1.35265e-07 Reference value :  1.35561e-07 Reference value :  1.35867e-07 Reference value :  1.36166e-07 Reference value :  1.36473e-07 Reference value :  1.36771e-07 Reference value :  1.37056e-07 Reference value :  1.37353e-07 Reference value :  1.37652e-07 Reference value :  1.37955e-07 Reference value :  1.38249e-07 Reference value :  1.38551e-07 Reference value :  1.38844e-07 Reference value :  1.39139e-07 Reference value :  1.39445e-07 Reference value :  1.39748e-07
+No. of Data Rows : 140230
+
+  Measurements for Transient Analysis
+
+simd_t1_s0          =  6.72269e-09
+simd_t1_s1          =  6.84422e-09
+simd_t1_s2          =  6.17903e-09
+simd_t1_s3          =  7.13913e-09
+simd_t1_s4          =  2.15552e-08
+simd_t1_s5          =  -2.16337e-08
+simd_t1_s6          =  2.71638e-07
+simd_t1_s7          =  -9.30309e-07
+simd_t1_c40         =  1.80000e+00
+simd_t1_c41         =  1.80000e+00
+simd_t1_err         =  1.87639e-06
+simd_t2_s0          =  1.80000e+00
+simd_t2_s1          =  1.80000e+00
+simd_t2_s2          =  6.62153e-09
+simd_t2_s3          =  1.80000e+00
+simd_t2_s4          =  1.80000e+00
+simd_t2_s5          =  1.80000e+00
+simd_t2_s6          =  1.80000e+00
+simd_t2_s7          =  7.29279e-09
+simd_t2_c40         =  6.00687e-09
+simd_t2_c41         =  6.90289e-09
+simd_t2_err         =  1.02168e-07
+simd_t3_s0          =  1.80000e+00
+simd_t3_s1          =  1.80000e+00
+simd_t3_s2          =  1.80000e+00
+simd_t3_s3          =  1.80000e+00
+simd_t3_s4          =  1.80000e+00
+simd_t3_s5          =  1.80000e+00
+simd_t3_s6          =  1.80000e+00
+simd_t3_s7          =  1.80000e+00
+simd_t3_c40         =  6.80788e-09
+simd_t3_c41         =  7.11632e-09
+simd_t3_err         =  1.18173e-07
+simd_t4_s0          =  1.80000e+00
+simd_t4_s1          =  1.80000e+00
+simd_t4_s2          =  1.80000e+00
+simd_t4_s3          =  1.80000e+00
+simd_t4_s4          =  1.80000e+00
+simd_t4_s5          =  1.80000e+00
+simd_t4_s6          =  1.80000e+00
+simd_t4_s7          =  1.80000e+00
+simd_t4_c40         =  1.80000e+00
+simd_t4_c41         =  1.80000e+00
+simd_t4_err         =  1.32346e-07
+simd_t5_s0          =  6.70235e-09
+simd_t5_s1          =  6.70277e-09
+simd_t5_s2          =  6.70107e-09
+simd_t5_s3          =  6.70466e-09
+simd_t5_s4          =  1.80000e+00
+simd_t5_s5          =  8.01617e-09
+simd_t5_s6          =  5.18727e-09
+simd_t5_s7          =  8.97830e-09
+simd_t5_c40         =  1.80000e+00
+simd_t5_c41         =  6.38695e-09
+simd_t5_err         =  8.12110e-08
+simd_t6_s0          =  6.80628e-09
+simd_t6_s1          =  6.80628e-09
+simd_t6_s2          =  6.80629e-09
+simd_t6_s3          =  6.80628e-09
+simd_t6_s4          =  7.05815e-09
+simd_t6_s5          =  7.27163e-09
+simd_t6_s6          =  6.65879e-09
+simd_t6_s7          =  7.39448e-09
+simd_t6_c40         =  1.80000e+00
+simd_t6_c41         =  6.87090e-09
+simd_t6_err         =  7.51185e-08
+simd_t7_s0          =  6.83721e-09
+simd_t7_s1          =  6.74471e-09
+simd_t7_s2          =  7.04734e-09
+simd_t7_s3          =  6.54523e-09
+simd_t7_s4          =  1.80000e+00
+simd_t7_s5          =  7.05546e-09
+simd_t7_s6          =  7.05540e-09
+simd_t7_s7          =  1.80000e+00
+simd_t7_c40         =  1.80000e+00
+simd_t7_c41         =  7.11612e-09
+simd_t7_err         =  8.91761e-08
+simd_t8_s0          =  1.80000e+00
+simd_t8_s1          =  6.59225e-09
+simd_t8_s2          =  7.54650e-09
+simd_t8_s3          =  5.85884e-09
+simd_t8_s4          =  7.05841e-09
+simd_t8_s5          =  1.80000e+00
+simd_t8_s6          =  1.80000e+00
+simd_t8_s7          =  1.80000e+00
+simd_t8_c40         =  1.80000e+00
+simd_t8_c41         =  1.80000e+00
+simd_t8_err         =  1.08466e-07
+simd_t9_s0          =  6.78466e-09
+simd_t9_s1          =  6.87374e-09
+simd_t9_s2          =  6.62662e-09
+simd_t9_s3          =  7.01864e-09
+simd_t9_s4          =  1.80000e+00
+simd_t9_s5          =  1.80000e+00
+simd_t9_s6          =  1.80000e+00
+simd_t9_s7          =  1.80000e+00
+simd_t9_c40         =  1.80000e+00
+simd_t9_c41         =  -2.85247e-09
+simd_t9_err         =  9.49275e-08
+simd_t10_s0         =  6.80691e-09
+simd_t10_s1         =  6.80691e-09
+simd_t10_s2         =  6.80691e-09
+simd_t10_s3         =  6.80691e-09
+simd_t10_s4         =  7.05517e-09
+simd_t10_s5         =  1.80000e+00
+simd_t10_s6         =  7.05517e-09
+simd_t10_s7         =  1.80000e+00
+simd_t10_c40        =  1.80000e+00
+simd_t10_c41        =  7.11599e-09
+simd_t10_err        =  8.93188e-08
+simd_functional_error_total=  2.76730e-06
+gate_t1             =  1.80000e+00
+gate_t2             =  3.83339e-06
+gate_t3             =  9.74144e-07
+gate_t4             =  1.80000e+00
+gate_t5             =  1.80000e+00
+gate_t6             =  -2.08619e-06
+gate_t7             =  3.63872e-06
+gate_t8             =  -6.48773e-06
+gate_t9             =  3.24643e-06
+gate_t10            =  1.80000e+00
+gate_functional_error=  2.03504e-05
+mode1_lower_carry_t6=  1.80001e+00
+mode1_lower_carry_t7=  1.80000e+00
+mode1_lower_carry_t8=  1.80000e+00
+mode1_lower_carry_t9=  1.80000e+00
+mode1_lower_carry_error=  1.40887e-05
+
+Warning from checkvalid: vector simd_functional_error_total is not available or has zero length.
+Warning from checkvalid: vector gate_functional_error is not available or has zero length.
+Warning from checkvalid: vector mode1_lower_carry_error is not available or has zero length.
+ngspice 135 -> quit
+ngspice-47 done
