@@ -1,0 +1,148 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: cp_cla4_registered_v3_postlayout_extracted
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 1.224e-11 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 5.04e-12 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vdd_inv                                    1.8
+clk                                          0
+c0                                           0
+a0                                         1.8
+a1                                         1.8
+a2                                         1.8
+a3                                         1.8
+b0                                           0
+b1                                           0
+b2                                           0
+b3                                           0
+qs0n                                       1.8
+qs0                                6.73993e-09
+s1                                 2.41857e-08
+lout1                                      1.8
+c2b                                        1.8
+c2                                 6.73993e-09
+qs1n                               2.27414e-08
+qs1                                        1.8
+s2                                 2.41857e-08
+lout2                                      1.8
+qs2n                               2.26762e-08
+qs2                                        1.8
+qa0                                2.26903e-08
+pcn0                                   1.43225
+qb0                                   0.858696
+gn0                                        1.8
+s3                                 2.41847e-08
+lout3                                      1.8
+qa1                                2.26903e-08
+n_pc1                                  1.43225
+qb1                                   0.858696
+n_g1                                       1.8
+qs3n                               2.26903e-08
+qs3                                        1.8
+qa2                                2.26903e-08
+pcn2                                   1.43225
+qb2                                   0.858696
+gn2                                        1.8
+c4                                 9.80542e-09
+lout4                                      1.8
+pc1                                 7.3691e-05
+c1                                 1.92625e-08
+g1                                 6.24641e-09
+n_pc2                                  1.43225
+n_g2                                       1.8
+pc3                                6.24641e-09
+g23b                                       1.8
+g2                                 6.24641e-09
+g3                                 6.24641e-09
+pc2                                 7.3691e-05
+pc23b                                      1.8
+qa3                                2.27414e-08
+n_pc3                                      1.8
+qb3                                1.08878e-08
+n_g3                                       1.8
+qc4n                               2.26903e-08
+p0                                    0.226064
+p1                                    0.226064
+p3                                 2.41847e-08
+p2                                    0.226064
+s0                                 2.41857e-08
+c3                                 1.92664e-08
+c0b                                        1.8
+lout0                                      1.8
+qc4                                        1.8
+vb3#branch                            5.41e-12
+vb2#branch                            5.41e-12
+vb1#branch                            5.41e-12
+vb0#branch                            5.41e-12
+va3#branch                        -5.41008e-12
+va2#branch                        -5.41003e-12
+va1#branch                        -5.41008e-12
+va0#branch                        -5.41008e-12
+vc0#branch                                   0
+vclk#branch                                  0
+vx#branch                           0.00163671
+vdd#branch                         -0.00163671
+
+
+No. of Data Rows : 9650
+
+  Measurements for Transient Analysis
+
+iavg                =  2.30480e-03 from=  2.41940e-09 to=  9.26692e-09
+
+
+Total analysis time (seconds) = 3.67775
+
+Total elapsed time (seconds) = 3.704 
+
+Total DRAM available = 16384.000 MB.
+DRAM currently available = 4697.719 MB.
+Maximum ngspice program size =   18.156 MB.
+Current ngspice program size =   18.156 MB.
+

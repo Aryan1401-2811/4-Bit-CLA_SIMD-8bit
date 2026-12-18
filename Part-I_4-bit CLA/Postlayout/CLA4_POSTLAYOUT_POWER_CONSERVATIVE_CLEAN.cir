@@ -1,0 +1,32 @@
+cp_cla4_registered_V3_POSTLAYOUT_extracted
+.include TSMC_180nm.txt
+
+VDD  vdd gnd 1.8V
+VX   vdd vdd_inv 0V
+.param TCLK=684.702p
+VCLK CLK gnd PULSE(0 1.8 1n 100p 100p {TCLK/2-100p} {TCLK})
+VC0  C0  gnd PULSE(0 1.8 1n 100p 100p {TCLK-100p} {2*TCLK})
+
+VA0 A0 gnd DC 1.8
+VA1 A1 gnd DC 1.8
+VA2 A2 gnd DC 1.8
+VA3 A3 gnd DC 1.8
+VB0 B0 gnd DC 0
+VB1 B1 gnd DC 0
+VB2 B2 gnd DC 0
+VB3 B3 gnd DC 0
+
+.include cla4_pex_flat.spice
+.meas tran iavg AVG i(VX) FROM=2.41940n TO=9.26692n
+
+.tran 1p 9.500n
+
+.save v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(C0) v(CLK)
++ v(QA0) v(QA1) v(QA2) v(QA3) v(QB0) v(QB1) v(QB2) v(QB3)
++ v(P0) v(P1) v(P2) v(P3) v(G1) v(G2) v(G3) v(PC1) v(PC2) v(PC3)
++ v(PCN0) v(PCN2) v(GN0) v(GN2) v(C0B) v(C1) v(C2B) v(C2) v(C3) v(PC23B) v(G23B) v(C4)
++ v(S0) v(S1) v(S2) v(S3)
++ v(QS0) v(QS1) v(QS2) v(QS3) v(QC4) i(VX)
++ v(LOUT0) v(LOUT1) v(LOUT2) v(LOUT3) v(LOUT4)
+
+.end

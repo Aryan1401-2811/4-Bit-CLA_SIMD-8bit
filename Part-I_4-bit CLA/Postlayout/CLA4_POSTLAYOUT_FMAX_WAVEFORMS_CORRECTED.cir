@@ -1,0 +1,65 @@
+cp_cla4_registered_V3_POSTLAYOUT_extracted
+.include TSMC_180nm.txt
+
+VDD  vdd gnd 1.8V
+VX   vdd vdd_inv 0V
+.param TCLK=684.702p
+VCLK CLK gnd PULSE(0 1.8 1n 100p 100p {TCLK/2-100p} {TCLK})
+VC0  C0  gnd PULSE(1.8 0 1n 100p 100p {TCLK-100p} {2*TCLK})
+
+VA0 A0 gnd DC 0
+VA1 A1 gnd DC 0
+VA2 A2 gnd DC 1.8
+VA3 A3 gnd DC 1.8
+VB0 B0 gnd DC 1.8
+VB1 B1 gnd DC 1.8
+VB2 B2 gnd DC 1.8
+VB3 B3 gnd DC 1.8
+.include cla4_pex_flat.spice
+
+
+.save v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(C0) v(CLK)
++ v(QA0) v(QA1) v(QA2) v(QA3) v(QB0) v(QB1) v(QB2) v(QB3)
++ v(P0) v(P1) v(P2) v(P3) v(G1) v(G2) v(G3) v(PC1) v(PC2) v(PC3)
++ v(PCN0) v(PCN2) v(GN0) v(GN2) v(C0B) v(C1) v(C2B) v(C2) v(C3) v(PC23B) v(G23B) v(C4)
++ v(S0) v(S1) v(S2) v(S3)
++ v(QS0) v(QS1) v(QS2) v(QS3) v(QC4) i(VX)
++ v(LOUT0) v(LOUT1) v(LOUT2) v(LOUT3) v(LOUT4)
+
+
+
+.control
+set curplottitle = Aryan_Jhawar-2025102082-PartI-Q10-PostLayout-Fmax
+set hcopydevtype = svg
+set svg_intopts = ( 1600 1000 22 0 1 2 1 )
+set svg_stropts = ( white Arial Arial )
+set color0 = white
+set color1 = black
+set color2 = blue
+set color3 = red
+set color4 = green
+set color5 = orange
+set color6 = magenta
+set color7 = cyan
+set color8 = brown
+set color9 = violet
+set color10 = "#006400"
+set color11 = "#8B0000"
+set color12 = "#000080"
+set color13 = "#FFD700"
+set color14 = "#800080"
+set color15 = "#008B8B"
+tran 1p 9.500n
+meas tran tpd_critical TRIG v(C0) VAL=0.9 FALL=1 TD=2n TARG v(S2) VAL=0.9 FALL=1 TD=2n
+
+hardcopy POSTLAYOUT_FMAX_INPUTS.svg v(CLK)+18 v(C0)+16 v(A3)+14 v(A2)+12 v(A1)+10 v(A0)+8 v(B3)+6 v(B2)+4 v(B1)+2 v(B0) title 'POSTLAYOUT_FMAX | clock, C0 and fixed critical operands' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)' xlimit 1n 9.500n
+
+hardcopy POSTLAYOUT_FMAX_REGISTERED_OUTPUTS.svg v(QC4)+8 v(QS3)+6 v(QS2)+4 v(QS1)+2 v(QS0) title 'POSTLAYOUT_FMAX | registered CLA outputs at fmax' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)' xlimit 1n 9.500n
+
+
+hardcopy POSTLAYOUT_FMAX_CRITICAL_PATH.svg v(C0)+12 v(S3)+10 v(S2)+8 v(S1)+6 v(S0)+4 v(C4)+2 title 'POSTLAYOUT_FMAX | core output response to C0 falling; worst path S2 (614.702 ps)' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)' xlimit 2.32n 3.42n
+
+hardcopy POSTLAYOUT_FMAX_CARRY_CHAIN.svg v(C0)+14 v(C0B)+12 v(C1)+10 v(C2B)+8 v(C2)+6 v(C3)+4 v(C4)+2 v(S2) title 'POSTLAYOUT_FMAX | internal carry chain and slow output' xlabel 'Time (s)' ylabel 'Stacked voltage (V; 2-V lane offset)' xlimit 2.32n 3.42n
+.endc
+
+.end
